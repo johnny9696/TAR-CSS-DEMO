@@ -1,12 +1,14 @@
-/* Source: TAR_CSS_TASLP-3.pdf; extracted 2026-11-24. */
+/* Final verified paper results; updated 2026-12-14. */
 window.DEMO_PAPER = {
   "schemaVersion": 1,
   "source": {
-    "file": "TAR_CSS_TASLP-3.pdf",
+    "file": "TAR_CSS_TASLP-12.pdf",
     "pageCount": 13,
-    "sha256": "28419d7237ce0025a190fd75f81cc37dcd76728071f51531137c60308398bd82",
-    "extractedOn": "2026-11-24",
-    "appendixPresent": false
+    "updatedOn": "2026-12-14",
+    "listeningSetsPerMetric": 32,
+    "mosResponsesPerModel": 160,
+    "dmosResponsesPerModel": 256,
+    "dataSource": "Final verified paper tables and listening-test aggregates"
   },
   "title": "TAR-CSS: Task-Loss-Guided Ranked-Prefix Context Retrieval for Conversational Speech Synthesis",
   "shortTitle": "TAR-CSS",
@@ -39,8 +41,8 @@ window.DEMO_PAPER = {
       "designation": "Senior Member, IEEE"
     }
   ],
-  "abstract": "Conversational speech synthesis (CSS) uses dialogue history to generate contextually appropriate speech. Although a longer history provides more information, the additional context may not always improve synthesis quality for the current utterance. We propose Task-loss-guided Ranked-prefix Conversational Speech Synthesis (TAR-CSS), which learns which historical utterances to prioritize and how many to retain for synthesis. TAR-CSS ranks historical utterances by their relevance to the current utterance. During training, TAR-CSS uses the synthesis loss for the current utterance as the task loss to evaluate ranked prefixes of different lengths. This task loss guides learning of both the retrieval scores and the threshold that determines which historical utterances to retain at inference. On DailyTalk, TAR-CSS achieved the lowest mel-spectrogram, pitch, and energy prediction errors. Among the synthesis models, it also achieved the highest mean opinion score (MOS) for naturalness (3.71) and dialogue mean opinion score (D-MOS) for contextual appropriateness (4.25). Without further training, TAR-CSS achieved the lowest mel-spectrogram, pitch, and phoneme duration errors on the English subsets of NCSSD. These results suggest that task-loss-guided history selection helps generate speech that fits the dialogue context.",
-  "overview": "TAR-CSS learns which preceding utterances help synthesize the current turn and how many to retain. It uses synthesis losses from ranked history prefixes to train retrieval scores and a sample-specific selection threshold, then combines the selected context with the current utterance through local and global post-context modeling. A mixture-of-experts fusion encoder supports text, audio, and visual context, including missing audio or visual inputs when text remains available.",
+  "abstract": "Conversational speech synthesis (CSS) uses dialogue history to generate contextually appropriate speech. However, not all historical turns contribute equally to synthesizing a target utterance. Existing approaches construct dialogue context based on temporal order, predefined relations, or retrieval similarity, rather than explicitly using synthesis quality to supervise history selection. We propose Task-loss-guided Ranked-prefix Conversational Speech Synthesis (TAR-CSS), a method that learns which historical utterances to use as context for each target utterance. TAR-CSS ranks historical utterances by their relevance to the current utterance. During training, TAR-CSS uses the synthesis loss for the current utterance as the task loss for each candidate context. To train the retrieval scorer, it measures how this loss changes when the next-ranked utterance replaces the last utterance in a ranked prefix. TAR-CSS derives the training target for the selection threshold used at inference from the lowest-loss prefix of the original ranking. On the DailyTalk dataset, TAR-CSS achieved the highest dialogue mean opinion score (D-MOS: 3.86) and mean opinion score (MOS: 3.68) among eight synthesis systems, together with the lowest acoustic errors. Without additional training, it also achieved the lowest mel-spectrogram, energy, and utterance duration errors on the English subset of NCSSD. These results support synthesis-loss-guided history selection for contextually appropriate conversational speech synthesis.",
+  "overview": "TAR-CSS learns which preceding utterances help synthesize the current turn and how many to retain. During training, equal-size context comparisons replace the last utterance of a ranked prefix with the next-ranked utterance to supervise score correction. The original ranked-prefix losses provide the best-prefix target for a sample-specific selection threshold. At inference, the learned scores and predicted threshold select history without reference acoustic targets. Local and global post-context modeling combine the selected context with the current utterance. A mixture-of-experts fusion encoder supports text, audio, and visual context, including missing audio or visual inputs when text remains available.",
   "indexTerms": [
     "Conversational Speech Synthesis",
     "Adaptive History Selection",
@@ -52,177 +54,113 @@ window.DEMO_PAPER = {
       "id": "fig-1",
       "label": "Figure 1",
       "title": "TAR-CSS architecture",
-      "src": "assets/figures/paper_20261124/fig-1.png",
-      "pdf": "assets/figures/paper_20261124/fig-1.pdf",
-      "caption": "Overview of TAR-CSS. The modality fusion process generates local and global representations from multimodal inputs. Retrieval scoring and ranked-prefix learning rank historical utterances based on their relationships with the current utterance and select relevant history using a predicted threshold. Post-context modeling integrates the selected historical information to condition the TTS backbone.",
-      "contentDescription": "Text, audio, and visual features are fused into local and global representations. Task-loss-guided ranked-prefix learning selects historical utterances, and post-context modeling conditions the TTS backbone.",
+      "src": "assets/figures/paper_20261214/fig-1.png",
+      "pdf": "assets/figures/paper_20261214/fig-1.pdf",
+      "caption": "Overview of TAR-CSS. Multimodal fusion produces local and global representations. Equal-size adjacent-exchange comparisons supervise retrieval-score correction, while the original ranked prefixes provide the training target for adaptive threshold prediction. Post-context modeling integrates selected history to condition the TTS backbone.",
+      "contentDescription": "TAR-CSS architecture",
       "section": "architecture",
       "sourcePage": 3,
-      "cropPoints": [
-        46.964,
-        54.0708,
-        564.9936,
-        217.262
-      ],
-      "dpi": 450,
-      "sourceType": "embedded raster",
-      "width": 3239,
-      "height": 1021,
-      "originalSrc": "assets/figures/paper_20261124/fig-1-original.png",
-      "originalWidth": 8460,
-      "originalHeight": 2620
+      "sourceType": "Final verified paper figure",
+      "width": 2159,
+      "height": 675
     },
     {
       "id": "fig-2",
       "label": "Figure 2",
-      "title": "Acoustic performance by dialogue-history length",
-      "src": "assets/figures/paper_20261124/fig-2.png",
-      "pdf": "assets/figures/paper_20261124/fig-2.pdf",
-      "caption": "Performance variation with respect to dialogue history length. From left to right, the figures visualize the evaluation results for pitch, energy, and mel-spectrogram, respectively.",
-      "contentDescription": "Pitch, energy, and mel-spectrogram errors across dialogue-history length groups for TAR-CSS and the comparison models.",
+      "title": "Matched MOS and D-MOS responses: comparison models",
+      "src": "assets/figures/paper_20261214/fig-2.png",
+      "pdf": "assets/figures/paper_20261214/fig-2.pdf",
+      "caption": "Paired MOS and D-MOS ratings for TAR-CSS and each comparison model on the DailyTalk dataset. For the same listener and target utterance, a higher rating for TAR-CSS counts as a win, equal ratings as a tie, and a higher rating for the other model as a loss. Segment widths show percentages, and labels give percentages. Each model comparison includes 160 pairs for (a) MOS and 256 pairs for (b) D-MOS.",
+      "contentDescription": "Matched MOS and D-MOS responses: comparison models",
       "section": "results",
       "sourcePage": 7,
-      "cropPoints": [
-        72.67,
-        198.51,
-        539.33,
-        333.6
-      ],
-      "dpi": 450,
-      "sourceType": "native vector",
-      "width": 2917,
-      "height": 845
+      "sourceType": "Final verified paper figure",
+      "width": 1929,
+      "height": 2009
     },
     {
       "id": "fig-3",
       "label": "Figure 3",
-      "title": "D-MOS by dialogue-history length",
-      "src": "assets/figures/paper_20261124/fig-3.png",
-      "pdf": "assets/figures/paper_20261124/fig-3.pdf",
-      "caption": "D-MOS for original and synthesized speech on DailyTalk, grouped by the number of preceding utterances. Each point shows a mean rating based on data from 30 listening-test rounds selected according to the D-MOS of TAR-CSS.",
-      "contentDescription": "D-MOS across four dialogue-history length groups for original speech, TAR-CSS, and seven comparison models.",
+      "title": "Acoustic performance by dialogue-history length",
+      "src": "assets/figures/paper_20261214/fig-3.png",
+      "pdf": "assets/figures/paper_20261214/fig-3.pdf",
+      "caption": "Performance variation with respect to dialogue history length. From left to right, the figures visualize the evaluation results for pitch, energy, and mel-spectrogram, respectively.",
+      "contentDescription": "Acoustic performance by dialogue-history length",
       "section": "results",
       "sourcePage": 8,
-      "cropPoints": [
-        46.964,
-        54.071,
-        302.022,
-        201.853
-      ],
-      "dpi": 450,
-      "sourceType": "native vector",
-      "width": 1595,
-      "height": 925,
-      "sourceNote": "The manuscript caption describes 30 rounds selected according to TAR-CSS D-MOS. This caption is retained as source text, not an independently verified listener-count or random-sampling claim."
+      "sourceType": "Final verified paper figure",
+      "width": 3142,
+      "height": 1031
     },
     {
       "id": "fig-4",
       "label": "Figure 4",
-      "title": "Matched MOS and D-MOS responses: comparison models",
-      "src": "assets/figures/paper_20261124/fig-4.png",
-      "pdf": "assets/figures/paper_20261124/fig-4.pdf",
-      "caption": "Performance variation with respect to dialogue history length. From left to right, the figures visualize the evaluation results for pitch, energy, and mel-spectrogram, respectively.",
-      "contentDescription": "Matched item-response Win/Tie/Loss distributions for TAR-CSS compared with seven synthesis models, shown separately for MOS and D-MOS.",
+      "title": "D-MOS by dialogue-history length",
+      "src": "assets/figures/paper_20261214/fig-4.png",
+      "pdf": "assets/figures/paper_20261214/fig-4.pdf",
+      "caption": "Mean D-MOS for original and synthesized speech on DailyTalk, grouped by history length. Each group contains 64 ratings per model across the selected 32 listening-test sets.",
+      "contentDescription": "D-MOS by dialogue-history length",
       "section": "results",
       "sourcePage": 8,
-      "cropPoints": [
-        53.24,
-        409.95,
-        295.75,
-        662.79
-      ],
-      "dpi": 450,
-      "sourceType": "native vector",
-      "width": 1517,
-      "height": 1581,
-      "sourceNote": "The manuscript’s Fig. 4 caption describes acoustic-history plots, but the embedded graphic shows matched MOS/D-MOS Win/Tie/Loss bars. The figure itself is reproduced unchanged."
+      "sourceType": "Final verified paper figure",
+      "width": 2054,
+      "height": 1326
     },
     {
       "id": "fig-5",
       "label": "Figure 5",
       "title": "Which historical utterances are selected?",
-      "src": "assets/figures/paper_20261124/fig-5.png",
-      "pdf": "assets/figures/paper_20261124/fig-5.pdf",
-      "caption": "Statistical analysis of history-node selection patterns. (a) Selection ratios according to speaker identity, illustrating which speaker’s contextual information is more frequently incorporated into the current utterance. (b) Selection ratios according to the relative temporal distance from the current utterance, showing how frequently history nodes are selected as their positions become more distant in the dialogue history.",
-      "contentDescription": "History selection rates, aggregation-weight shares, and top-weight node shares by speaker, with selection rates and weight shares by relative turn distance.",
+      "src": "assets/figures/paper_20261214/fig-5.png",
+      "pdf": "assets/figures/paper_20261214/fig-5.pdf",
+      "caption": "History selection on DailyTalk dataset. (a) Selection rate, aggregation weight share, and top-weight node share by speaker. (b) Selection rate and aggregation weight share by turn distance.",
+      "contentDescription": "Which historical utterances are selected?",
       "section": "analysis",
       "sourcePage": 9,
-      "cropPoints": [
-        53.24,
-        215.32,
-        295.91,
-        457.99
-      ],
-      "dpi": 450,
-      "sourceType": "native vector",
-      "width": 1518,
-      "height": 1518
+      "sourceType": "Final verified paper figure",
+      "width": 3600,
+      "height": 3600
     },
     {
       "id": "fig-6",
       "label": "Figure 6",
-      "title": "D-MOS by history length: selection ablations",
-      "src": "assets/figures/paper_20261124/fig-6.png",
-      "pdf": "assets/figures/paper_20261124/fig-6.pdf",
-      "caption": "D-MOS for original and synthesized speech on DailyTalk, grouped by the number of preceding utterances. Each point shows a mean rating based on data from 30 listening-test rounds selected according to the D-MOS of TAR-CSS.",
-      "contentDescription": "D-MOS across four dialogue-history length groups for TAR-CSS, w/o Task Loss, w/o Filtering, Top-K Selection, and Low Score selection.",
+      "title": "Matched responses: missing-modality conditions",
+      "src": "assets/figures/paper_20261214/fig-6.png",
+      "pdf": "assets/figures/paper_20261214/fig-6.pdf",
+      "caption": "Paired MOS and D-MOS ratings on the DailyTalk dataset for the full input (T+A+V) and each missing-modality condition. Win, Tie, and Loss denote higher, identical, and lower scores for the full input in pairs matched by listener and target utterance. Segment widths show percentages and labels give percentages. Each comparison includes 160 pairs for MOS in (a) and 256 for D-MOS in (b).",
+      "contentDescription": "Matched responses: missing-modality conditions",
       "section": "analysis",
-      "sourcePage": 10,
-      "cropPoints": [
-        46.964,
-        448.17,
-        302.022,
-        595.96
-      ],
-      "dpi": 450,
-      "sourceType": "native vector",
-      "width": 1595,
-      "height": 924,
-      "sourceNote": "The source caption mentions original speech, but the graphic contains TAR-CSS and four selection ablations. The selected-round statement is manuscript source text, not an independently verified evaluation protocol."
+      "sourcePage": 9,
+      "sourceType": "Final verified paper figure",
+      "width": 1773,
+      "height": 1788
     },
     {
       "id": "fig-7",
       "label": "Figure 7",
-      "title": "Matched responses: missing-modality conditions",
-      "src": "assets/figures/paper_20261124/fig-7.png",
-      "pdf": "assets/figures/paper_20261124/fig-7.pdf",
-      "caption": "D-MOS for original and synthesized speech on DailyTalk, grouped by the number of preceding utterances. Each point shows a mean rating based on data from 30 listening-test rounds selected according to the D-MOS of TAR-CSS.",
-      "contentDescription": "Matched MOS and D-MOS Win/Tie/Loss distributions comparing the full-modality TAR-CSS condition with text+audio, text+vision, and text-only conditions.",
+      "title": "D-MOS by history length: selection ablations",
+      "src": "assets/figures/paper_20261214/fig-7.png",
+      "pdf": "assets/figures/paper_20261214/fig-7.pdf",
+      "caption": "Mean D-MOS by history length for TAR-CSS and its history selection variants on DailyTalk. Each group contains 64 ratings per model across the selected 32 listening-test sets.",
+      "contentDescription": "D-MOS by history length: selection ablations",
       "section": "analysis",
       "sourcePage": 10,
-      "cropPoints": [
-        309.978,
-        257.58,
-        565.036,
-        439.44
-      ],
-      "dpi": 450,
-      "sourceType": "native vector",
-      "width": 1595,
-      "height": 1138,
-      "sourceNote": "The manuscript’s Fig. 7 caption describes a D-MOS history-length plot, but the embedded graphic shows matched MOS/D-MOS Win/Tie/Loss bars for modality conditions. The figure itself is reproduced unchanged."
+      "sourceType": "Final verified paper figure",
+      "width": 2054,
+      "height": 1326
     },
     {
       "id": "fig-8",
       "label": "Figure 8",
-      "title": "Matched responses: task-loss and selection ablations",
-      "src": "assets/figures/paper_20261124/fig-8.png",
-      "pdf": "assets/figures/paper_20261124/fig-8.pdf",
-      "caption": "D-MOS for original and synthesized speech on DailyTalk, grouped by the number of preceding utterances. Each point shows a mean rating based on data from 30 listening-test rounds selected according to the D-MOS of TAR-CSS.",
-      "contentDescription": "Matched MOS and D-MOS Win/Tie/Loss distributions comparing TAR-CSS with w/o Task Loss, w/o Filtering, Top-K Selection, and Low Score.",
+      "title": "Matched responses: rank-correction and selection ablations",
+      "src": "assets/figures/paper_20261214/fig-8.png",
+      "pdf": "assets/figures/paper_20261214/fig-8.pdf",
+      "caption": "Paired MOS and D-MOS ratings for TAR-CSS and each ablation variant on the DailyTalk dataset. Win, Tie, and Loss denote higher, identical, and lower ratings for TAR-CSS in pairs matched by listener and target utterance. Segment widths show percentages and labels give percentages. Each comparison includes 160 pairs for MOS in (a) and 256 for D-MOS in (b).",
+      "contentDescription": "Matched responses: rank-correction and selection ablations",
       "section": "analysis",
-      "sourcePage": 11,
-      "cropPoints": [
-        46.964,
-        510.35,
-        302.03,
-        702.94
-      ],
-      "dpi": 450,
-      "sourceType": "native vector",
-      "width": 1595,
-      "height": 1205,
-      "sourceNote": "The manuscript’s Fig. 8 caption and nearby body reference describe a D-MOS history-length plot, but the embedded graphic shows matched MOS/D-MOS Win/Tie/Loss bars for selection ablations. The figure itself is reproduced unchanged."
+      "sourcePage": 10,
+      "sourceType": "Final verified paper figure",
+      "width": 2108,
+      "height": 1788
     }
   ],
   "tables": [
@@ -232,9 +170,9 @@ window.DEMO_PAPER = {
       "title": "DailyTalk: naturalness, dialogue appropriateness, and acoustic prediction",
       "headers": [
         "Model",
-        "MOS",
-        "D-MOS",
-        "MCD",
+        "MOS ↑",
+        "D-MOS ↑",
+        "MCD ↓",
         "Mel (DTW) ↓",
         "Mel (MAE) ↓",
         "E-DTW ↓",
@@ -246,8 +184,8 @@ window.DEMO_PAPER = {
       "rows": [
         [
           "Original",
-          "\\(4.62 \\pm 0.12\\)",
-          "\\(4.68 \\pm 0.10\\)",
+          "\\(4.58 \\pm 0.13\\)",
+          "\\(4.62 \\pm 0.08\\)",
           "-",
           "-",
           "-",
@@ -258,9 +196,9 @@ window.DEMO_PAPER = {
           "-"
         ],
         [
-          "DailyTalk [15]",
-          "\\(3.45 \\pm 0.14\\)",
-          "\\(3.73 \\pm 0.17\\)",
+          "DailyTalk",
+          "\\(3.49 \\pm 0.12\\)",
+          "\\(3.68 \\pm 0.11\\)",
           "9.2942",
           "0.8112",
           "0.9017",
@@ -268,12 +206,12 @@ window.DEMO_PAPER = {
           "0.4301",
           "0.3314",
           "0.3264",
-          "0.2535"
+          "0.3723"
         ],
         [
-          "FC-Talker [16]",
-          "\\(3.60 \\pm 0.16\\)",
-          "\\(3.63 \\pm 0.19\\)",
+          "FC-Talker",
+          "\\(3.60 \\pm 0.15\\)",
+          "\\(3.57 \\pm 0.10\\)",
           "9.2593",
           "0.8026",
           "0.8971",
@@ -281,12 +219,12 @@ window.DEMO_PAPER = {
           "0.4376",
           "0.3555",
           "0.3503",
-          "0.2575"
+          "0.3706"
         ],
         [
-          "DialogueGCN [20]",
-          "\\(3.53 \\pm 0.16\\)",
-          "\\(3.56 \\pm 0.18\\)",
+          "DialogueGCN",
+          "\\(3.52 \\pm 0.15\\)",
+          "\\(3.57 \\pm 0.12\\)",
           "9.3608",
           "0.8188",
           "0.8996",
@@ -294,25 +232,25 @@ window.DEMO_PAPER = {
           "0.4461",
           "0.3447",
           "0.3419",
-          "0.2621"
+          "0.3158"
         ],
         [
-          "MSRGCN [21]",
-          "\\(3.67 \\pm 0.19\\)",
-          "\\(3.79 \\pm 0.20\\)",
+          "MSRGCN",
+          "\\(3.65 \\pm 0.18\\)",
+          "\\(3.67 \\pm 0.12\\)",
           "9.2819",
           "0.8413",
-          "0.9146",
+          "0.9292",
           "0.4071",
           "0.4445",
           "0.3451",
           "0.3462",
-          "0.2649"
+          "0.3358"
         ],
         [
-          "ECSS [22]",
-          "\\(3.65 \\pm 0.16\\)",
-          "\\(3.61 \\pm 0.21\\)",
+          "ECSS",
+          "\\(3.63 \\pm 0.15\\)",
+          "\\(3.57 \\pm 0.14\\)",
           "9.3526",
           "0.8202",
           "0.9096",
@@ -320,12 +258,12 @@ window.DEMO_PAPER = {
           "0.4388",
           "0.3527",
           "0.3510",
-          "0.2550"
+          "0.3847"
         ],
         [
-          "I3-CSS [18]",
-          "\\(3.56 \\pm 0.12\\)",
-          "\\(3.66 \\pm 0.20\\)",
+          "I³-CSS",
+          "\\(3.54 \\pm 0.12\\)",
+          "\\(3.63 \\pm 0.11\\)",
           "9.3503",
           "0.8107",
           "0.8915",
@@ -333,12 +271,12 @@ window.DEMO_PAPER = {
           "0.4302",
           "0.3500",
           "0.3458",
-          "0.2508"
+          "0.3708"
         ],
         [
-          "RADKA-CSS [23]",
+          "RADKA-CSS",
           "\\(3.65 \\pm 0.16\\)",
-          "\\(3.80 \\pm 0.14\\)",
+          "\\(3.70 \\pm 0.09\\)",
           "9.3317",
           "0.8390",
           "0.9146",
@@ -346,20 +284,20 @@ window.DEMO_PAPER = {
           "0.4535",
           "0.3562",
           "0.3483",
-          "0.2512"
+          "0.3134"
         ],
         [
           "TAR-CSS (Ours)",
-          "\\(3.71 \\pm 0.13\\)",
-          "\\(4.25 \\pm 0.10\\)",
-          "9.0415",
-          "0.7429",
-          "0.8281",
-          "0.3796",
-          "0.4220",
-          "0.3182",
-          "0.3165",
-          "0.2528"
+          "\\(3.68 \\pm 0.16\\)",
+          "\\(3.86 \\pm 0.11\\)",
+          "9.0633",
+          "0.7442",
+          "0.8291",
+          "0.3846",
+          "0.4264",
+          "0.3170",
+          "0.3172",
+          "0.2520"
         ]
       ],
       "directions": [
@@ -375,13 +313,13 @@ window.DEMO_PAPER = {
         "min",
         "min"
       ],
-      "note": "MOS and D-MOS are reported with 95% confidence intervals as printed in the manuscript. Higher MOS and D-MOS and lower MCD are better. Except for duration, DTW metrics use target-free inference and MAE metrics use reference phoneme durations. Original is the natural-speech reference and is excluded from the synthesis-model best-value comparison.",
+      "note": "MOS and D-MOS are reported as mean ± 95% confidence-interval half-width for the selected 32 sets per metric (160 MOS and 256 D-MOS responses per model). The number of sets is not the number of unique listeners. D-MAE is absolute utterance-duration error in seconds. Original is a natural-speech reference and is excluded from best-value highlighting among synthesis systems.",
       "sourcePage": 7,
       "numericRows": [
         [
           null,
+          4.58,
           4.62,
-          4.68,
           null,
           null,
           null,
@@ -393,8 +331,8 @@ window.DEMO_PAPER = {
         ],
         [
           null,
-          3.45,
-          3.73,
+          3.49,
+          3.68,
           9.2942,
           0.8112,
           0.9017,
@@ -402,12 +340,12 @@ window.DEMO_PAPER = {
           0.4301,
           0.3314,
           0.3264,
-          0.2535
+          0.3723
         ],
         [
           null,
           3.6,
-          3.63,
+          3.57,
           9.2593,
           0.8026,
           0.8971,
@@ -415,12 +353,12 @@ window.DEMO_PAPER = {
           0.4376,
           0.3555,
           0.3503,
-          0.2575
+          0.3706
         ],
         [
           null,
-          3.53,
-          3.56,
+          3.52,
+          3.57,
           9.3608,
           0.8188,
           0.8996,
@@ -428,25 +366,25 @@ window.DEMO_PAPER = {
           0.4461,
           0.3447,
           0.3419,
-          0.2621
-        ],
-        [
-          null,
-          3.67,
-          3.79,
-          9.2819,
-          0.8413,
-          0.9146,
-          0.4071,
-          0.4445,
-          0.3451,
-          0.3462,
-          0.2649
+          0.3158
         ],
         [
           null,
           3.65,
-          3.61,
+          3.67,
+          9.2819,
+          0.8413,
+          0.9292,
+          0.4071,
+          0.4445,
+          0.3451,
+          0.3462,
+          0.3358
+        ],
+        [
+          null,
+          3.63,
+          3.57,
           9.3526,
           0.8202,
           0.9096,
@@ -454,12 +392,12 @@ window.DEMO_PAPER = {
           0.4388,
           0.3527,
           0.351,
-          0.255
+          0.3847
         ],
         [
           null,
-          3.56,
-          3.66,
+          3.54,
+          3.63,
           9.3503,
           0.8107,
           0.8915,
@@ -467,12 +405,12 @@ window.DEMO_PAPER = {
           0.4302,
           0.35,
           0.3458,
-          0.2508
+          0.3708
         ],
         [
           null,
           3.65,
-          3.8,
+          3.7,
           9.3317,
           0.839,
           0.9146,
@@ -480,30 +418,30 @@ window.DEMO_PAPER = {
           0.4535,
           0.3562,
           0.3483,
-          0.2512
+          0.3134
         ],
         [
           null,
-          3.71,
-          4.25,
-          9.0415,
-          0.7429,
-          0.8281,
-          0.3796,
-          0.422,
-          0.3182,
-          0.3165,
-          0.2528
+          3.68,
+          3.86,
+          9.0633,
+          0.7442,
+          0.8291,
+          0.3846,
+          0.4264,
+          0.317,
+          0.3172,
+          0.252
         ]
       ],
       "referenceRows": [
         0
       ],
       "rankingMode": "columns",
-      "source": "TAR_CSS_TASLP-3.pdf",
+      "source": "Final verified tables, 2026-12-14",
       "dataset": "DailyTalk",
       "section": "results",
-      "caption": "Model performance comparison using mel-level objective metrics. Except for duration, DTW-based metrics are computed from target-free inference, whereas MAE-based metrics are evaluated using the target duration to ensure a fair comparison across models.",
+      "caption": "Listening-test scores and acoustic errors on DailyTalk. Mel-MAE, E-MAE, and P-MAE use reference phoneme durations; DTW-based errors and D-MAE use target-free inference.",
       "bestCells": [
         {
           "row": 8,
@@ -542,7 +480,7 @@ window.DEMO_PAPER = {
           "column": 9
         },
         {
-          "row": 6,
+          "row": 8,
           "column": 10
         }
       ]
@@ -559,52 +497,52 @@ window.DEMO_PAPER = {
       ],
       "rows": [
         [
-          "DailyTalk [15]",
+          "DailyTalk",
           "0.6213",
           "0.0933",
           "0.7078"
         ],
         [
-          "FC-Talker [16]",
+          "FC-Talker",
           "0.6327",
           "0.0950",
           "0.7145"
         ],
         [
-          "DialogueGCN [20]",
+          "DialogueGCN",
           "0.6270",
           "0.1016",
           "0.7067"
         ],
         [
-          "MSRGCN [21]",
+          "MSRGCN",
           "0.5953",
           "0.0952",
           "0.6863"
         ],
         [
-          "ECSS [22]",
+          "ECSS",
           "0.6085",
           "0.1015",
           "0.7148"
         ],
         [
-          "I³-CSS [18]",
+          "I³-CSS",
           "0.6133",
           "0.0968",
           "0.7095"
         ],
         [
-          "RADKA-CSS [23]",
+          "RADKA-CSS",
           "0.6304",
           "0.0974",
           "0.7048"
         ],
         [
           "TAR-CSS (Ours)",
-          "0.6304",
-          "0.0940",
-          "0.7275"
+          "0.6297",
+          "0.0933",
+          "0.7260"
         ]
       ],
       "directions": [
@@ -660,14 +598,14 @@ window.DEMO_PAPER = {
         ],
         [
           null,
-          0.6304,
-          0.094,
-          0.7275
+          0.6297,
+          0.0933,
+          0.726
         ]
       ],
       "referenceRows": [],
       "rankingMode": "columns",
-      "source": "TAR_CSS_TASLP-3.pdf",
+      "source": "Final verified tables, 2026-12-14",
       "dataset": "DailyTalk",
       "section": "results",
       "caption": "Waveform-level performance comparison on DailyTalk. All synthesized mel-spectrograms are reconstructed using the same HiFi-GAN vocoder.",
@@ -678,6 +616,10 @@ window.DEMO_PAPER = {
         },
         {
           "row": 0,
+          "column": 2
+        },
+        {
+          "row": 7,
           "column": 2
         },
         {
@@ -705,108 +647,108 @@ window.DEMO_PAPER = {
       ],
       "rows": [
         [
-          "DailyTalk [15]",
+          "DailyTalk",
           "1.9248",
           "2.3175",
           "0.2548",
           "0.7913",
           "0.3030",
           "0.4781",
-          "0.2292",
+          "0.9051",
           "0.0243",
           "0.6867",
           "0.1098"
         ],
         [
-          "FC-Talker [16]",
+          "FC-Talker",
           "1.9237",
           "2.3305",
           "0.2538",
           "0.8131",
           "0.3046",
           "0.4983",
-          "0.2357",
+          "0.8788",
           "0.0229",
           "0.6924",
           "0.1279"
         ],
         [
-          "DialogueGCN [20]",
+          "DialogueGCN",
           "1.9258",
           "2.3441",
           "0.2626",
           "0.8626",
           "0.4041",
           "0.5629",
-          "0.2357",
+          "0.8982",
           "0.0189",
           "0.6980",
           "0.1077"
         ],
         [
-          "MSRGCN [21]",
+          "MSRGCN",
           "1.9161",
           "2.3378",
           "0.2278",
           "0.7515",
           "0.3950",
           "0.5743",
-          "0.2273",
+          "0.8900",
           "0.0131",
           "0.6939",
           "0.2103"
         ],
         [
-          "ECSS [22]",
+          "ECSS",
           "1.9056",
           "2.4326",
           "0.2360",
           "0.7850",
           "0.2985",
           "0.5570",
-          "0.2306",
+          "0.8879",
           "0.0238",
           "0.6861",
           "0.1153"
         ],
         [
-          "I³-CSS [18]",
+          "I³-CSS",
           "1.9127",
           "2.3157",
           "0.2454",
           "0.7766",
           "0.2962",
           "0.5384",
-          "0.2270",
+          "0.8906",
           "0.0250",
           "0.6904",
           "0.1085"
         ],
         [
-          "RADKA-CSS [23]",
+          "RADKA-CSS",
           "1.9516",
           "2.4340",
           "0.2398",
           "0.7305",
           "0.3600",
           "0.5851",
-          "0.2481",
+          "0.9554",
           "0.0138",
           "0.6963",
           "0.1090"
         ],
         [
           "TAR-CSS (Ours)",
-          "1.9011",
-          "2.2434",
-          "0.2289",
-          "0.7429",
-          "0.2929",
-          "0.4429",
-          "0.2132",
-          "0.0199",
-          "0.6974",
-          "0.1074"
+          "1.8965",
+          "2.2815",
+          "0.2268",
+          "0.7242",
+          "0.2990",
+          "0.4832",
+          "0.8431",
+          "0.0210",
+          "0.7010",
+          "0.1098"
         ]
       ],
       "directions": [
@@ -822,8 +764,8 @@ window.DEMO_PAPER = {
         "max",
         "min"
       ],
-      "note": "All models are trained on DailyTalk and evaluated on NCSSD without additional training or adaptation. The first seven metrics evaluate acoustic prediction; the final three evaluate reconstructed waveforms. WER is a fraction.",
-      "sourcePage": 9,
+      "note": "All models were trained on DailyTalk and evaluated on English NCSSD without additional training or adaptation. D-MAE is absolute utterance-duration error in seconds; WER is a fraction.",
+      "sourcePage": 8,
       "numericRows": [
         [
           null,
@@ -833,7 +775,7 @@ window.DEMO_PAPER = {
           0.7913,
           0.303,
           0.4781,
-          0.2292,
+          0.9051,
           0.0243,
           0.6867,
           0.1098
@@ -846,7 +788,7 @@ window.DEMO_PAPER = {
           0.8131,
           0.3046,
           0.4983,
-          0.2357,
+          0.8788,
           0.0229,
           0.6924,
           0.1279
@@ -859,7 +801,7 @@ window.DEMO_PAPER = {
           0.8626,
           0.4041,
           0.5629,
-          0.2357,
+          0.8982,
           0.0189,
           0.698,
           0.1077
@@ -872,7 +814,7 @@ window.DEMO_PAPER = {
           0.7515,
           0.395,
           0.5743,
-          0.2273,
+          0.89,
           0.0131,
           0.6939,
           0.2103
@@ -885,7 +827,7 @@ window.DEMO_PAPER = {
           0.785,
           0.2985,
           0.557,
-          0.2306,
+          0.8879,
           0.0238,
           0.6861,
           0.1153
@@ -898,7 +840,7 @@ window.DEMO_PAPER = {
           0.7766,
           0.2962,
           0.5384,
-          0.227,
+          0.8906,
           0.025,
           0.6904,
           0.1085
@@ -911,28 +853,28 @@ window.DEMO_PAPER = {
           0.7305,
           0.36,
           0.5851,
-          0.2481,
+          0.9554,
           0.0138,
           0.6963,
           0.109
         ],
         [
           null,
-          1.9011,
-          2.2434,
-          0.2289,
-          0.7429,
-          0.2929,
-          0.4429,
-          0.2132,
-          0.0199,
-          0.6974,
-          0.1074
+          1.8965,
+          2.2815,
+          0.2268,
+          0.7242,
+          0.299,
+          0.4832,
+          0.8431,
+          0.021,
+          0.701,
+          0.1098
         ]
       ],
       "referenceRows": [],
       "rankingMode": "columns",
-      "source": "TAR_CSS_TASLP-3.pdf",
+      "source": "Final verified tables, 2026-12-14",
       "dataset": "NCSSD (CL-EN and RC-EN)",
       "section": "results",
       "columnGroups": [
@@ -958,19 +900,19 @@ window.DEMO_PAPER = {
           "column": 2
         },
         {
-          "row": 3,
+          "row": 7,
           "column": 3
         },
         {
-          "row": 6,
+          "row": 7,
           "column": 4
         },
         {
-          "row": 7,
+          "row": 5,
           "column": 5
         },
         {
-          "row": 7,
+          "row": 0,
           "column": 6
         },
         {
@@ -982,11 +924,11 @@ window.DEMO_PAPER = {
           "column": 8
         },
         {
-          "row": 2,
+          "row": 7,
           "column": 9
         },
         {
-          "row": 7,
+          "row": 2,
           "column": 10
         }
       ]
@@ -1015,61 +957,61 @@ window.DEMO_PAPER = {
           "✓",
           "✓",
           "✓",
-          "\\(3.71 \\pm 0.13\\)",
-          "\\(4.25 \\pm 0.10\\)",
-          "0.7429",
-          "0.8281",
-          "9.0415",
-          "0.3796",
-          "0.4220",
-          "0.3182",
-          "0.3165",
-          "0.2528"
+          "\\(3.68 \\pm 0.16\\)",
+          "\\(3.86 \\pm 0.11\\)",
+          "0.7442",
+          "0.8291",
+          "9.0633",
+          "0.3846",
+          "0.4264",
+          "0.3170",
+          "0.3172",
+          "0.2520"
         ],
         [
           "✓",
           "✓",
           "",
-          "\\(3.67 \\pm 0.16\\)",
-          "\\(4.13 \\pm 0.12\\)",
-          "0.7421",
-          "0.8279",
-          "9.0381",
-          "0.3798",
-          "0.4223",
-          "0.3181",
-          "0.3168",
-          "0.2527"
+          "\\(3.73 \\pm 0.19\\)",
+          "\\(3.85 \\pm 0.11\\)",
+          "0.7442",
+          "0.8291",
+          "9.0676",
+          "0.3852",
+          "0.4262",
+          "0.3158",
+          "0.3162",
+          "0.2521"
         ],
         [
           "✓",
           "",
           "✓",
-          "\\(3.68 \\pm 0.14\\)",
-          "\\(4.11 \\pm 0.12\\)",
-          "0.7464",
-          "0.8324",
-          "9.0430",
-          "0.3864",
-          "0.4303",
-          "0.3215",
-          "0.3195",
-          "0.2498"
+          "\\(3.69 \\pm 0.18\\)",
+          "\\(3.82 \\pm 0.10\\)",
+          "0.7481",
+          "0.8337",
+          "9.0659",
+          "0.3926",
+          "0.4361",
+          "0.3220",
+          "0.3220",
+          "0.2497"
         ],
         [
           "✓",
           "",
           "",
-          "\\(3.64 \\pm 0.14\\)",
-          "\\(4.13 \\pm 0.13\\)",
-          "0.7470",
-          "0.8329",
-          "9.0448",
-          "0.3880",
-          "0.4316",
-          "0.3215",
-          "0.3192",
-          "0.2503"
+          "\\(3.68 \\pm 0.16\\)",
+          "\\(3.81 \\pm 0.11\\)",
+          "0.7490",
+          "0.8347",
+          "9.0906",
+          "0.3931",
+          "0.4356",
+          "0.3152",
+          "0.3156",
+          "0.2521"
         ]
       ],
       "directions": [
@@ -1087,79 +1029,79 @@ window.DEMO_PAPER = {
         "min",
         "min"
       ],
-      "note": "Checkmarks identify available modalities; blank cells identify unavailable modalities. Text is always available. Missing audio and/or vision is removed from the entire dialogue context. MOS and D-MOS retain the manuscript table’s 95% confidence intervals.",
-      "sourcePage": 10,
+      "note": "Text is always available. Missing audio and/or vision is removed from the entire dialogue context. MOS and D-MOS show the updated 32-set means and 95% confidence intervals.",
+      "sourcePage": 9,
       "numericRows": [
         [
           null,
           null,
           null,
-          3.71,
-          4.25,
-          0.7429,
-          0.8281,
-          9.0415,
-          0.3796,
-          0.422,
-          0.3182,
-          0.3165,
-          0.2528
+          3.68,
+          3.86,
+          0.7442,
+          0.8291,
+          9.0633,
+          0.3846,
+          0.4264,
+          0.317,
+          0.3172,
+          0.252
         ],
         [
           null,
           null,
           null,
-          3.67,
-          4.13,
-          0.7421,
-          0.8279,
-          9.0381,
-          0.3798,
-          0.4223,
-          0.3181,
-          0.3168,
-          0.2527
+          3.73,
+          3.85,
+          0.7442,
+          0.8291,
+          9.0676,
+          0.3852,
+          0.4262,
+          0.3158,
+          0.3162,
+          0.2521
+        ],
+        [
+          null,
+          null,
+          null,
+          3.69,
+          3.82,
+          0.7481,
+          0.8337,
+          9.0659,
+          0.3926,
+          0.4361,
+          0.322,
+          0.322,
+          0.2497
         ],
         [
           null,
           null,
           null,
           3.68,
-          4.11,
-          0.7464,
-          0.8324,
-          9.043,
-          0.3864,
-          0.4303,
-          0.3215,
-          0.3195,
-          0.2498
-        ],
-        [
-          null,
-          null,
-          null,
-          3.64,
-          4.13,
-          0.747,
-          0.8329,
-          9.0448,
-          0.388,
-          0.4316,
-          0.3215,
-          0.3192,
-          0.2503
+          3.81,
+          0.749,
+          0.8347,
+          9.0906,
+          0.3931,
+          0.4356,
+          0.3152,
+          0.3156,
+          0.2521
         ]
       ],
       "referenceRows": [],
       "rankingMode": "columns",
-      "source": "TAR_CSS_TASLP-3.pdf",
+      "source": "Final verified tables, 2026-12-14",
       "dataset": "DailyTalk",
       "section": "analysis",
       "caption": "Ablation study on the modality fusion encoder under missing-modality scenarios. Text is always available, while audio and/or visual modalities are entirely missing from the dialogue context. Checkmarks indicate the available modalities.",
       "bestCells": [
         {
-          "row": 0,
+          "row": 1,
           "column": 3
         },
         {
@@ -1167,15 +1109,23 @@ window.DEMO_PAPER = {
           "column": 4
         },
         {
+          "row": 0,
+          "column": 5
+        },
+        {
           "row": 1,
           "column": 5
+        },
+        {
+          "row": 0,
+          "column": 6
         },
         {
           "row": 1,
           "column": 6
         },
         {
-          "row": 1,
+          "row": 0,
           "column": 7
         },
         {
@@ -1183,15 +1133,15 @@ window.DEMO_PAPER = {
           "column": 8
         },
         {
-          "row": 0,
+          "row": 1,
           "column": 9
         },
         {
-          "row": 1,
+          "row": 3,
           "column": 10
         },
         {
-          "row": 0,
+          "row": 3,
           "column": 11
         },
         {
@@ -1203,7 +1153,7 @@ window.DEMO_PAPER = {
     {
       "id": "table-5",
       "label": "Table V",
-      "title": "Task-loss supervision and history-selection ablation",
+      "title": "Rank correction and history-selection ablation",
       "headers": [
         "Model",
         "MOS ↑",
@@ -1219,63 +1169,63 @@ window.DEMO_PAPER = {
       "rows": [
         [
           "TAR-CSS (Ours)",
-          "\\(3.70 \\pm 0.13\\)",
-          "\\(4.25 \\pm 0.10\\)",
-          "0.7429",
-          "0.8281",
-          "0.3796",
-          "0.4220",
-          "0.3182",
-          "0.3165",
-          "0.2528"
+          "\\(3.68 \\pm 0.16\\)",
+          "\\(3.86 \\pm 0.11\\)",
+          "0.7442",
+          "0.8291",
+          "0.3846",
+          "0.4264",
+          "0.3170",
+          "0.3172",
+          "0.2520"
         ],
         [
-          "w/o Task Loss",
-          "\\(3.45 \\pm 0.13\\)",
-          "\\(3.80 \\pm 0.16\\)",
-          "0.8043",
-          "0.8809",
-          "0.3749",
-          "0.4361",
-          "0.3365",
-          "0.3351",
-          "0.2597"
+          "w/o Rank Correction",
+          "\\(3.56 \\pm 0.16\\)",
+          "\\(3.73 \\pm 0.12\\)",
+          "0.7993",
+          "0.8800",
+          "0.3982",
+          "0.4439",
+          "0.3293",
+          "0.3296",
+          "0.3997"
         ],
         [
-          "w/o Filtering",
-          "\\(3.73 \\pm 0.14\\)",
-          "\\(3.91 \\pm 0.16\\)",
+          "w/o Rank Correction & Filtering",
+          "\\(3.72 \\pm 0.13\\)",
+          "\\(3.76 \\pm 0.13\\)",
           "0.8148",
           "0.8978",
           "0.3892",
           "0.4318",
           "0.3398",
-          "0.3170",
-          "0.2608"
+          "0.3368",
+          "0.4063"
         ],
         [
-          "Top-K Selection (\\(K = 5\\))",
-          "\\(3.66 \\pm 0.12\\)",
-          "\\(3.79 \\pm 0.13\\)",
+          "Top-K Selection (K=5)",
+          "\\(3.63 \\pm 0.15\\)",
+          "\\(3.69 \\pm 0.10\\)",
           "0.8207",
           "0.9067",
           "0.4067",
           "0.4518",
           "0.3518",
-          "0.3795",
-          "0.2495"
+          "0.3495",
+          "0.4138"
         ],
         [
           "Low Score",
-          "\\(3.64 \\pm 0.16\\)",
-          "\\(3.98 \\pm 0.15\\)",
-          "0.8150",
-          "0.8957",
-          "0.4045",
-          "0.4500",
-          "0.3391",
-          "0.3397",
-          "0.2616"
+          "\\(3.58 \\pm 0.16\\)",
+          "\\(3.71 \\pm 0.10\\)",
+          "0.8075",
+          "0.8920",
+          "0.4033",
+          "0.4489",
+          "0.3432",
+          "0.3411",
+          "0.3937"
         ]
       ],
       "directions": [
@@ -1290,76 +1240,76 @@ window.DEMO_PAPER = {
         "min",
         "min"
       ],
-      "note": "Low Score uses the trained TAR-CSS model and retains historical utterances with scores below the predicted threshold at inference. The source table says bold indicates the best value for each metric. TAR-CSS MOS is 3.70 in this table, versus 3.71 in Tables I and IV; each table is reproduced as printed.",
+      "note": "Low Score uses the trained TAR-CSS model and retains history below the predicted threshold. The combined ablation removes rank correction and adaptive filtering. Top-K Selection uses K=5. Green cells indicate the best displayed value, including ties.",
       "sourcePage": 10,
       "numericRows": [
         [
           null,
-          3.7,
-          4.25,
-          0.7429,
-          0.8281,
-          0.3796,
-          0.422,
-          0.3182,
-          0.3165,
-          0.2528
+          3.68,
+          3.86,
+          0.7442,
+          0.8291,
+          0.3846,
+          0.4264,
+          0.317,
+          0.3172,
+          0.252
         ],
         [
           null,
-          3.45,
-          3.8,
-          0.8043,
-          0.8809,
-          0.3749,
-          0.4361,
-          0.3365,
-          0.3351,
-          0.2597
-        ],
-        [
-          null,
+          3.56,
           3.73,
-          3.91,
+          0.7993,
+          0.88,
+          0.3982,
+          0.4439,
+          0.3293,
+          0.3296,
+          0.3997
+        ],
+        [
+          null,
+          3.72,
+          3.76,
           0.8148,
           0.8978,
           0.3892,
           0.4318,
           0.3398,
-          0.317,
-          0.2608
+          0.3368,
+          0.4063
         ],
         [
           null,
-          3.66,
-          3.79,
+          3.63,
+          3.69,
           0.8207,
           0.9067,
           0.4067,
           0.4518,
           0.3518,
-          0.3795,
-          0.2495
+          0.3495,
+          0.4138
         ],
         [
           null,
-          3.64,
-          3.98,
-          0.815,
-          0.8957,
-          0.4045,
-          0.45,
-          0.3391,
-          0.3397,
-          0.2616
+          3.58,
+          3.71,
+          0.8075,
+          0.892,
+          0.4033,
+          0.4489,
+          0.3432,
+          0.3411,
+          0.3937
         ]
       ],
       "referenceRows": [],
       "rankingMode": "columns",
-      "source": "TAR_CSS_TASLP-3.pdf",
+      "source": "Final verified tables, 2026-12-14",
       "dataset": "DailyTalk",
       "section": "analysis",
-      "caption": "Ablation of task-loss supervision and history selection on DailyTalk. Low Score uses the trained TAR-CSS model and selects historical utterances with scores below the predicted threshold at inference. Bold indicates the best value for each metric.",
+      "caption": "Ablation of rank correction and history selection on DailyTalk. Low Score selects historical utterances below the predicted threshold at inference.",
       "bestCells": [
         {
           "row": 2,
@@ -1378,7 +1328,7 @@ window.DEMO_PAPER = {
           "column": 4
         },
         {
-          "row": 1,
+          "row": 0,
           "column": 5
         },
         {
@@ -1394,7 +1344,7 @@ window.DEMO_PAPER = {
           "column": 8
         },
         {
-          "row": 3,
+          "row": 0,
           "column": 9
         }
       ]
@@ -1402,7 +1352,7 @@ window.DEMO_PAPER = {
     {
       "id": "table-6",
       "label": "Table VI",
-      "title": "Target-threshold versus predicted-threshold acoustic errors",
+      "title": "Predicted versus oracle threshold acoustic errors",
       "headers": [
         "Metric",
         "T+A+V",
@@ -1413,59 +1363,59 @@ window.DEMO_PAPER = {
       "rows": [
         [
           "\\(\\Delta\\) MCD",
-          "0.0137",
-          "0.0071",
-          "0.0139",
+          "0.0037",
+          "0.0088",
+          "0.0037",
+          "0.0154"
+        ],
+        [
+          "\\(\\Delta\\) Mel-DTW",
+          "0.0033",
+          "0.0035",
+          "0.0037",
+          "0.0039"
+        ],
+        [
+          "\\(\\Delta\\) Mel-MAE",
+          "0.0044",
+          "0.0046",
+          "0.0049",
           "0.0052"
         ],
         [
-          "\\(\\Delta\\) Mel (DTW)",
-          "0.0053",
-          "0.0049",
-          "0.0023",
-          "0.0016"
-        ],
-        [
-          "\\(\\Delta\\) Mel (MAE)",
-          "0.0056",
-          "0.0060",
-          "0.0024",
-          "0.0015"
-        ],
-        [
           "\\(\\Delta\\) E-DTW",
-          "0.0141",
-          "0.0140",
-          "0.0051",
-          "0.0035"
+          "0.0104",
+          "0.0104",
+          "0.0095",
+          "0.0107"
         ],
         [
           "\\(\\Delta\\) E-MAE",
-          "0.0161",
-          "0.0160",
-          "0.0062",
-          "0.0045"
+          "0.0117",
+          "0.0110",
+          "0.0111",
+          "0.0121"
         ],
         [
           "\\(\\Delta\\) P-DTW",
+          "0.0016",
           "0.0011",
-          "0.0017",
-          "0.0017",
-          "0.0022"
+          "0.0031",
+          "0.0006"
         ],
         [
           "\\(\\Delta\\) P-MAE",
-          "0.0009",
-          "0.0014",
-          "0.0009",
-          "0.0012"
+          "0.0015",
+          "0.0010",
+          "0.0031",
+          "0.0001"
         ],
         [
           "\\(\\Delta\\) D-MAE",
-          "0.0003",
-          "0.0003",
-          "0.0001",
-          "0.0004"
+          "0.0031",
+          "0.0037",
+          "0.0011",
+          "0.0030"
         ]
       ],
       "directions": [
@@ -1475,83 +1425,81 @@ window.DEMO_PAPER = {
         null,
         null
       ],
-      "note": "Each entry is the target-threshold error minus the predicted-threshold error: \\[\\Delta M = M(\\tau^\\star) - M(\\hat{\\tau})\\] Here \\(M\\) is the indicated acoustic metric, \\(\\tau^\\star\\) is the target threshold, and \\(\\hat{\\tau}\\) is the predicted threshold. T, A, and V denote text, audio, and vision. Positive differences mean the predicted threshold yields lower errors. These are differences across distinct metrics, so no column-wise best value is highlighted.",
-      "sourcePage": 11,
+      "note": "Each entry reports predicted-threshold error minus oracle-threshold error: \\[\\Delta M=M(\\hat{\\tau})-M(\\tau^\\star).\\] Here \\(M\\) is the acoustic metric, \\(\\hat{\\tau}\\) the predicted threshold, and \\(\\tau^\\star\\) the oracle threshold. No column-wise best value is highlighted because rows use different metrics.",
+      "sourcePage": 10,
       "numericRows": [
         [
           null,
-          0.0137,
-          0.0071,
-          0.0139,
+          0.0037,
+          0.0088,
+          0.0037,
+          0.0154
+        ],
+        [
+          null,
+          0.0033,
+          0.0035,
+          0.0037,
+          0.0039
+        ],
+        [
+          null,
+          0.0044,
+          0.0046,
+          0.0049,
           0.0052
         ],
         [
           null,
-          0.0053,
-          0.0049,
-          0.0023,
-          0.0016
+          0.0104,
+          0.0104,
+          0.0095,
+          0.0107
         ],
         [
           null,
-          0.0056,
-          0.006,
-          0.0024,
-          0.0015
+          0.0117,
+          0.011,
+          0.0111,
+          0.0121
         ],
         [
           null,
-          0.0141,
-          0.014,
-          0.0051,
-          0.0035
-        ],
-        [
-          null,
-          0.0161,
-          0.016,
-          0.0062,
-          0.0045
-        ],
-        [
-          null,
+          0.0016,
           0.0011,
-          0.0017,
-          0.0017,
-          0.0022
+          0.0031,
+          0.0006
         ],
         [
           null,
-          0.0009,
-          0.0014,
-          0.0009,
-          0.0012
+          0.0015,
+          0.001,
+          0.0031,
+          0.0001
         ],
         [
           null,
-          0.0003,
-          0.0003,
-          0.0001,
-          0.0004
+          0.0031,
+          0.0037,
+          0.0011,
+          0.003
         ]
       ],
       "referenceRows": [],
       "rankingMode": "none",
-      "source": "TAR_CSS_TASLP-3.pdf",
+      "source": "Final verified tables, 2026-12-14",
       "dataset": "DailyTalk",
       "section": "analysis",
-      "caption": "Differences in acoustic metrics between the target and predicted thresholds under each modality condition. Each entry reports \\(\\Delta M\\) for metric \\(M\\), defined as the target-threshold error minus the predicted-threshold error. T, A, and V denote text, audio, and vision, respectively.",
-      "sourceCaption": "Differences in acoustic metrics between the target and predicted thresholds under each modality condition. Each entry reports \\(\\Delta M = M(\\tau^\\star) - M(\\hat{\\tau})\\) for metric \\(M\\). T, A, and V denote text, audio, and vision, respectively.",
+      "caption": "Differences in acoustic metrics between predicted and oracle thresholds. Positive values indicate lower errors with the oracle threshold. T, A, and V denote text, audio, and vision.",
       "bestCells": []
     }
   ],
   "links": {},
   "dataNotes": [
-    "All six tables are transcribed from the supplied 13-page manuscript; values and confidence intervals are not replaced by existing site content.",
-    "Objective metric strings retain the printed four decimal places. numericRows contains point estimates solely for comparison and accessibility.",
-    "directions is aligned with headers and contains min, max, or null. bestCells is zero-indexed. All tied best values are included.",
-    "Original in Table I is a natural-speech reference and is excluded from generated-system ranking. Table VI has no meaningful column-wise best because its rows use different metrics.",
-    "The PDF contains eight labeled figures, six tables, and no appendix pages. Its references to Appendix ?? cannot be resolved from this file.",
-    "Figure captions are preserved as manuscript source text; contentDescription describes the actual visible graphic. Source discrepancies are documented in the private extraction audit."
+    "Tables and figures reflect the final verified results updated on 2026-12-14.",
+    "Listening-test aggregates use the selected 32 sets per metric, with 160 MOS and 256 D-MOS responses per model. The selected cohort is not an unselected random sample.",
+    "Confidence intervals follow the evaluation results page. Win/tie/loss figures report matched-response percentages, not significance tests.",
+    "Best-value highlighting excludes Original and includes ties at the displayed precision. Table VI reports differences and has no best-value highlighting.",
+    "D-MAE denotes absolute utterance-duration error in seconds."
   ]
 };

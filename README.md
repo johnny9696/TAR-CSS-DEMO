@@ -2,42 +2,42 @@
 
 [Live demo](https://johnny9696.github.io/TAR-CSS-DEMO/) · [Repository](https://github.com/johnny9696/TAR-CSS-DEMO)
 
-Static English research demo built from the supplied `TAR_CSS_TASLP-3.pdf` (24 November 2026). Open `index.html` in a browser, or serve this directory with a static HTTP server. No build step is required.
+Static English research demo updated on 14 December 2026 from the verified final paper tables and figures. Open `index.html` or serve this directory with a static HTTP server. No build step is required.
 
-## Content
+## Results and figures
 
-- The manuscript title, authors and affiliation, followed immediately by an expanded Abstract and then the method overview.
-- All eight manuscript figures, with extracted PNGs and individual PDF files.
-- All six manuscript tables (I–VI), retaining the original numerical precision and confidence intervals.
-- Five MOS listening examples covering Neutral, Anger, Happiness, Surprise and Disgust, with the seven baseline systems, TAR-CSS and the natural reference.
-- Eight D-MOS examples: two for each history-length group, 1–3, 4–6, 7–11 and 12–19 preceding utterances. Neutral and Happiness appear three times each, with one Surprise and one Fear example. The source emotion labels and all 63 evaluated preceding utterances are retained.
+- Abstract first, followed by the method overview, results, comparative audio and figure gallery.
+- All six paper tables, with the final objective metrics and the updated 32 selected listening sets per metric: 160 MOS and 256 D-MOS responses per model. Sets are not unique listeners.
+- All eight current paper figures in PNG and PDF. Win/tie/loss labels are percentages; the ablation D-MOS history plot uses the updated 3.50–4.05 axis limits.
+- Table and figure labels consistently use **w/o Rank Correction & Filtering** for the combined ablation.
+- D-MAE is absolute utterance-duration error in seconds. Threshold differences are predicted minus oracle errors.
 
-Only the best numerical results in each table are green. Ranking uses the metric direction and point estimate, includes ties, and excludes the Original natural-reference row. Table VI reports target-versus-predicted threshold error differences and is not a model leaderboard. Manuscript boldface is not used to determine numerical best results.
+Only the best displayed system values are green. Ties are included and the natural-reference Original row is excluded. Table VI compares differences across distinct metrics, so it does not highlight a column-wise winner.
 
-The listening examples are curated qualitative demonstrations, selected using high TAR-CSS ratings and comparative score differences. Each selected TAR-CSS mean is at least 4, at least as high as every comparison model, and above the seven-baseline average. They are not an unbiased evaluation sample. Aggregate results in the manuscript tables are preserved separately. Four MOS and three D-MOS examples tie the strongest baseline; their advantage over the average baseline score remains positive. Allowing these ties increases emotion diversity while preserving the history-bin requirement.
+The scorer is supervised by synthesis-loss differences between equal-sized contexts formed by adjacent exchanges. The lowest-loss prefix of the original ranking supplies the selection-threshold target. No reference target or synthesis loss is used for selection at inference.
 
-## Files to edit
+## Listening examples
+
+The MOS and D-MOS tabs are separate. MOS contains five examples spanning four annotated emotions. D-MOS contains eight examples spanning five emotions, two per history-length group (1–3, 4–6, 7–11 and 12–19 preceding utterances), with the corresponding dialogue history. Each example includes TAR-CSS, seven comparison systems and natural reference speech for the same target utterance.
+
+Examples are curated using the updated listening results, with emotion diversity and history-length coverage taken into account. They are qualitative demonstrations, not a random or unbiased evaluation sample. Their selection does not change the aggregate result tables. Dataset emotion annotations are retained rather than inferred from synthesized speech.
+
+## Files
 
 | File | Purpose |
 | --- | --- |
 | `index.html` | Page structure and navigation |
 | `assets/site.js` | Tables, figure gallery, audio comparison and filters |
-| `assets/style.css` | Responsive layout and presentation |
-| `assets/data/paper.js` | Exact paper metadata, figures, tables and metric directions |
-| `assets/data/samples.js` | Selected text, emotion, preceding dialogue and portable audio paths |
-| `assets/figures/paper_20261124/` | Eight manuscript figures |
-| `assets/audio/selected_20261124/` | Copies of the evaluated waveforms |
-| `assets/vendor/mathjax/tex-svg.js` | Bundled MathJax 3.2.2 for offline mathematical notation |
-| `site-content.js` | Local site settings; no result values |
+| `assets/style.css` | Responsive layout |
+| `assets/data/paper.js` | Verified paper metadata, figures and numerical results |
+| `assets/data/samples.js` | Selected text, emotion, dialogue context and portable audio paths |
+| `assets/figures/paper_20261214/` | Eight current PNG/PDF figures |
+| `assets/audio/` | Self-contained evaluated waveform copies |
+| `assets/vendor/mathjax/tex-svg.js` | Local mathematical notation renderer |
+| `site-content.js` | Local site settings |
 
-The old October result definitions have been replaced by the supplied November manuscript. Tables from different experiments keep their respective reported values; in particular, TAR-CSS MOS in Table V is 3.70, while Tables I and IV report 3.71.
+## Publication and privacy
 
-Figure descriptions describe the actual visible plots. Original source captions are retained in the data for traceability where a manuscript caption describes a different plot.
+GitHub Pages publishes the repository's main branch through the existing workflow. There is no full-manuscript Paper link. All playback paths are relative and do not depend on a private server or local storage mount. Only one audio element plays at a time.
 
-## Local preview and publication
-
-This static page is published from the repository’s main branch through the existing GitHub Pages configuration. The source PDF remains a local manuscript and is ignored by Git. The page has no full-manuscript Paper link, as requested. The implementation-code repository URL was not supplied, so no fabricated Code link is used.
-
-All page assets use relative paths. The selected audio files are copied into this repository; they do not require local storage mounts or the listening-test server at playback time. Only one audio element plays at a time. Audio is not downloaded until requested. Result values use 14 px text on desktop and 13 px on mobile, with larger text throughout the page.
-
-The listening-test database, evaluator identifiers, credentials and private raw snapshots are not included. Selection provenance, source discrepancies and validation results are maintained outside this public demo directory in the project evaluation workspace.
+The listening-test database, evaluator identities, credentials, private raw snapshots and internal source paths are not included. Selection provenance and validation reports are maintained separately in the private project workspace. Older asset directories may remain for compatibility; the active data files specify the current assets.
