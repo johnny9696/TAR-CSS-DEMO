@@ -75,6 +75,9 @@
     $("figure-dialog-image").alt = text(figure.contentDescription || figure.caption || figure.title);
     $("figure-dialog-caption").textContent = text(figure.contentDescription || figure.caption);
     $("figure-dialog-source").href = source;
+    const pdf = localAsset(figure.pdf);
+    $("figure-dialog-pdf").hidden = !pdf;
+    if (pdf) $("figure-dialog-pdf").href = pdf;
     dialog.showModal(); document.body.classList.add("dialog-open"); typesetMath([$("figure-dialog-caption")]);
   }
   function renderFigure(figure, featured) {
@@ -171,11 +174,20 @@
     event.preventDefault(); onSelect(next, true);
   }
   $("table-tabs").addEventListener("keydown", event => keyboardTabs(event, tableButtons, selectTable));
+  // Fetch clip durations only when the comparison or an expanded turn is in view.
+  const nearPlayer = "IntersectionObserver" in window ? new IntersectionObserver(changes => {
+    for (const { isIntersecting, target } of changes) {
+      if (!isIntersecting) continue;
+      nearPlayer.unobserve(target);
+      target.preload = "metadata";
+    }
+  }, {rootMargin: "180px 0px"}) : null;
   function appendPlayer(parent, source, id, label) {
     const src = localAsset(source); if (!src) return;
     const audio = create("audio"); audio.id = id; audio.controls = true; audio.preload = "none"; audio.src = src; audio.setAttribute("aria-label", label);
     audio.append(document.createTextNode("Your browser does not support audio playback."));
     audio.addEventListener("error", () => { audio.hidden = true; parent.append(create("p", "sample-unavailable", "This audio could not be loaded.")); }, { once: true }); parent.append(audio);
+    nearPlayer?.observe(audio);
   }
   function appendHistory(parent, sample, scope) {
     const history = array(sample.history); if (!history.length && !localAsset(sample.historyAudio)) return;
@@ -184,7 +196,13 @@
     if (count) summary.append(create("span", "history-summary-number", `${count} preceding utterances`));
     summary.append(create("span", "disclosure-icon", "+")); summary.lastElementChild.setAttribute("aria-hidden", "true");
     const content = create("div", "history-content");
-    if (localAsset(sample.historyAudio)) { const full = create("div", "history-complete"); full.append(create("p", "", "Listen to the conversation")); appendPlayer(full, sample.historyAudio, `${scope}-history-complete`, "Complete dialogue history"); content.append(full); }
+    if (localAsset(sample.historyAudio)) {
+      const full = create("div", "history-complete");
+      full.append(create("p", "", "Listen to the conversation"));
+      appendPlayer(full, sample.historyAudio, `${scope}-history-complete`, "Complete dialogue history");
+      parent.append(full);
+      summary.firstElementChild.textContent = "Transcript and individual turns";
+    }
     const list = create("ol", "dialogue-history");
     history.forEach((turn, index) => {
       const line = create("li", "history-turn"), number = create("span", "history-turn-number", String(index + 1).padStart(2, "0")); number.setAttribute("aria-hidden", "true");
@@ -195,11 +213,19 @@
     });
     if (history.length) content.append(list); details.append(summary, content); parent.append(details);
   }
-  const modelOrder = ["original", "dailytalk", "fc-talker", "dialoguegcn", "msrgcn", "ecss", "i3-css", "radka-css", "tar-css"];
+  const modelOrder = ["original", "tar-css", "dailytalk", "fc-talker", "dialoguegcn", "msrgcn", "ecss", "i3-css", "radka-css"];
   const modelRank = value => { const key = text(value).toLowerCase().replace(/\s+/g, "").replace(/³/g, "3"); const index = modelOrder.indexOf(key); return index < 0 ? modelOrder.length : index; };
+  const rememberHash = hash => {
+    if (location.hash !== hash) history.replaceState(history.state, "", hash);
+  };
   function sampleBrowser(mode, contextual) {
     const entries = array(samples[mode]).flatMap(group => array(group.items).map(sample => ({ ...sample, dataset: text(group.dataset || sample.dataset) }))); if (!entries.length) return;
     const root = $(`${mode}-browser`); let selected = 0, visible = entries.map((_, index) => index); const controls = {};
+    const labelFor = index => text(entries[index].label) || `${contextual ? "D-MOS" : "MOS"} ${index + 1}`;
+    const hashFor = index => `#${contextual ? "dmos" : "mos"}-${index + 1}`;
+    function remember() {
+      rememberHash(visible.length ? hashFor(selected) : `#${mode}-samples`);
+    }
     const toolbar = create("div", "sample-toolbar"), count = create("p", "sample-count"), filters = create("div", "sample-filters"); toolbar.append(count, filters);
     const rail = create("div", "sample-rail"); rail.setAttribute("aria-label", "Choose an audio example");
     const cardContainer = create("div"); root.append(toolbar, rail, cardContainer);
@@ -215,31 +241,47 @@
     });
     function choose(index, announce) {
       selected = index; pauseAudio(); renderRail(); renderCard();
-      if (announce) $("sample-announcement").textContent = `${contextual ? "Dialogue" : "Naturalness"} sample ${index + 1}, ${entries[index].dataset}`;
+      if (announce) {
+        remember();
+        $("sample-announcement").textContent = `${labelFor(index)}, ${entries[index].dataset}, ${entries[index].emotion}`;
+      }
     }
     function updateFilters() {
       visible = entries.map((entry, index) => ({ entry, index })).filter(({ entry }) => Object.entries(controls).every(([key, control]) => !control.value || text(entry[key]) === control.value)).map(({ index }) => index);
-      if (!visible.includes(selected)) selected = visible[0]; pauseAudio(); renderRail(); renderCard();
+      if (!visible.includes(selected)) selected = visible[0];
+      pauseAudio(); renderRail(); renderCard(); remember();
     }
     function renderRail() {
       count.textContent = `${visible.length} of ${entries.length} selected excerpts`; rail.replaceChildren();
       visible.forEach(index => {
         const entry = entries[index], button = create("button", "sample-choice"); button.type = "button"; button.setAttribute("aria-pressed", String(index === selected));
-        button.setAttribute("aria-label", `Sample ${index + 1}, ${entry.dataset}${entry.emotion ? `, ${entry.emotion}` : ""}${contextual && entry.historyLength != null ? `, ${entry.historyLength} history utterances` : ""}`);
-        button.append(create("span", "sample-choice-number", String(index + 1).padStart(2, "0")));
-        const copy = create("span", "sample-choice-text"); copy.append(create("strong", "", entry.dataset));
+        button.setAttribute("aria-label", `${labelFor(index)}, ${entry.dataset}${entry.emotion ? `, ${entry.emotion}` : ""}${contextual && entry.historyLength != null ? `, ${entry.historyLength} history utterances` : ""}`);
+        const copy = create("span", "sample-choice-text"); copy.append(create("strong", "", labelFor(index)));
         const sub = [text(entry.emotion), contextual && entry.historyLength != null ? `${entry.historyLength} turns` : ""].filter(Boolean).join(" · "); if (sub) copy.append(create("small", "", sub));
-        button.append(copy); button.addEventListener("click", () => choose(index, true)); rail.append(button);
+        button.append(copy);
+        button.addEventListener("click", () => {
+          choose(index, true);
+          rail.querySelector('[aria-pressed="true"]').focus({preventScroll: true});
+        });
+        rail.append(button);
       }); rail.hidden = !visible.length;
+      const active = rail.querySelector('[aria-pressed="true"]');
+      if (active) {
+        const item = active.getBoundingClientRect(), strip = rail.getBoundingClientRect();
+        if (item.left < strip.left || item.right > strip.right)
+          rail.scrollLeft += item.left - strip.left - (strip.width - item.width) / 2;
+      }
     }
     function renderCard() {
+      cardContainer.querySelectorAll("audio").forEach(audio => nearPlayer?.unobserve(audio));
       if (window.MathJax?.typesetClear) window.MathJax.typesetClear([cardContainer]); cardContainer.replaceChildren();
       if (!visible.length) {
         const empty = create("div", "empty-samples", "No excerpts match these filters."), reset = create("button", "", "Clear filters"); reset.type = "button";
         reset.addEventListener("click", () => { Object.values(controls).forEach(control => { control.value = ""; }); updateFilters(); }); empty.append(reset); cardContainer.append(empty); return;
       }
       const sample = entries[selected], scope = `${mode}-sample-${selected + 1}`, card = create("article", "sample-card"); card.setAttribute("aria-label", `${contextual ? "Dialogue" : "Naturalness"} sample ${selected + 1}`);
-      const top = create("div", "sample-card-top"), heading = create("div", "sample-card-heading"); heading.append(create("h3", "", `Sample ${String(selected + 1).padStart(2, "0")}`), create("span", "sample-dataset", sample.dataset));
+      const top = create("div", "sample-card-top"), heading = create("div", "sample-card-heading");
+      heading.append(create("h3", "", labelFor(selected)), create("span", "sample-dataset", sample.dataset));
       const pager = create("div", "sample-pager"), position = visible.indexOf(selected); pager.append(create("span", "", `${position + 1} / ${visible.length}`));
       [{ offset: -1, name: "Previous sample", glyph: "‹" }, { offset: 1, name: "Next sample", glyph: "›" }].forEach(action => {
         const button = create("button", "", action.glyph); button.type = "button"; button.setAttribute("aria-label", action.name); button.disabled = position + action.offset < 0 || position + action.offset >= visible.length;
@@ -255,22 +297,44 @@
         const model = text(clip.model), cell = create("div", "audio-cell"), name = create("div", "audio-model-heading"), label = create("label", /^tar-css$/i.test(model) ? "proposed" : "", model), id = `${scope}-audio-${index}`; label.htmlFor = id; name.append(label);
         if (/^tar-css$/i.test(model)) name.append(create("span", "audio-model-note proposed-note", "Proposed"));
         else if (/^(original|natural|ground[ -]?truth)(\b|$)/i.test(model)) name.append(create("span", "audio-model-note", "Reference"));
-        cell.append(name); appendPlayer(cell, clip.src, id, `${sample.dataset}, sample ${selected + 1}, ${model}`); grid.append(cell);
+        cell.append(name); appendPlayer(cell, clip.src, id, `${sample.dataset}, ${labelFor(selected)}, ${model}`); grid.append(cell);
       });
       audioSection.append(audioHeading, grid); card.append(audioSection); cardContainer.append(card); typesetMath([card]);
     }
     renderRail(); renderCard();
+    return {
+      remember,
+      show(index) {
+        if (!entries[index]) return;
+        if (!visible.includes(index)) {
+          Object.values(controls).forEach(control => { control.value = ""; });
+          visible = entries.map((_, i) => i);
+        }
+        choose(index, false);
+      }
+    };
   }
-  sampleBrowser("naturalness", false); sampleBrowser("dialogue", true);
+  const browsers = [sampleBrowser("naturalness", false), sampleBrowser("dialogue", true)];
   const listeningButtons = [...document.querySelectorAll("[data-listening-mode]")];
   function selectListening(index, focus) {
     pauseAudio(); listeningButtons.forEach((button, i) => { button.setAttribute("aria-selected", String(i === index)); button.tabIndex = i === index ? 0 : -1; $(button.getAttribute("aria-controls")).hidden = i !== index; });
     if (focus) listeningButtons[index].focus();
   }
-  listeningButtons.forEach((button, index) => button.addEventListener("click", () => selectListening(index, false)));
-  document.querySelector(".listening-mode-tabs").addEventListener("keydown", event => keyboardTabs(event, listeningButtons, selectListening));
+  function changeMode(index, focus) {
+    selectListening(index, focus);
+    browsers[index]?.remember();
+  }
+  listeningButtons.forEach((button, index) => button.addEventListener("click", () => changeMode(index, false)));
+  document.querySelector(".listening-mode-tabs").addEventListener("keydown", event => keyboardTabs(event, listeningButtons, changeMode));
   function applyHash() {
     const hash = window.location.hash; if (hash === "#dialogue-samples") selectListening(1, false); else if (hash === "#naturalness-samples") selectListening(0, false);
+    const sample = hash.match(/^#(d?mos)-(\d+)$/);
+    if (sample) {
+      const mode = sample[1] === "dmos" ? 1 : 0;
+      selectListening(mode, false);
+      browsers[mode]?.show(Number(sample[2]) - 1);
+      document.querySelector(".listening-mode-tabs").scrollIntoView({behavior: "instant", block: "start"});
+    }
     const match = hash.match(/^#paper-table-(\d+)$/); if (match && tableButtons[Number(match[1]) - 1]) selectTable(Number(match[1]) - 1, false);
   }
   window.addEventListener("hashchange", applyHash); applyHash();

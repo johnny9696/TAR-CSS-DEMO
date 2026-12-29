@@ -8,11 +8,11 @@
   <meta name="color-scheme" content="light">
   <title>TAR-CSS · Conversational Speech Synthesis</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%23153e39'/%3E%3Cpath d='M8 13v6m5-11v16m6-12v8m5-5v2' stroke='%23f5f5ec' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./assets/style.css">
+  <link rel="stylesheet" href="./assets/style.css?v=20261229">
   <script src="./site-content.js" defer></script>
-  <script src="./assets/data/paper.js?v=20261214" defer></script>
-  <script src="./assets/data/samples.js?v=20261214" defer></script>
-  <script src="./assets/site.js" defer></script>
+  <script src="./assets/data/paper.js?v=20261229" defer></script>
+  <script src="./assets/data/samples.js?v=20261229" defer></script>
+  <script src="./assets/site.js?v=20261229" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#abstract">Skip to content</a>
@@ -43,20 +43,20 @@
     </section>
     <section class="section results-section container" id="results" aria-labelledby="results-title">
       <div class="section-heading"><div><p class="section-kicker">03 / Evaluation</p><h2 id="results-title">Results from the paper.</h2></div><p class="section-aside">The full reported comparisons,<br>with each metric kept in context.</p></div>
-      <p class="section-intro">Explore the listening evaluations, objective metrics, and ablation studies.</p>
-      <div class="results-legend"><span class="best-swatch" aria-hidden="true"></span><span>Green marks the best system value for each metric. Ties are included; original speech is a reference.</span></div>
+      <p class="section-intro">The DailyTalk objective results cover 611 target utterances. The listening scores summarize 32 selected sets for each metric.</p>
+      <div class="results-legend"><span class="best-swatch" aria-hidden="true"></span><span>Green marks the best value for each metric, including ties. Original speech serves as a reference. Table VI reports signed differences.</span></div>
       <div class="table-tabs" id="table-tabs" role="tablist" aria-label="Paper result tables"></div><div id="result-tables"></div>
     </section>
     <section class="listening-band" id="listening" aria-labelledby="listening-title">
       <div class="section container">
         <div class="section-heading"><div><p class="section-kicker">04 / Listen &amp; compare</p><h2 id="listening-title">Listen across models.</h2></div><p class="listening-tip"><svg width="23" height="24" viewBox="0 0 23 24" aria-hidden="true"><path d="M3 13V11a8.5 8.5 0 0 1 17 0v2M3 12h3v8H3a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2Zm17 0h-3v8h3a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg> Headphones recommended</p></div>
-        <p class="section-intro">Compare each target utterance across the systems evaluated in the paper.</p>
+        <p class="section-intro">Compare the same utterance across eight synthesis systems and the original recording. These examples were selected for high TAR-CSS ratings and a range of emotions.</p>
         <div class="listening-mode-tabs" role="tablist" aria-label="Listening comparison type">
           <button type="button" id="naturalness-tab" role="tab" aria-selected="true" aria-controls="naturalness-samples" data-listening-mode="naturalness"><span>Naturalness</span><span class="mode-abbreviation">MOS</span></button>
           <button type="button" id="dialogue-tab" role="tab" aria-selected="false" aria-controls="dialogue-samples" tabindex="-1" data-listening-mode="dialogue"><span>Dialogue appropriateness</span><span class="mode-abbreviation">D-MOS</span></button>
         </div>
         <section id="naturalness-samples" class="listening-panel" role="tabpanel" aria-labelledby="naturalness-tab"><p class="mode-description">Listen to the current utterance and compare speech naturalness and quality.</p><div id="naturalness-browser"></div></section>
-        <section id="dialogue-samples" class="listening-panel" role="tabpanel" aria-labelledby="dialogue-tab" hidden><p class="mode-description">Read or listen to the preceding conversation, then compare how well the current utterance fits its context.</p><div id="dialogue-browser"></div></section>
+        <section id="dialogue-samples" class="listening-panel" role="tabpanel" aria-labelledby="dialogue-tab" hidden><p class="mode-description">Listen to the conversation, then compare how well each version of the next utterance fits the dialogue.</p><div id="dialogue-browser"></div></section>
         <p class="selection-note" id="selection-note">These selected excerpts support qualitative comparison. Refer to the paper results for the aggregate evaluation.</p>
       </div>
     </section>
@@ -66,7 +66,7 @@
     <noscript><div class="container noscript-message">Enable JavaScript to view the paper tables and audio comparisons.</div></noscript>
   </main>
   <footer class="site-footer container"><a class="footer-brand" href="#paper">TAR-CSS</a><p>Task-loss-guided context retrieval for conversational speech synthesis.</p><a class="back-to-top" href="#paper">Back to top <span aria-hidden="true">↑</span></a></footer>
-  <dialog id="figure-dialog" class="figure-dialog" aria-labelledby="figure-dialog-title"><div class="dialog-heading"><h2 id="figure-dialog-title">Paper figure</h2><button type="button" class="dialog-close" id="figure-dialog-close" aria-label="Close figure">×</button></div><div class="dialog-image-wrap"><img id="figure-dialog-image" alt=""></div><p id="figure-dialog-caption" class="dialog-caption"></p><a id="figure-dialog-source" class="figure-source-link" target="_blank" rel="noopener">Open image at full resolution <span aria-hidden="true">↗</span></a></dialog>
+  <dialog id="figure-dialog" class="figure-dialog" aria-labelledby="figure-dialog-title"><div class="dialog-heading"><h2 id="figure-dialog-title">Paper figure</h2><button type="button" class="dialog-close" id="figure-dialog-close" aria-label="Close figure">×</button></div><div class="dialog-image-wrap"><img id="figure-dialog-image" alt=""></div><p id="figure-dialog-caption" class="dialog-caption"></p><a id="figure-dialog-source" class="figure-source-link" target="_blank" rel="noopener">Full-resolution image <span aria-hidden="true">↗</span></a><a id="figure-dialog-pdf" class="figure-source-link" target="_blank" rel="noopener" hidden>Figure PDF <span aria-hidden="true">↗</span></a></dialog>
   <div class="sr-only" aria-live="polite" id="sample-announcement"></div>
 </body>
 </html>

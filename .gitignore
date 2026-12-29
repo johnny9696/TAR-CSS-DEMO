@@ -6,3 +6,4 @@ __pycache__/
 ._*
 
 !assets/figures/paper_20261124/*.pdf
+!assets/figures/paper_20261229/*.pdf
