@@ -6,6 +6,7 @@ window.DEMO_PAPER = {
     "pageCount": 13,
     "updatedOn": "2026-12-29",
     "listeningSetsPerMetric": 32,
+    "paperReportedListenersPerTest": 32,
     "mosResponsesPerModel": 160,
     "dmosResponsesPerModel": 256,
     "dataSource": "DailyTalk evaluation on 611 shared targets, selected listening-test sets and English NCSSD results",
@@ -293,7 +294,7 @@ window.DEMO_PAPER = {
         "min",
         "min"
       ],
-      "note": "The acoustic evaluation used 611 shared target utterances. Mel-MAE, E-MAE, and P-MAE used reference phoneme durations. DTW errors and D-MAE used target-free inference. Listening scores show means and 95% confidence intervals from 32 selected sets per metric, with 160 MOS and 256 D-MOS ratings per system. Some listeners completed multiple sets.",
+      "note": "The acoustic evaluation used 611 shared target utterances. Mel-MAE, E-MAE, and P-MAE used reference phoneme durations. DTW errors and D-MAE used target-free inference. The paper reports 32 listeners for each test (p. 6). The evaluation records count sets and include repeat participants. We report means and 95% confidence intervals for 160 MOS and 256 D-MOS ratings per system.",
       "sourcePage": 7,
       "numericRows": [
         [
@@ -421,7 +422,7 @@ window.DEMO_PAPER = {
       "source": "Verified manuscript tables and listening-test aggregates",
       "dataset": "DailyTalk",
       "section": "results",
-      "caption": "The acoustic evaluation used 611 shared target utterances. Mel-MAE, E-MAE, and P-MAE used reference phoneme durations. DTW errors and D-MAE used target-free inference. Listening scores show means and 95% confidence intervals from 32 selected sets per metric, with 160 MOS and 256 D-MOS ratings per system. Some listeners completed multiple sets.",
+      "caption": "The acoustic evaluation used 611 shared target utterances. Mel-MAE, E-MAE, and P-MAE used reference phoneme durations. DTW errors and D-MAE used target-free inference. The paper reports 32 listeners for each test (p. 6). The evaluation records count sets and include repeat participants. We report means and 95% confidence intervals for 160 MOS and 256 D-MOS ratings per system.",
       "bestCells": [
         {
           "row": 8,
@@ -1469,7 +1470,7 @@ window.DEMO_PAPER = {
   "links": {},
   "dataNotes": [
     "DailyTalk objective metrics use the same 611 target utterances across systems. The subset includes all 262 distinct listening-test targets and 349 further targets sampled at random.",
-    "Listening results use 32 selected sets per metric, with 160 MOS and 256 D-MOS responses per system. Listeners could contribute multiple sets.",
+    "The paper reports 32 listeners for each test (p. 6). The evaluation records count sets and include repeat participants. We report means and 95% confidence intervals for 160 MOS and 256 D-MOS ratings per system.",
     "The figures report the percentages of matched ratings that favored each system or tied. The curated audio examples do not determine the aggregate scores.",
     "Best values include ties at the displayed precision and exclude the natural reference. Table VI reports signed differences.",
     "D-MAE measures absolute utterance-duration error in seconds."

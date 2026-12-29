@@ -8,7 +8,7 @@ Static English research demo updated on 29 December 2026 from the verified final
 
 - Abstract first, followed by the method overview, results, comparative audio and figure gallery.
 - All six tables use the final paper values. The DailyTalk objective evaluation covered the same 611 targets for all models, including the 262 unique listening-test targets and 349 additional randomly sampled targets. The English NCSSD evaluation is unchanged.
-- Each listening metric uses 32 selected sets, giving 160 MOS and 256 D-MOS ratings per model. Listeners could contribute more than one set. Each table has a topic label and a description above the measurements.
+- The paper reports 32 listeners for each test (p. 6). The evaluation records contain 32 sets per test, including multiple sets from the same listeners. Each model received 160 MOS and 256 D-MOS ratings. Each table has a topic label and a description above the measurements.
 - All seven figures were extracted from the 29 December manuscript and are available in PNG and PDF. Figure 3 shows pitch, energy, mel-spectrogram errors and D-MOS together by dialogue history length. Paired ratings are shown as percentages.
 - Table and figure labels consistently use **w/o Rank Correction & Filtering** for the combined ablation.
 - D-MAE is absolute utterance-duration error in seconds. Threshold differences are predicted minus oracle errors.
