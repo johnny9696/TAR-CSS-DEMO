@@ -8,7 +8,7 @@ Static English research demo updated on 29 December 2026 from the verified final
 
 - Abstract first, followed by the method overview, results, comparative audio and figure gallery.
 - All six tables use the final paper values. The DailyTalk objective evaluation covered the same 611 targets for all models, including the 262 unique listening-test targets and 349 additional randomly sampled targets. The English NCSSD evaluation is unchanged.
-- Each listening metric uses 32 selected sets, giving 160 MOS and 256 D-MOS ratings per model. Listeners could contribute more than one set.
+- Each listening metric uses 32 selected sets, giving 160 MOS and 256 D-MOS ratings per model. Listeners could contribute more than one set. Each table has a topic label and a description above the measurements.
 - All seven figures were extracted from the 29 December manuscript and are available in PNG and PDF. Figure 3 shows pitch, energy, mel-spectrogram errors and D-MOS together by dialogue history length. Paired ratings are shown as percentages.
 - Table and figure labels consistently use **w/o Rank Correction & Filtering** for the combined ablation.
 - D-MAE is absolute utterance-duration error in seconds. Threshold differences are predicted minus oracle errors.
@@ -19,13 +19,19 @@ The scorer is supervised by synthesis-loss differences between equal-sized conte
 
 ## Listening examples
 
-The MOS and D-MOS tabs are separate. MOS contains five examples spanning three annotated emotions. D-MOS contains eight examples spanning four emotions, two per history-length group (1–3, 4–6, 7–11 and 12–19 preceding utterances), with the corresponding dialogue history. Each example includes TAR-CSS, seven comparison systems and natural reference speech for the same target utterance.
+The [MOS](https://johnny9696.github.io/TAR-CSS-DEMO/#mos) and [D-MOS](https://johnny9696.github.io/TAR-CSS-DEMO/#dmos) sections have independent filters and playback controls. The original `#listening` link still opens the start of the listening examples. MOS contains five examples spanning three annotated emotions. D-MOS contains eight examples spanning four emotions, two per history-length group (1–3, 4–6, 7–11 and 12–19 preceding utterances), with the corresponding dialogue history. Each example includes TAR-CSS, seven comparison systems and natural reference speech for the same target utterance.
 
 We selected targets with a mean TAR-CSS rating of at least 4 out of 5 that matched or exceeded the highest baseline mean for the same target. We prioritized varied emotions, score margins and a range of dialogue lengths. These curated examples illustrate the systems. The aggregate tables use the full selected listening-test sets. Emotions come from the dataset annotations.
 
 Sample numbers stay fixed under filtering. Direct links such as [MOS 1](https://johnny9696.github.io/TAR-CSS-DEMO/#mos-1) and [D-MOS 8](https://johnny9696.github.io/TAR-CSS-DEMO/#dmos-8) open a specific example. The continuous history player plays the original preceding turns in sequence. The transcript stays visible and follows the current turn during playback. Each line can also be played separately. TAR-CSS and the recording appear together above the seven comparison systems. The two waveform previews are derived from the evaluated clips.
 
 The header uses the English horizontal signature from [Hanyang University](https://www.hanyang.ac.kr/logo-application).
+
+## Public code and paper links
+
+Set `githubUrl` and `paperUrl` in [site-content.js](site-content.js) to the public HTTPS addresses as each resource becomes available. Each link opens in a new tab. An empty or invalid address keeps that resource marked “Coming soon” and disables navigation. Update the version on the `site-content.js` script tag in `index.html` when publishing new URLs to refresh cached settings.
+
+The GitHub mark comes from [Primer Octicons](https://github.com/primer/octicons/blob/main/icons/mark-github-16.svg) under the [MIT license](assets/brand/octicons-LICENSE.txt).
 
 ## Files
 
@@ -45,6 +51,6 @@ The header uses the English horizontal signature from [Hanyang University](https
 
 ## Publication and privacy
 
-GitHub Pages publishes the repository's main branch through the existing workflow. There is no full-manuscript Paper link. All playback paths are relative and do not depend on a private server or local storage mount. Only one audio element plays at a time.
+GitHub Pages publishes the repository's main branch through the existing workflow. The manuscript and research code are linked separately when released. All playback paths are relative and do not depend on a private server or local storage mount. Only one audio element plays at a time.
 
 The listening-test database, evaluator identities, credentials, private raw snapshots and internal source paths are not included. Selection provenance and validation reports are maintained separately in the private project workspace. Older asset directories may remain for compatibility; the active data files specify the current assets.

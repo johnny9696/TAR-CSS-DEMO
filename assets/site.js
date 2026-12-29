@@ -37,6 +37,24 @@
     blocks.map(text).filter(Boolean).forEach(block => parent.append(create("p", "", block)));
   }
   function fill(id, value) { if (text(value)) { $(id).textContent = text(value); $(id).hidden = false; } }
+  function configureResource(id, value) {
+    if (!text(value)) return;
+    let url;
+    try { url = new URL(text(value)); } catch { return; }
+    if (url.protocol !== "https:" || url.username || url.password) return;
+    const link = $(id);
+    link.href = url.href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.removeAttribute("role");
+    link.removeAttribute("aria-disabled");
+    link.querySelector(".release-status").remove();
+    const arrow = create("span", "link-arrow", "↗");
+    arrow.setAttribute("aria-hidden", "true");
+    link.append(arrow);
+  }
+  configureResource("github-link", config.githubUrl);
+  configureResource("paper-link", config.paperUrl);
   if (text(paper.title)) {
     const title = text(paper.title);
     $("paper-title").replaceChildren();
@@ -135,13 +153,15 @@
     }); return winners;
   }
   const tableButtons = [], tablePanels = [];
+  const tableTopics = ["DailyTalk", "Waveforms", "NCSSD", "Modalities", "History selection", "Thresholds"];
   function selectTable(index, focus) {
     tableButtons.forEach((button, i) => { button.setAttribute("aria-selected", String(i === index)); button.tabIndex = i === index ? 0 : -1; tablePanels[i].hidden = i !== index; });
     if (focus) tableButtons[index].focus();
   }
   array(paper.tables).forEach((table, tableIndex) => {
     const id = `paper-table-${tableIndex + 1}`, label = text(table.label) || `Table ${tableIndex + 1}`, title = text(table.title) || label;
-    const tab = create("button", "table-tab", label); tab.type = "button"; tab.id = `${id}-tab`; tab.setAttribute("role", "tab"); tab.setAttribute("aria-controls", id); tab.setAttribute("aria-label", `${label}: ${title}`);
+    const tab = create("button", "table-tab"); tab.type = "button"; tab.id = `${id}-tab`; tab.setAttribute("role", "tab"); tab.setAttribute("aria-controls", id); tab.setAttribute("aria-label", `${label}: ${title}`);
+    tab.append(create("span", "table-number", label), create("span", "table-topic", tableTopics[tableIndex] || title));
     tab.addEventListener("click", () => selectTable(tableIndex, false)); tableButtons.push(tab); $("table-tabs").append(tab);
     const panel = create("section", "result-block"); panel.id = id; panel.setAttribute("role", "tabpanel"); panel.setAttribute("aria-labelledby", tab.id); panel.tabIndex = 0;
     const heading = create("div", "result-block-heading"); heading.append(create("h3", "", title));
@@ -159,8 +179,24 @@
         line.append(cell);
       }); tbody.append(line);
     });
-    node.append(thead, tbody); wrap.append(node); panel.append(heading, wrap, create("p", "table-scroll-hint", "Scroll horizontally to view all metrics ↔"));
-    if (text(table.note)) { const note = create("div", "table-note"); paragraphs(note, table.note); panel.append(note); }
+    panel.append(heading);
+    if (text(table.note)) {
+      const note = create("div", "table-note");
+      note.id = id + "-note";
+      paragraphs(note, table.note);
+      panel.append(note);
+      node.setAttribute("aria-describedby", note.id);
+    }
+    node.append(thead, tbody);
+    wrap.append(node);
+    const hint = create("p", "table-scroll-hint", "Scroll horizontally to view all metrics ↔");
+    panel.append(wrap, hint);
+    if ("ResizeObserver" in window) {
+      const updateOverflow = () => { hint.hidden = wrap.scrollWidth <= wrap.clientWidth + 1; };
+      const observer = new ResizeObserver(updateOverflow);
+      observer.observe(wrap);
+      observer.observe(node);
+    } else hint.hidden = true;
     tablePanels.push(panel); $("result-tables").append(panel);
   });
   if (tableButtons.length) selectTable(0, false);
@@ -322,13 +358,12 @@
     const labelFor = index => text(entries[index].label) || `${contextual ? "D-MOS" : "MOS"} ${index + 1}`;
     const hashFor = index => `#${contextual ? "dmos" : "mos"}-${index + 1}`;
     function remember() {
-      rememberHash(visible.length ? hashFor(selected) : `#${mode}-samples`);
+      rememberHash(visible.length ? hashFor(selected) : contextual ? "#dmos" : "#mos");
     }
-    const toolbar = create("div", "sample-toolbar"), count = create("p", "sample-count"), filters = create("div", "sample-filters"); toolbar.append(count, filters);
+    const toolbar = $(mode + "-filters"), count = create("p", "sample-count"), filters = create("div", "sample-filters"); toolbar.append(count, filters);
     const rail = create("div", "sample-rail"); rail.setAttribute("aria-label", "Choose an audio example");
     const cardContainer = create("div");
-    toolbar.id = mode + "-filters"; toolbar.hidden = contextual;
-    $("listening-filters").append(toolbar); root.append(rail, cardContainer);
+    root.append(rail, cardContainer);
     const fields = [{ key: "dataset", label: "Dataset", all: "All datasets" }, { key: "emotion", label: "Emotion", all: "All emotions" }];
     if (contextual) fields.push({ key: "historyBin", label: "History", all: "All lengths" });
     fields.forEach(field => {
@@ -352,7 +387,7 @@
       pauseAudio(); renderRail(); renderCard(); remember();
     }
     function renderRail() {
-      count.textContent = `${visible.length} of ${entries.length} selected excerpts`; rail.replaceChildren();
+      count.textContent = visible.length === entries.length ? `${entries.length} samples` : `${visible.length} of ${entries.length} samples`; rail.replaceChildren();
       visible.forEach(index => {
         const entry = entries[index], button = create("button", "sample-choice"); button.type = "button"; button.setAttribute("aria-pressed", String(index === selected));
         button.setAttribute("aria-label", `${labelFor(index)}, ${entry.dataset}${entry.emotion ? `, ${entry.emotion}` : ""}${contextual && entry.historyLength != null ? `, ${entry.historyLength} history utterances` : ""}`);
@@ -365,6 +400,9 @@
         });
         rail.append(button);
       }); rail.hidden = !visible.length;
+      revealChoice();
+    }
+    function revealChoice() {
       const active = rail.querySelector('[aria-pressed="true"]');
       if (active) {
         const item = active.getBoundingClientRect(), strip = rail.getBoundingClientRect();
@@ -419,49 +457,51 @@
       card.append(layout); cardContainer.append(card); typesetMath([card]);
     }
     renderRail(); renderCard();
+    if ("ResizeObserver" in window) new ResizeObserver(revealChoice).observe(rail);
     return {
-      remember,
       show(index) {
         if (!entries[index]) return;
         if (!visible.includes(index)) {
           Object.values(controls).forEach(control => { control.value = ""; });
           visible = entries.map((_, i) => i);
         }
-        choose(index, false);
+        if (selected !== index) choose(index, false);
       }
     };
   }
   const browsers = [sampleBrowser("naturalness", false), sampleBrowser("dialogue", true)];
-  const listeningButtons = [...document.querySelectorAll("[data-listening-mode]")];
-  function selectListening(index, focus) {
-    pauseAudio(); listeningButtons.forEach((button, i) => { button.setAttribute("aria-selected", String(i === index)); button.tabIndex = i === index ? 0 : -1; $(button.getAttribute("aria-controls")).hidden = i !== index; });
-    listeningButtons.forEach((button, i) => {
-      $(button.dataset.listeningMode + "-filters").hidden = index !== i;
-    });
-    if (focus) listeningButtons[index].focus();
-  }
-  function changeMode(index, focus) {
-    selectListening(index, focus);
-    browsers[index]?.remember();
-  }
-  listeningButtons.forEach((button, index) => button.addEventListener("click", () => changeMode(index, false)));
-  document.querySelector(".listening-mode-tabs").addEventListener("keydown", event => keyboardTabs(event, listeningButtons, changeMode));
   function applyHash() {
-    const hash = window.location.hash; if (hash === "#dialogue-samples") selectListening(1, false); else if (hash === "#naturalness-samples") selectListening(0, false);
+    const hash = window.location.hash;
+    if (/^#(mos|dmos|listening|dialogue-samples|naturalness-samples)$/.test(hash)) pauseAudio();
     const sample = hash.match(/^#(d?mos)-(\d+)$/);
     if (sample) {
       const mode = sample[1] === "dmos" ? 1 : 0;
-      selectListening(mode, false);
       browsers[mode]?.show(Number(sample[2]) - 1);
-      document.querySelector(".listening-controls").scrollIntoView({behavior: "instant", block: "start"});
+      $(sample[1]).scrollIntoView({behavior: "instant", block: "start"});
     }
-    const match = hash.match(/^#paper-table-(\d+)$/); if (match && tableButtons[Number(match[1]) - 1]) selectTable(Number(match[1]) - 1, false);
+    const match = hash.match(/^#paper-table-(\d+)$/);
+    if (match && tableButtons[Number(match[1]) - 1]) {
+      selectTable(Number(match[1]) - 1, false);
+      $("table-tabs").scrollIntoView({behavior: "instant", block: "start"});
+    }
   }
   window.addEventListener("hashchange", applyHash); applyHash();
-  if ("IntersectionObserver" in window) {
-    const navLinks = [...document.querySelectorAll(".site-header nav a")];
-    const observer = new IntersectionObserver(entries => { entries.forEach(entry => { if (!entry.isIntersecting) return; navLinks.forEach(link => { if (link.hash === `#${entry.target.id}`) link.setAttribute("aria-current", "location"); else link.removeAttribute("aria-current"); }); }); }, { rootMargin: "-90px 0px -65% 0px", threshold: 0 });
-    navLinks.forEach(link => { const target = document.querySelector(link.hash); if (target) observer.observe(target); });
+  const navLinks = [...document.querySelectorAll(".site-header nav a")];
+  const header = document.querySelector(".site-header");
+  let activeLink;
+  function highlightSection() {
+    const probe = header.offsetHeight + Math.min(150, window.innerHeight * .2);
+    const current = navLinks.find(link => {
+      const rect = $(link.hash.slice(1)).getBoundingClientRect();
+      return rect.top <= probe && rect.bottom > probe;
+    });
+    if (current === activeLink) return;
+    activeLink?.removeAttribute("aria-current");
+    current?.setAttribute("aria-current", "location");
+    activeLink = current;
   }
+  window.addEventListener("scroll", highlightSection, {passive: true});
+  window.addEventListener("resize", highlightSection);
+  highlightSection();
   typesetMath([document.querySelector("main")]);
 })();

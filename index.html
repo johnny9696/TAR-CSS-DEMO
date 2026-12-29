@@ -8,12 +8,12 @@
   <meta name="color-scheme" content="light">
   <title>TAR-CSS · Conversational Speech Synthesis</title>
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='9' fill='%231167ab'/%3E%3Cpath d='M8 13v6m5-11v16m6-12v8m5-5v2' stroke='%23ffffff' stroke-width='2.5' stroke-linecap='round'/%3E%3C/svg%3E">
-  <link rel="stylesheet" href="./assets/style.css?v=20261229-r3">
-  <script src="./site-content.js" defer></script>
+  <link rel="stylesheet" href="./assets/style.css?v=20261229-r5">
+  <script src="./site-content.js?v=20261229-r5" defer></script>
   <script src="./assets/data/paper.js?v=20261229-r2" defer></script>
   <script src="./assets/data/samples.js?v=20261229-r4" defer></script>
   <script src="./assets/data/listening.js?v=20261229-r4" defer></script>
-  <script src="./assets/site.js?v=20261229-r3" defer></script>
+  <script src="./assets/site.js?v=20261229-r5" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#abstract">Skip to content</a>
@@ -23,8 +23,15 @@
         <a class="university" href="https://www.hanyang.ac.kr/en/" aria-label="Hanyang University"><img src="./assets/brand/hanyang-university.svg" width="439" height="100" alt="Hanyang University"></a>
         <a class="wordmark" href="#paper" aria-label="TAR-CSS, back to top">TAR-CSS</a>
       </div>
-      <nav aria-label="Main navigation"><a href="#abstract">Abstract</a><a href="#overview">Overview</a><a href="#results">Results</a><a href="#listening">Audio samples</a><a href="#figures">Figures</a></nav>
-      <a class="header-listen" href="#listening"><span class="play-symbol" aria-hidden="true">▶</span> Listen</a>
+      <nav aria-label="Main navigation">
+        <div class="nav-sections">
+          <a href="#abstract">Abstract</a><a href="#overview">Overview</a><a href="#results">Results</a><a href="#figures">Figures</a>
+        </div>
+        <div class="nav-audio">
+          <a href="#mos" aria-label="MOS audio samples"><span class="play-symbol" aria-hidden="true">▶</span> MOS</a>
+          <a href="#dmos" aria-label="D-MOS audio samples"><span class="play-symbol" aria-hidden="true">▶</span> D-MOS</a>
+        </div>
+      </nav>
     </div>
   </header>
   <main>
@@ -33,7 +40,15 @@
       <h1 id="paper-title">TAR-CSS</h1>
       <p class="authors" id="paper-authors" hidden></p><p class="affiliations" id="paper-affiliations" hidden></p>
       <div class="paper-actions">
-        <a class="button button-primary" href="#listening"><span class="play-symbol" aria-hidden="true">▶</span> Listen to the examples</a>
+        <a class="button button-primary" href="#listening"><span class="play-symbol" aria-hidden="true">▶</span> Listen to samples</a>
+        <a class="button button-outline resource-link" id="github-link" role="link" aria-disabled="true">
+          <img src="./assets/brand/mark-github.svg" width="19" height="19" alt="">
+          GitHub <span class="release-status">Coming soon</span>
+        </a>
+        <a class="button button-outline resource-link" id="paper-link" role="link" aria-disabled="true">
+          <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><path d="M14 2v6h6M8 12h8M8 16h6"/></svg>
+          Paper <span class="release-status">Coming soon</span>
+        </a>
       </div>
       <div class="hero-meta" id="hero-meta" hidden></div>
     </section>
@@ -46,28 +61,38 @@
       <p class="overview-copy" id="overview-copy" hidden></p><div id="overview-figure"></div>
     </section>
     <section class="section results-section container" id="results" aria-labelledby="results-title">
-      <div class="section-heading"><div><p class="section-kicker">03 / Evaluation</p><h2 id="results-title">Results from the paper.</h2></div><p class="section-aside">The full reported comparisons,<br>with each metric kept in context.</p></div>
-      <p class="section-intro">The DailyTalk objective results cover 611 target utterances. The listening scores summarize 32 selected sets for each metric.</p>
-      <div class="results-legend"><span class="best-swatch" aria-hidden="true"></span><span>Light blue marks the best value for each metric, including ties. Original speech serves as a reference. Table VI reports signed differences.</span></div>
+      <div class="section-heading"><div><p class="section-kicker">03 / Evaluation</p><h2 id="results-title">Results from the paper.</h2></div></div>
+      <p class="section-intro"><strong>MOS</strong> measures how natural a sentence sounds. <strong>D-MOS</strong> measures how well a response fits the preceding dialogue.</p>
+      <div class="results-legend"><span class="best-swatch" aria-hidden="true"></span><span>Blue highlights the best result among synthesis systems, including ties. Original speech is the reference.</span></div>
       <div class="table-tabs" id="table-tabs" role="tablist" aria-label="Paper result tables"></div><div id="result-tables"></div>
     </section>
-    <section class="listening-band" id="listening" aria-labelledby="listening-title">
-      <div class="section container">
-        <div class="section-heading"><div><p class="section-kicker">04 / Listen &amp; compare</p><h2 id="listening-title">Listen to TAR-CSS</h2></div><p class="listening-tip"><svg width="23" height="24" viewBox="0 0 23 24" aria-hidden="true"><path d="M3 13V11a8.5 8.5 0 0 1 17 0v2M3 12h3v8H3a2 2 0 0 1-2-2v-4a2 2 0 0 1 2-2Zm17 0h-3v8h3a2 2 0 0 0 2-2v-4a2 2 0 0 0-2-2Z" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg> Headphones recommended</p></div>
-        <div class="listening-controls">
-          <div class="listening-mode-tabs" role="tablist" aria-label="Listening comparison type">
-            <button type="button" id="naturalness-tab" role="tab" aria-selected="true" aria-controls="naturalness-samples" data-listening-mode="naturalness"><span>Naturalness</span><span class="mode-abbreviation">MOS</span></button>
-            <button type="button" id="dialogue-tab" role="tab" aria-selected="false" aria-controls="dialogue-samples" tabindex="-1" data-listening-mode="dialogue"><span>Dialogue appropriateness</span><span class="mode-abbreviation">D-MOS</span></button>
+    <div class="listening-band" id="listening">
+      <section class="section container listening-panel" id="mos" aria-labelledby="mos-title">
+        <div class="listening-controls" id="naturalness-samples">
+          <div>
+            <p class="section-kicker">04 / Listening samples</p>
+            <h2 id="mos-title"><span>MOS</span> <span class="heading-rule" aria-hidden="true"></span> Speech naturalness</h2>
           </div>
-          <div id="listening-filters"></div>
+          <div id="naturalness-filters" class="sample-toolbar"></div>
         </div>
-        <section id="naturalness-samples" class="listening-panel" role="tabpanel" aria-labelledby="naturalness-tab"><p class="mode-description">Compare TAR-CSS with the original recording and seven other systems for the same sentence.</p><div id="naturalness-browser"></div></section>
-        <section id="dialogue-samples" class="listening-panel" role="tabpanel" aria-labelledby="dialogue-tab" hidden><p class="mode-description">Listen to the dialogue, then compare how naturally each response fits the conversation.</p><div id="dialogue-browser"></div></section>
-        <p class="selection-note" id="selection-note">These selected excerpts support qualitative comparison. Refer to the paper results for the aggregate evaluation.</p>
-      </div>
-    </section>
+        <p class="mode-description">Compare how natural the same sentence sounds across TAR-CSS, the original recording, and seven other systems.</p>
+        <div id="naturalness-browser"></div>
+      </section>
+      <section class="section container listening-panel" id="dmos" aria-labelledby="dmos-title">
+        <div class="listening-controls" id="dialogue-samples">
+          <div>
+            <p class="section-kicker">05 / Listening samples</p>
+            <h2 id="dmos-title"><span>D-MOS</span> <span class="heading-rule" aria-hidden="true"></span> Contextual appropriateness</h2>
+          </div>
+          <div id="dialogue-filters" class="sample-toolbar"></div>
+        </div>
+        <p class="mode-description">Listen to the preceding turns, then compare how well each response fits the conversation.</p>
+        <div id="dialogue-browser"></div>
+        <p class="selection-note" id="selection-note"></p>
+      </section>
+    </div>
     <section class="section figures-section container" id="figures" aria-labelledby="figures-title">
-      <div class="section-heading"><div><p class="section-kicker">05 / A closer look</p><h2 id="figures-title">Inside the method and results.</h2></div><p class="section-aside">All paper figures.<br>Select a figure to explore it in detail.</p></div><div class="figure-gallery" id="figure-gallery"></div>
+      <div class="section-heading"><div><p class="section-kicker">06 / A closer look</p><h2 id="figures-title">Inside the method and results.</h2></div><p class="section-aside">Select a figure to enlarge it.</p></div><div class="figure-gallery" id="figure-gallery"></div>
     </section>
     <noscript><div class="container noscript-message">Enable JavaScript to view the paper tables and audio comparisons.</div></noscript>
   </main>
