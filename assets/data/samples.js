@@ -5,142 +5,142 @@ window.DEMO_SAMPLES = {
       "dataset": "DailyTalk",
       "items": [
         {
-          "id": "mos-D_0_0_d1173",
+          "id": "mos-D_5_1_d58",
           "label": "MOS 1",
-          "text": "Have you brought the receipt with you?",
-          "speaker": "Speaker 0 (male)",
+          "text": "Is it very cold in winter there?",
+          "speaker": "Speaker 1 (female)",
           "emotion": "Neutral",
-          "historyLength": 0,
+          "historyLength": 5,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/mos/D_0_0_d1173/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/mos/D_5_1_d58/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/mos/D_0_0_d1173/fctalker.wav"
+              "src": "assets/audio/selected_20261229/mos/D_5_1_d58/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/mos/D_0_0_d1173/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/mos/D_5_1_d58/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/mos/D_0_0_d1173/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/mos/D_5_1_d58/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/mos/D_0_0_d1173/ecss.wav"
+              "src": "assets/audio/selected_20261229/mos/D_5_1_d58/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_0_0_d1173/i3css.wav"
+              "src": "assets/audio/selected_20261229/mos/D_5_1_d58/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_0_0_d1173/radka.wav"
+              "src": "assets/audio/selected_20261229/mos/D_5_1_d58/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_0_0_d1173/tar95.wav"
+              "src": "assets/audio/selected_20261229/mos/D_5_1_d58/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/mos/D_0_0_d1173/original.wav"
+              "src": "assets/audio/selected_20261229/mos/D_5_1_d58/original.wav"
             }
           ],
           "history": []
         },
         {
-          "id": "mos-D_4_1_d860",
+          "id": "mos-D_2_1_d61",
           "label": "MOS 2",
-          "text": "Yes, maybe another choice might be better.",
+          "text": "That's a good idea. I was thinking of buying some gifts for my family.",
           "speaker": "Speaker 1 (female)",
           "emotion": "Happiness",
-          "historyLength": 4,
+          "historyLength": 2,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/mos/D_4_1_d860/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/mos/D_2_1_d61/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/mos/D_4_1_d860/fctalker.wav"
+              "src": "assets/audio/selected_20261229/mos/D_2_1_d61/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/mos/D_4_1_d860/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/mos/D_2_1_d61/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/mos/D_4_1_d860/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/mos/D_2_1_d61/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/mos/D_4_1_d860/ecss.wav"
+              "src": "assets/audio/selected_20261229/mos/D_2_1_d61/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_4_1_d860/i3css.wav"
+              "src": "assets/audio/selected_20261229/mos/D_2_1_d61/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_4_1_d860/radka.wav"
+              "src": "assets/audio/selected_20261229/mos/D_2_1_d61/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_4_1_d860/tar95.wav"
+              "src": "assets/audio/selected_20261229/mos/D_2_1_d61/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/mos/D_4_1_d860/original.wav"
+              "src": "assets/audio/selected_20261229/mos/D_2_1_d61/original.wav"
             }
           ],
           "history": []
         },
         {
-          "id": "mos-D_3_1_d1098",
+          "id": "mos-D_11_0_d2123",
           "label": "MOS 3",
-          "text": "It's too expensive.",
-          "speaker": "Speaker 1 (female)",
-          "emotion": "Sadness",
-          "historyLength": 3,
+          "text": "Thanks, that'd be nice. When's the next ice hockey game on?",
+          "speaker": "Speaker 0 (male)",
+          "emotion": "Neutral",
+          "historyLength": 11,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/mos/D_3_1_d1098/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/mos/D_11_0_d2123/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/mos/D_3_1_d1098/fctalker.wav"
+              "src": "assets/audio/selected_20261229/mos/D_11_0_d2123/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/mos/D_3_1_d1098/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/mos/D_11_0_d2123/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/mos/D_3_1_d1098/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/mos/D_11_0_d2123/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/mos/D_3_1_d1098/ecss.wav"
+              "src": "assets/audio/selected_20261229/mos/D_11_0_d2123/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_3_1_d1098/i3css.wav"
+              "src": "assets/audio/selected_20261229/mos/D_11_0_d2123/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_3_1_d1098/radka.wav"
+              "src": "assets/audio/selected_20261229/mos/D_11_0_d2123/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_3_1_d1098/tar95.wav"
+              "src": "assets/audio/selected_20261229/mos/D_11_0_d2123/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/mos/D_3_1_d1098/original.wav"
+              "src": "assets/audio/selected_20261229/mos/D_11_0_d2123/original.wav"
             }
           ],
           "history": []
@@ -193,48 +193,48 @@ window.DEMO_SAMPLES = {
           "history": []
         },
         {
-          "id": "mos-D_14_1_d858",
+          "id": "mos-D_0_1_d1428",
           "label": "MOS 5",
-          "text": "There! How is that?",
+          "text": "Umm excuse me, does this bus go to the new bookstore?",
           "speaker": "Speaker 1 (female)",
           "emotion": "Neutral",
-          "historyLength": 14,
+          "historyLength": 0,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/mos/D_14_1_d858/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/mos/D_0_1_d1428/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/mos/D_14_1_d858/fctalker.wav"
+              "src": "assets/audio/selected_20261229/mos/D_0_1_d1428/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/mos/D_14_1_d858/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/mos/D_0_1_d1428/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/mos/D_14_1_d858/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/mos/D_0_1_d1428/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/mos/D_14_1_d858/ecss.wav"
+              "src": "assets/audio/selected_20261229/mos/D_0_1_d1428/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_14_1_d858/i3css.wav"
+              "src": "assets/audio/selected_20261229/mos/D_0_1_d1428/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_14_1_d858/radka.wav"
+              "src": "assets/audio/selected_20261229/mos/D_0_1_d1428/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/mos/D_14_1_d858/tar95.wav"
+              "src": "assets/audio/selected_20261229/mos/D_0_1_d1428/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/mos/D_14_1_d858/original.wav"
+              "src": "assets/audio/selected_20261229/mos/D_0_1_d1428/original.wav"
             }
           ],
           "history": []
@@ -247,208 +247,220 @@ window.DEMO_SAMPLES = {
       "dataset": "DailyTalk",
       "items": [
         {
-          "id": "dmos-D_2_1_d2286",
+          "id": "dmos-D_3_1_d386",
           "label": "D-MOS 1",
-          "text": "We'd like you to come to work for us.",
+          "text": "No problem. I will do it immediately.",
           "speaker": "Speaker 1 (female)",
+          "emotion": "Neutral",
+          "historyLength": 3,
+          "audio": [
+            {
+              "model": "DailyTalk",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/dailytalk.wav"
+            },
+            {
+              "model": "FC-Talker",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/fctalker.wav"
+            },
+            {
+              "model": "DialogueGCN",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/dialoguegcn.wav"
+            },
+            {
+              "model": "MSRGCN",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/msrgcn.wav"
+            },
+            {
+              "model": "ECSS",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/ecss.wav"
+            },
+            {
+              "model": "I³-CSS",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/i3css.wav"
+            },
+            {
+              "model": "RADKA-CSS",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/radka.wav"
+            },
+            {
+              "model": "TAR-CSS",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/tar95.wav"
+            },
+            {
+              "model": "Original",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/original.wav"
+            }
+          ],
+          "history": [
+            {
+              "speaker": "Speaker 0 (male)",
+              "text": "ms. gray, would you please type this report for me?",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/history-01.wav"
+            },
+            {
+              "speaker": "Speaker 1 (female)",
+              "text": "of course, mister green.",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/history-02.wav"
+            },
+            {
+              "speaker": "Speaker 0 (male)",
+              "text": "umm can you print it out before twelve o'clock? i need it this afternoon.",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_3_1_d386/history-03.wav"
+            }
+          ],
+          "historyBin": "1–3",
+          "historyAudio": "assets/audio/selected_20261229/dmos/D_3_1_d386/dialogue.wav"
+        },
+        {
+          "id": "dmos-D_2_0_d664",
+          "label": "D-MOS 2",
+          "text": "Maybe just a quick sandwich, salad, or something.",
+          "speaker": "Speaker 0 (male)",
           "emotion": "Neutral",
           "historyLength": 2,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/fctalker.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/ecss.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/i3css.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/radka.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/tar95.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/original.wav"
-            }
-          ],
-          "history": [
-            {
-              "speaker": "Speaker 1 (female)",
-              "text": "tom, hi, this is mary with gold star mortgage.",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/history-01.wav"
-            },
-            {
-              "speaker": "Speaker 0 (male)",
-              "text": "yes, mary?",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_2_1_d2286/history-02.wav"
-            }
-          ],
-          "historyBin": "1–3",
-          "historyAudio": "assets/audio/selected_20261229/dmos/D_2_1_d2286/dialogue.wav"
-        },
-        {
-          "id": "dmos-D_2_0_d2052",
-          "label": "D-MOS 2",
-          "text": "Thank you.",
-          "speaker": "Speaker 0 (male)",
-          "emotion": "Happiness",
-          "historyLength": 2,
-          "audio": [
-            {
-              "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/dailytalk.wav"
-            },
-            {
-              "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/fctalker.wav"
-            },
-            {
-              "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/dialoguegcn.wav"
-            },
-            {
-              "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/msrgcn.wav"
-            },
-            {
-              "model": "ECSS",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/ecss.wav"
-            },
-            {
-              "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/i3css.wav"
-            },
-            {
-              "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/radka.wav"
-            },
-            {
-              "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/tar95.wav"
-            },
-            {
-              "model": "Original",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/original.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/original.wav"
             }
           ],
           "history": [
             {
               "speaker": "Speaker 0 (male)",
-              "text": "what color is your new dress?",
+              "text": "let's have some lunch; do you know of a great restaurant somewhere?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/history-01.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/history-01.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "it is green. come upstairs and see it.",
+              "text": "yes, i'm hungry. what types of food sound good?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_2_0_d2052/history-02.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_2_0_d664/history-02.wav"
             }
           ],
           "historyBin": "1–3",
-          "historyAudio": "assets/audio/selected_20261229/dmos/D_2_0_d2052/dialogue.wav"
+          "historyAudio": "assets/audio/selected_20261229/dmos/D_2_0_d664/dialogue.wav"
         },
         {
-          "id": "dmos-D_5_1_d1235",
+          "id": "dmos-D_6_1_d1703",
           "label": "D-MOS 3",
-          "text": "I dislike it most.",
+          "text": "Is there a name tag attached to them?",
           "speaker": "Speaker 1 (female)",
-          "emotion": "Disgust",
-          "historyLength": 5,
+          "emotion": "Neutral",
+          "historyLength": 6,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/fctalker.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/ecss.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/i3css.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/radka.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/tar95.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/original.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/original.wav"
             }
           ],
           "history": [
             {
-              "speaker": "Speaker 0 (male)",
-              "text": "it's too hot to read.",
+              "speaker": "Speaker 1 (female)",
+              "text": "this is the bell captain's desk. may i help you?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/history-01.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-01.wav"
+            },
+            {
+              "speaker": "Speaker 0 (male)",
+              "text": "yes, i've been waiting for my bags to be sent up for the last half hour. where are they?",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-02.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "we'd better go out for a walk.",
+              "text": "i'm very sorry to hear that. may i have your name and room number, please?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/history-02.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-03.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "which season do you like best?",
+              "text": "yes, it's yao lan. room four-o-six.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/history-03.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-04.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "spring.",
+              "text": "and how many pieces did you have?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/history-04.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-05.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "how about summer?",
+              "text": "two suitcases and a handbag. the suitcases are blue and the shoulder bag is red.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_5_1_d1235/history-05.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-06.wav"
             }
           ],
           "historyBin": "4–6",
-          "historyAudio": "assets/audio/selected_20261229/dmos/D_5_1_d1235/dialogue.wav"
+          "historyAudio": "assets/audio/selected_20261229/dmos/D_6_1_d1703/dialogue.wav"
         },
         {
           "id": "dmos-D_5_1_d2273",
@@ -641,248 +653,248 @@ window.DEMO_SAMPLES = {
           "historyAudio": "assets/audio/selected_20261229/dmos/D_10_1_d1197/dialogue.wav"
         },
         {
-          "id": "dmos-D_10_1_d1279",
+          "id": "dmos-D_11_1_d2532",
           "label": "D-MOS 6",
-          "text": "Do you want to make another appointment?",
+          "text": "Kyoto is lovely. It's full of beautiful old temples and gardens. It's a very historic city.",
           "speaker": "Speaker 1 (female)",
           "emotion": "Neutral",
-          "historyLength": 10,
+          "historyLength": 11,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/fctalker.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/ecss.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/i3css.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/radka.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/tar95.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/original.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/original.wav"
             }
           ],
           "history": [
             {
-              "speaker": "Speaker 1 (female)",
-              "text": "good morning, sir. can i help you?",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/history-01.wav"
-            },
-            {
               "speaker": "Speaker 0 (male)",
-              "text": "yes, i'd like to see the manager. here's my card.",
+              "text": "have you ever been to japan? i'm going in the fall.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/history-02.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-01.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "thank you, mister wang. do you have an appointment?",
+              "text": "yeah, i've been there twice.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/history-03.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-02.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "no, i'm afraid i don't. is it possible for me to see him now?",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/history-04.wav"
+              "text": "really? umm tell me about it. what's it like?",
+              "emotion": "Surprise",
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-03.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "i'm afraid mister li is engaged at the moment. would you mind waiting?",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/history-05.wav"
+              "text": "oh, it's fantastic.",
+              "emotion": "Happiness",
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-04.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "well, how long will it be?",
+              "text": "where did you go?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/history-06.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-05.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "about half an hour.",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/history-07.wav"
+              "text": "on my first trip i went to tokyo, and on my second trip i visited kyoto.",
+              "emotion": "Happiness",
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-06.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "that's too bad. i can't wait that long. i have another appointment at ten.",
+              "text": "what did you think of tokyo?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/history-08.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-07.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "can the assistant manager meet you instead?",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/history-09.wav"
+              "text": "very big and exciting, but very crowded, too.",
+              "emotion": "Happiness",
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-08.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "no, i have discussed the details about sales of our new equipment with the manager on the telephone yesterday.",
+              "text": "yeah. i've seen pictures of the crowds!",
+              "emotion": "Happiness",
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-09.wav"
+            },
+            {
+              "speaker": "Speaker 1 (female)",
+              "text": "and the restaurants are excellent... but they're kind of expensive.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_10_1_d1279/history-10.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-10.wav"
+            },
+            {
+              "speaker": "Speaker 0 (male)",
+              "text": "and how about kyoto?",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_11_1_d2532/history-11.wav"
             }
           ],
           "historyBin": "7–11",
-          "historyAudio": "assets/audio/selected_20261229/dmos/D_10_1_d1279/dialogue.wav"
+          "historyAudio": "assets/audio/selected_20261229/dmos/D_11_1_d2532/dialogue.wav"
         },
         {
-          "id": "dmos-D_14_0_d2307",
+          "id": "dmos-D_13_0_d1406",
           "label": "D-MOS 7",
-          "text": "Would you like to go skiing with us for christmas?",
+          "text": "Thank you for telling me so much, I'll try them next time.",
           "speaker": "Speaker 0 (male)",
           "emotion": "Happiness",
-          "historyLength": 14,
+          "historyLength": 13,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/fctalker.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/ecss.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/i3css.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/radka.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/tar95.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/original.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/original.wav"
             }
           ],
           "history": [
             {
-              "speaker": "Speaker 0 (male)",
-              "text": "well, how was your honeymoon?",
+              "speaker": "Speaker 1 (female)",
+              "text": "good evening, mister frank. bourbon on the rocks?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-01.wav"
-            },
-            {
-              "speaker": "Speaker 1 (female)",
-              "text": "it was fantastic! we had such a good time. the only problem was that because it was their high season, we spent hours queuing.",
-              "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-02.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-01.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "peak periods always entail hours of queuing. at least you got a nice tan though!",
-              "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-03.wav"
-            },
-            {
-              "speaker": "Speaker 1 (female)",
-              "text": "yes, florida had great weather while we were there. you look tan, too. did you go somewhere?",
-              "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-04.wav"
-            },
-            {
-              "speaker": "Speaker 0 (male)",
-              "text": "umm my friends and i just got back from bali.",
-              "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-05.wav"
-            },
-            {
-              "speaker": "Speaker 1 (female)",
-              "text": "wow! bali islands have some of the best beaches in the world, don't they?",
-              "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-06.wav"
-            },
-            {
-              "speaker": "Speaker 0 (male)",
-              "text": "yes, we were lucky. my friend's father owns a resort on one of the islands, so we were able to stay for free.",
-              "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-07.wav"
-            },
-            {
-              "speaker": "Speaker 1 (female)",
-              "text": "did you go diving while you were there?",
+              "text": "no. this time i'll try chinese wine.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-08.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-02.wav"
             },
             {
-              "speaker": "Speaker 0 (male)",
-              "text": "i took a few diving classes, but i didn't really like it, so i did snorkeling instead!",
+              "speaker": "Speaker 1 (female)",
+              "text": "what about mao tai, one of the most famous liquors in china? it's good indeed. it never goes to the head.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-09.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-03.wav"
             },
             {
-              "speaker": "Speaker 1 (female)",
-              "text": "did you take any pictures in the ocean?",
+              "speaker": "Speaker 0 (male)",
+              "text": "umm do people here drink a lot of liquors?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-10.wav"
-            },
-            {
-              "speaker": "Speaker 0 (male)",
-              "text": "i've got quite a few pictures of all different kinds of fish. i'll show them to you next time i see you.",
-              "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-11.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-04.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "have you started planning your christmas vacation yet?",
-              "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-12.wav"
+              "text": "some do, some don't. many people in the north love liquors. i think it has something to do with the climate.",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-05.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "we're planning on going skiing in switzerland. do you ski?",
-              "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-13.wav"
+              "text": "yes. some mexicans are crazy. they drink liquors even on hot days. have you ever heard of \" tequila sauta \"?",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-06.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "umm no, but i do like snowboarding.",
-              "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_14_0_d2307/history-14.wav"
+              "text": "yes, it's a very well-known kind of spirits in mexico. people drink it with salt and lemon.",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-07.wav"
+            },
+            {
+              "speaker": "Speaker 0 (male)",
+              "text": "right. it's very strong, just like alcohol. ( frank sips mao tai. )",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-08.wav"
+            },
+            {
+              "speaker": "Speaker 1 (female)",
+              "text": "yes, besides mao tai, we have wu liang ye, fen jim and so on.",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-09.wav"
+            },
+            {
+              "speaker": "Speaker 0 (male)",
+              "text": "they say that showing wine tastes quite good. what's it?",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-10.wav"
+            },
+            {
+              "speaker": "Speaker 1 (female)",
+              "text": "it's rice wine, a kind of still wine, somewhat like japanese sake. showing is a city in china.",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-11.wav"
+            },
+            {
+              "speaker": "Speaker 0 (male)",
+              "text": "i see.",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-12.wav"
+            },
+            {
+              "speaker": "Speaker 1 (female)",
+              "text": "by the way, we also have some good red wine and white wine, such as great wall white wine.",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-13.wav"
             }
           ],
           "historyBin": "12–19",
-          "historyAudio": "assets/audio/selected_20261229/dmos/D_14_0_d2307/dialogue.wav"
+          "historyAudio": "assets/audio/selected_20261229/dmos/D_13_0_d1406/dialogue.wav"
         },
         {
           "id": "dmos-D_12_1_d1454",

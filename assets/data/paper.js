@@ -1,8 +1,8 @@
-/* Verified paper tables and figures. Updated 2026-12-29. */
+/* Figures extracted from the 29 December 2026 manuscript. */
 window.DEMO_PAPER = {
   "schemaVersion": 1,
   "source": {
-    "file": "TAR_CSS_TASLP-16.pdf",
+    "file": "TAR_CSS_TASLP-2.pdf",
     "pageCount": 13,
     "updatedOn": "2026-12-29",
     "listeningSetsPerMetric": 32,
@@ -42,8 +42,8 @@ window.DEMO_PAPER = {
       "designation": "Senior Member, IEEE"
     }
   ],
-  "abstract": "Conversational speech synthesis (CSS) uses dialogue history to generate contextually appropriate speech. However, not all historical turns contribute equally to synthesizing a target utterance. Existing approaches construct dialogue context based on temporal order, predefined relations, or retrieval similarity, rather than explicitly using synthesis quality to supervise history selection. We propose Task-loss-guided Ranked-prefix Conversational Speech Synthesis (TAR-CSS), a method that learns which historical utterances to use as context for each target utterance. TAR-CSS ranks historical utterances by their relevance to the current utterance. During training, TAR-CSS uses the synthesis loss for the current utterance as the task loss for each candidate context. To train the retrieval scorer, it measures how this loss changes when the next-ranked utterance replaces the last utterance in a ranked prefix. TAR-CSS derives the training target for the selection threshold used at inference from the lowest-loss prefix of the original ranking. On the DailyTalk dataset, TAR-CSS achieved the highest dialogue mean opinion score (D-MOS) of 3.86 and mean opinion score (MOS) of 3.68 among eight synthesis systems, together with the lowest overall mel-spectrogram, energy, pitch, and utterance-duration errors. Without additional training or adaptation, TAR-CSS also achieved the lowest mel-spectrogram, energy, and utterance-duration errors on the English subset of NCSSD. These results supported synthesis-loss-guided history ranking and adaptive selection for contextually appropriate conversational speech synthesis.",
-  "overview": "TAR-CSS learns which preceding utterances help synthesize the current turn and how many to retain. During training, equal-size context comparisons replace the last utterance of a ranked prefix with the next-ranked utterance to supervise score correction. The original ranked-prefix losses provide the best-prefix target for a sample-specific selection threshold. At inference, the learned scores and predicted threshold select history without reference acoustic targets. Local and global post-context modeling combine the selected context with the current utterance. A mixture-of-experts fusion encoder supports text, audio, and visual context, including missing audio or visual inputs when text remains available.",
+  "abstract": "Conversational speech synthesis (CSS) uses dialogue history to generate contextually appropriate speech. However, temporal order, graph relations, and retrieval similarity alone may be insufficient to determine which historical utterances are useful for synthesis and how many to retain. We propose Task-loss-guided Ranked-prefix Conversational Speech Synthesis (TAR-CSS), which learns to select historical utterances using synthesis loss without explicit utterance-level relevance labels. During training, TAR-CSS compares synthesis losses for equal-sized contexts that differ by one utterance to guide retrieval scoring. The ranked prefix with the lowest synthesis loss determines the training target for the selection threshold. At inference, TAR-CSS retains utterances whose retrieval scores exceed the threshold predicted for each target utterance. Learned embeddings for missing modalities enable TAR-CSS to use historical utterances with unavailable acoustic or visual features. On the DailyTalk dataset, TAR-CSS achieved the lowest errors across all seven acoustic prediction metrics among eight CSS systems. It also received the highest mean opinion score (MOS) of 3.68 for naturalness and dialogue mean opinion score (D-MOS) of 3.86 for contextual appropriateness. Removing the ranking loss increased all seven acoustic errors and reduced D-MOS to 3.73. Without additional training or adaptation, TAR-CSS also achieved the lowest mel-spectrogram, energy, and utterance-duration errors on utterances sampled from the two English subsets of the NCSSD dataset. These results suggest that using synthesis loss to guide history selection can improve acoustic prediction and contextual appropriateness.",
+  "overview": "TAR-CSS ranks earlier turns for the current utterance. During training, the model compares two contexts of the same size that differ by one utterance. The change in synthesis loss guides score correction. The lowest-loss prefix of the original ranking provides the target for the selection threshold. At inference, the predicted threshold determines which turns enter a query-centered graph for speech synthesis.",
   "indexTerms": [
     "Conversational Speech Synthesis",
     "Adaptive History Selection",
@@ -55,92 +55,92 @@ window.DEMO_PAPER = {
       "id": "fig-1",
       "label": "Figure 1",
       "title": "TAR-CSS architecture",
-      "src": "assets/figures/paper_20261229/fig-1.png",
-      "pdf": "assets/figures/paper_20261229/fig-1.pdf",
-      "caption": "TAR-CSS combines text, audio, and visual features, ranks the preceding utterances, and selects context with a learned threshold. During training, adjacent exchanges supervise ranking and the lowest-loss original prefix supplies the threshold target.",
+      "src": "assets/figures/taslp_20261229/fig-1.png",
+      "pdf": "assets/figures/taslp_20261229/fig-1.pdf",
+      "caption": "Overview of TAR-CSS. The modality fusion encoder represents each turn. The synthesis backbone uses the lowest-loss ranked prefix during training and turns scoring above the predicted threshold at inference. A query-centered graph aggregates the selected turns for synthesis.",
       "section": "architecture",
       "sourcePage": 3,
-      "sourceType": "Verified paper figure",
-      "width": 2159,
-      "height": 675
+      "sourceType": "Figure extracted from the manuscript",
+      "width": 2048,
+      "height": 632
     },
     {
       "id": "fig-2",
       "label": "Figure 2",
       "title": "Paired listening ratings against seven CSS systems",
-      "src": "assets/figures/paper_20261229/fig-2.png",
-      "pdf": "assets/figures/paper_20261229/fig-2.pdf",
-      "caption": "For the same listener and target utterance, a win means TAR-CSS received a higher score, a tie means equal scores, and a loss means a lower score. The bars give percentages for MOS in panel (a) and D-MOS in panel (b).",
+      "src": "assets/figures/taslp_20261229/fig-2.png",
+      "pdf": "assets/figures/taslp_20261229/fig-2.pdf",
+      "caption": "Percentages of wins, ties, and losses for TAR-CSS relative to each comparison model on the DailyTalk dataset. Ratings were paired by listener and target utterance. A higher TAR-CSS rating indicates a win, an equal rating a tie, and a lower rating a loss. Panel (a) shows MOS results, and panel (b) shows D-MOS results.",
       "section": "results",
       "sourcePage": 7,
-      "sourceType": "Verified paper figure",
-      "width": 1929,
-      "height": 2009
+      "sourceType": "Figure extracted from the manuscript",
+      "width": 2305,
+      "height": 2400
     },
     {
       "id": "fig-3",
       "label": "Figure 3",
       "title": "Acoustic errors and D-MOS by dialogue history length",
-      "src": "assets/figures/paper_20261229/fig-3.png",
-      "pdf": "assets/figures/paper_20261229/fig-3.pdf",
-      "caption": "Panels (a)–(c) show pitch, energy, and mel-spectrogram DTW errors on the DailyTalk dataset. Lower errors indicate better predictions. Panel (d) shows mean D-MOS, where higher scores indicate better contextual fit. Only this panel includes natural speech.",
+      "src": "assets/figures/taslp_20261229/fig-3.png",
+      "pdf": "assets/figures/taslp_20261229/fig-3.pdf",
+      "caption": "Acoustic prediction errors and D-MOS across dialogue history lengths on the DailyTalk dataset. Panels (a)–(c) show P-DTW, E-DTW, and Mel-DTW, and panel (d) shows D-MOS.",
       "section": "results",
       "sourcePage": 8,
-      "sourceType": "Verified paper figure",
-      "width": 4230,
-      "height": 1244
+      "sourceType": "Figure extracted from the manuscript",
+      "width": 4608,
+      "height": 1356
     },
     {
       "id": "fig-4",
       "label": "Figure 4",
       "title": "History selection by speaker and turn distance",
-      "src": "assets/figures/paper_20261229/fig-4.png",
-      "pdf": "assets/figures/paper_20261229/fig-4.pdf",
-      "caption": "On the DailyTalk dataset, TAR-CSS retained 36.36% of the available history. Panel (a) compares selection rates, aggregation weights, and the share of top-weighted utterances by speaker. Panel (b) shows how selection and aggregation varied with turn distance.",
+      "src": "assets/figures/taslp_20261229/fig-4.png",
+      "pdf": "assets/figures/taslp_20261229/fig-4.pdf",
+      "caption": "History selection on the DailyTalk dataset. Panel (a) shows selection rate, aggregation weight share, and top-weight node share by speaker. Panel (b) shows selection rate and aggregation weight share by turn distance.",
       "section": "analysis",
       "sourcePage": 8,
-      "sourceType": "Verified paper figure",
-      "width": 3600,
-      "height": 3600
+      "sourceType": "Figure extracted from the manuscript",
+      "width": 3000,
+      "height": 3000
     },
     {
       "id": "fig-5",
       "label": "Figure 5",
       "title": "Paired ratings with missing modalities",
-      "src": "assets/figures/paper_20261229/fig-5.png",
-      "pdf": "assets/figures/paper_20261229/fig-5.pdf",
-      "caption": "Each comparison pairs the same listener and target utterance. Wins, ties, and losses show how often the full input received a higher, equal, or lower rating than the indicated subset of text, audio, and vision.",
+      "src": "assets/figures/taslp_20261229/fig-5.png",
+      "pdf": "assets/figures/taslp_20261229/fig-5.pdf",
+      "caption": "Percentages of wins, ties, and losses for the full input (T+A+V) relative to each missing-modality condition on the DailyTalk dataset. Ratings were paired by listener and target utterance. A higher full-input rating indicates a win, an equal rating a tie, and a lower rating a loss. Panel (a) shows MOS results, and panel (b) shows D-MOS results.",
       "section": "analysis",
       "sourcePage": 10,
-      "sourceType": "Verified paper figure",
-      "width": 1773,
-      "height": 1788
+      "sourceType": "Figure extracted from the manuscript",
+      "width": 2380,
+      "height": 2400
     },
     {
       "id": "fig-6",
       "label": "Figure 6",
       "title": "D-MOS by history length for the selection variants",
-      "src": "assets/figures/paper_20261229/fig-6.png",
-      "pdf": "assets/figures/paper_20261229/fig-6.pdf",
-      "caption": "Each point shows the mean contextual appropriateness rating for targets in that history-length group. The curves compare TAR-CSS with four variants on the DailyTalk dataset.",
+      "src": "assets/figures/taslp_20261229/fig-6.png",
+      "pdf": "assets/figures/taslp_20261229/fig-6.pdf",
+      "caption": "D-MOS by number of preceding utterances for TAR-CSS and four history selection variants on the DailyTalk dataset. Each point shows the mean contextual appropriateness rating for target utterances in the corresponding history-length group.",
       "section": "analysis",
       "sourcePage": 10,
-      "sourceType": "Verified paper figure",
-      "width": 2054,
-      "height": 1326
+      "sourceType": "Figure extracted from the manuscript",
+      "width": 2600,
+      "height": 1679
     },
     {
       "id": "fig-7",
       "label": "Figure 7",
       "title": "Paired ratings for rank correction and history selection",
-      "src": "assets/figures/paper_20261229/fig-7.png",
-      "pdf": "assets/figures/paper_20261229/fig-7.pdf",
-      "caption": "Bars show the percentage of paired ratings in which TAR-CSS scored higher than, the same as, or lower than each variant. Panel (a) shows MOS and panel (b) shows D-MOS.",
+      "src": "assets/figures/taslp_20261229/fig-7.png",
+      "pdf": "assets/figures/taslp_20261229/fig-7.pdf",
+      "caption": "Percentages of wins, ties, and losses for TAR-CSS relative to each ablation variant on the DailyTalk dataset. Ratings were paired by listener and target utterance. A higher TAR-CSS rating indicates a win, an equal rating a tie, and a lower rating a loss. Segment widths and labels show percentages. Panel (a) shows MOS, and panel (b) shows D-MOS.",
       "section": "analysis",
-      "sourcePage": 11,
-      "sourceType": "Verified paper figure",
-      "width": 2108,
-      "height": 1788
+      "sourcePage": 10,
+      "sourceType": "Figure extracted from the manuscript",
+      "width": 2600,
+      "height": 2206
     }
   ],
   "tables": [
@@ -607,7 +607,7 @@ window.DEMO_PAPER = {
     {
       "id": "table-3",
       "label": "Table III",
-      "title": "Cross-dataset generalization on the English subset of NCSSD",
+      "title": "Cross-dataset generalization on the two English subsets of NCSSD",
       "headers": [
         "Model",
         "Mel-DTW ↓",

@@ -9,7 +9,7 @@ Static English research demo updated on 29 December 2026 from the verified final
 - Abstract first, followed by the method overview, results, comparative audio and figure gallery.
 - All six tables use the final paper values. The DailyTalk objective evaluation covered the same 611 targets for all models, including the 262 unique listening-test targets and 349 additional randomly sampled targets. The English NCSSD evaluation is unchanged.
 - Each listening metric uses 32 selected sets, giving 160 MOS and 256 D-MOS ratings per model. Listeners could contribute more than one set.
-- All seven figures are available in PNG and PDF. Figure 3 shows pitch, energy, mel-spectrogram errors and D-MOS together by dialogue history length. Paired ratings are shown as percentages.
+- All seven figures were extracted from the 29 December manuscript and are available in PNG and PDF. Figure 3 shows pitch, energy, mel-spectrogram errors and D-MOS together by dialogue history length. Paired ratings are shown as percentages.
 - Table and figure labels consistently use **w/o Rank Correction & Filtering** for the combined ablation.
 - D-MAE is absolute utterance-duration error in seconds. Threshold differences are predicted minus oracle errors.
 
@@ -19,7 +19,7 @@ The scorer is supervised by synthesis-loss differences between equal-sized conte
 
 ## Listening examples
 
-The MOS and D-MOS tabs are separate. MOS contains five examples spanning four annotated emotions. D-MOS contains eight examples spanning five emotions, two per history-length group (1–3, 4–6, 7–11 and 12–19 preceding utterances), with the corresponding dialogue history. Each example includes TAR-CSS, seven comparison systems and natural reference speech for the same target utterance.
+The MOS and D-MOS tabs are separate. MOS contains five examples spanning three annotated emotions. D-MOS contains eight examples spanning four emotions, two per history-length group (1–3, 4–6, 7–11 and 12–19 preceding utterances), with the corresponding dialogue history. Each example includes TAR-CSS, seven comparison systems and natural reference speech for the same target utterance.
 
 We selected targets with a mean TAR-CSS rating of at least 4 out of 5 that matched or exceeded the highest baseline mean for the same target. We prioritized varied emotions, score margins and a range of dialogue lengths. These curated examples illustrate the systems. The aggregate tables use the full selected listening-test sets. Emotions come from the dataset annotations.
 
@@ -34,7 +34,7 @@ Sample numbers stay fixed under filtering. Direct links such as [MOS 1](https://
 | `assets/style.css` | Responsive layout |
 | `assets/data/paper.js` | Verified paper metadata, figures and numerical results |
 | `assets/data/samples.js` | Selected text, emotion, dialogue context and portable audio paths |
-| `assets/figures/paper_20261229/` | Seven current PNG/PDF figures |
+| `assets/figures/taslp_20261229/` | Seven current PNG/PDF figures |
 | `assets/audio/selected_20261229/` | Evaluated waveform copies and continuous dialogue histories |
 | `assets/vendor/mathjax/tex-svg.js` | Local mathematical notation renderer |
 | `site-content.js` | Local site settings |
