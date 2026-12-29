@@ -377,90 +377,84 @@ window.DEMO_SAMPLES = {
           "historyAudio": "assets/audio/selected_20261229/dmos/D_2_0_d664/dialogue.wav"
         },
         {
-          "id": "dmos-D_6_1_d1703",
+          "id": "dmos-D_5_0_d1331",
           "label": "D-MOS 3",
-          "text": "Is there a name tag attached to them?",
-          "speaker": "Speaker 1 (female)",
-          "emotion": "Neutral",
-          "historyLength": 6,
+          "text": "Not at all. You can ask the policeman over there.",
+          "speaker": "Speaker 0 (male)",
+          "emotion": "Happiness",
+          "historyLength": 5,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/fctalker.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/ecss.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/i3css.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/radka.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/tar95.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/original.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/original.wav"
             }
           ],
           "history": [
             {
               "speaker": "Speaker 1 (female)",
-              "text": "this is the bell captain's desk. may i help you?",
+              "text": "excuse me, could you tell me where peking university is on this map?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-01.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/history-01.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "yes, i've been waiting for my bags to be sent up for the last half hour. where are they?",
+              "text": "let me see. here it is.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-02.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/history-02.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "i'm very sorry to hear that. may i have your name and room number, please?",
+              "text": "could you tell me how to get there?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-03.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/history-03.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "yes, it's yao lan. room four-o-six.",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-04.wav"
+              "text": "i'm afraid i can't because i'm a stranger here.",
+              "emotion": "Sadness",
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/history-04.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "and how many pieces did you have?",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-05.wav"
-            },
-            {
-              "speaker": "Speaker 0 (male)",
-              "text": "two suitcases and a handbag. the suitcases are blue and the shoulder bag is red.",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_6_1_d1703/history-06.wav"
+              "text": "oh, thanks all the same.",
+              "emotion": "Happiness",
+              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/history-05.wav"
             }
           ],
           "historyBin": "4–6",
-          "historyAudio": "assets/audio/selected_20261229/dmos/D_6_1_d1703/dialogue.wav"
+          "historyAudio": "assets/audio/selected_20261229/dmos/D_5_0_d1331/dialogue.wav"
         },
         {
           "id": "dmos-D_5_1_d2273",
@@ -769,132 +763,138 @@ window.DEMO_SAMPLES = {
           "historyAudio": "assets/audio/selected_20261229/dmos/D_11_1_d2532/dialogue.wav"
         },
         {
-          "id": "dmos-D_13_0_d1406",
+          "id": "dmos-D_14_1_d1624",
           "label": "D-MOS 7",
-          "text": "Thank you for telling me so much, I'll try them next time.",
-          "speaker": "Speaker 0 (male)",
-          "emotion": "Happiness",
-          "historyLength": 13,
+          "text": "It can record any sound that's within about eight feet of the camera.",
+          "speaker": "Speaker 1 (female)",
+          "emotion": "Neutral",
+          "historyLength": 14,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/fctalker.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/ecss.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/i3css.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/radka.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/tar95.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/original.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/original.wav"
             }
           ],
           "history": [
             {
               "speaker": "Speaker 1 (female)",
-              "text": "good evening, mister frank. bourbon on the rocks?",
+              "text": "what are you looking for?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-01.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-01.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "no. this time i'll try chinese wine.",
+              "text": "i want to buy a new camcorder for my trip this summer.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-02.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-02.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "what about mao tai, one of the most famous liquors in china? it's good indeed. it never goes to the head.",
+              "text": "umm do you know what camcorder options are available?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-03.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-03.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "umm do people here drink a lot of liquors?",
+              "text": "not really. i thought i'd just have a look today.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-04.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-04.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "some do, some don't. many people in the north love liquors. i think it has something to do with the climate.",
+              "text": "would you like to look at the new digital camcorders that have just come in?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-05.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-05.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "yes. some mexicans are crazy. they drink liquors even on hot days. have you ever heard of \" tequila sauta \"?",
+              "text": "sure. i'd like to see the smallest camcorder that you have first.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-06.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-06.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "yes, it's a very well-known kind of spirits in mexico. people drink it with salt and lemon.",
+              "text": "ok. this sony model is their newest and our most popular camcorder. why don't you see if you like the way it feels?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-07.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-07.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "right. it's very strong, just like alcohol. ( frank sips mao tai. )",
+              "text": "it's very light. that would be good. how is the battery life?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-08.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-08.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "yes, besides mao tai, we have wu liang ye, fen jim and so on.",
+              "text": "it's got an above-average battery life. it lasts up to twelve hours and can be charged in thirty minutes.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-09.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-09.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "they say that showing wine tastes quite good. what's it?",
+              "text": "can you also take still photos with this?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-10.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-10.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "it's rice wine, a kind of still wine, somewhat like japanese sake. showing is a city in china.",
+              "text": "yes, that is an option.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-11.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-11.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "i see.",
+              "text": "how about night vision? can you use it in the dark?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-12.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-12.wav"
             },
             {
               "speaker": "Speaker 1 (female)",
-              "text": "by the way, we also have some good red wine and white wine, such as great wall white wine.",
+              "text": "yes. i can show you examples of some footages that were taken with this camera in the dark.",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_13_0_d1406/history-13.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-13.wav"
+            },
+            {
+              "speaker": "Speaker 0 (male)",
+              "text": "that's not bad at all. how's the microphone? does it pick up much sound?",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_14_1_d1624/history-14.wav"
             }
           ],
           "historyBin": "12–19",
-          "historyAudio": "assets/audio/selected_20261229/dmos/D_13_0_d1406/dialogue.wav"
+          "historyAudio": "assets/audio/selected_20261229/dmos/D_14_1_d1624/dialogue.wav"
         },
         {
           "id": "dmos-D_12_1_d1454",

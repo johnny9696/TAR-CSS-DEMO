@@ -13,7 +13,7 @@ Static English research demo updated on 29 December 2026 from the verified final
 - Table and figure labels consistently use **w/o Rank Correction & Filtering** for the combined ablation.
 - D-MAE is absolute utterance-duration error in seconds. Threshold differences are predicted minus oracle errors.
 
-Only the best displayed system values are green. Ties are included and the natural-reference Original row is excluded. Table VI compares differences across distinct metrics, so it does not highlight a column-wise winner.
+Only the best displayed system values are highlighted in light blue. Ties are included and the natural-reference Original row is excluded. Table VI compares differences across distinct metrics, so it does not highlight a column-wise winner.
 
 The scorer is supervised by synthesis-loss differences between equal-sized contexts formed by adjacent exchanges. The lowest-loss prefix of the original ranking supplies the selection-threshold target. No reference target or synthesis loss is used for selection at inference.
 
@@ -23,7 +23,9 @@ The MOS and D-MOS tabs are separate. MOS contains five examples spanning three a
 
 We selected targets with a mean TAR-CSS rating of at least 4 out of 5 that matched or exceeded the highest baseline mean for the same target. We prioritized varied emotions, score margins and a range of dialogue lengths. These curated examples illustrate the systems. The aggregate tables use the full selected listening-test sets. Emotions come from the dataset annotations.
 
-Sample numbers stay fixed under filtering. Direct links such as [MOS 1](https://johnny9696.github.io/TAR-CSS-DEMO/#mos-1) and [D-MOS 8](https://johnny9696.github.io/TAR-CSS-DEMO/#dmos-8) open a specific example. The continuous history player plays the original preceding turns in sequence. The transcript also retains a player for each turn.
+Sample numbers stay fixed under filtering. Direct links such as [MOS 1](https://johnny9696.github.io/TAR-CSS-DEMO/#mos-1) and [D-MOS 8](https://johnny9696.github.io/TAR-CSS-DEMO/#dmos-8) open a specific example. The continuous history player plays the original preceding turns in sequence. The transcript stays visible and follows the current turn during playback. Each line can also be played separately. TAR-CSS and the recording appear together above the seven comparison systems. The two waveform previews are derived from the evaluated clips.
+
+The header uses the English horizontal signature from [Hanyang University](https://www.hanyang.ac.kr/logo-application).
 
 ## Files
 
@@ -32,6 +34,8 @@ Sample numbers stay fixed under filtering. Direct links such as [MOS 1](https://
 | `index.html` | Page structure and navigation |
 | `assets/site.js` | Tables, figure gallery, audio comparison and filters |
 | `assets/style.css` | Responsive layout |
+| `assets/brand/hanyang-university.svg` | Hanyang University signature |
+| `assets/data/listening.js` | Turn boundaries and waveform previews for the featured players |
 | `assets/data/paper.js` | Verified paper metadata, figures and numerical results |
 | `assets/data/samples.js` | Selected text, emotion, dialogue context and portable audio paths |
 | `assets/figures/taslp_20261229/` | Seven current PNG/PDF figures |

@@ -174,7 +174,7 @@
     event.preventDefault(); onSelect(next, true);
   }
   $("table-tabs").addEventListener("keydown", event => keyboardTabs(event, tableButtons, selectTable));
-  // Fetch clip durations only when the comparison or an expanded turn is in view.
+  // Fetch clip durations only when a native player is in view.
   const nearPlayer = "IntersectionObserver" in window ? new IntersectionObserver(changes => {
     for (const { isIntersecting, target } of changes) {
       if (!isIntersecting) continue;
@@ -188,32 +188,130 @@
     audio.append(document.createTextNode("Your browser does not support audio playback."));
     audio.addEventListener("error", () => { audio.hidden = true; parent.append(create("p", "sample-unavailable", "This audio could not be loaded.")); }, { once: true }); parent.append(audio);
     nearPlayer?.observe(audio);
+    return audio;
   }
-  function appendHistory(parent, sample, scope) {
-    const history = array(sample.history); if (!history.length && !localAsset(sample.historyAudio)) return;
-    const details = create("details", "history-disclosure"), summary = create("summary"); summary.append(create("span", "", "Dialogue history"));
-    const count = sample.historyLength == null ? history.length : sample.historyLength;
-    if (count) summary.append(create("span", "history-summary-number", `${count} preceding utterances`));
-    summary.append(create("span", "disclosure-icon", "+")); summary.lastElementChild.setAttribute("aria-hidden", "true");
-    const content = create("div", "history-content");
-    if (localAsset(sample.historyAudio)) {
-      const full = create("div", "history-complete");
-      full.append(create("p", "", "Listen to the conversation"));
-      appendPlayer(full, sample.historyAudio, `${scope}-history-complete`, "Complete dialogue history");
-      parent.append(full);
-      summary.firstElementChild.textContent = "Transcript and individual turns";
-    }
-    const list = create("ol", "dialogue-history");
-    history.forEach((turn, index) => {
-      const line = create("li", "history-turn"), number = create("span", "history-turn-number", String(index + 1).padStart(2, "0")); number.setAttribute("aria-hidden", "true");
-      const copy = create("div", "history-turn-copy"), meta = create("div", "history-turn-meta"); meta.append(create("strong", "", text(turn.speaker) || `Speaker ${index + 1}`));
-      if (text(turn.emotion)) meta.append(create("span", "", turn.emotion)); copy.append(meta, create("p", "", turn.text));
-      if (localAsset(turn.src)) { const player = create("div", "history-audio"); appendPlayer(player, turn.src, `${scope}-history-${index}`, `Dialogue history, utterance ${index + 1}, ${text(turn.speaker)}`); copy.append(player); }
-      line.append(number, copy); list.append(line);
+  const previews = window.DEMO_LISTENING || {};
+  function playbackButton(audio, description) {
+    const button = create("button", "play-toggle");
+    button.type = "button";
+    const sync = () => {
+      button.classList.toggle("is-playing", !audio.paused);
+      button.setAttribute("aria-label", (audio.paused ? "Play " : "Pause ") + description);
+    };
+    button.addEventListener("click", () => {
+      if (!audio.paused) return audio.pause();
+      audio.play().catch(error => {
+        if (error.name === "AbortError") return;
+        if (!audio.error) { audio.controls = true; audio.hidden = false; }
+        sync();
+      });
     });
-    if (history.length) content.append(list); details.append(summary, content); parent.append(details);
+    audio.addEventListener("play", sync);
+    audio.addEventListener("pause", sync);
+    audio.addEventListener("error", () => { button.disabled = true; });
+    sync();
+    return button;
   }
-  const modelOrder = ["original", "tar-css", "dailytalk", "fc-talker", "dialoguegcn", "msrgcn", "ecss", "i3-css", "radka-css"];
+  // Use measured RMS envelopes for the two featured recordings. The range
+  // input supports keyboard seeking and the audio element owns playback.
+  function featuredPlayer(cell, clip, id, label) {
+    const audio = appendPlayer(cell, clip.src, id, label);
+    const wave = previews.waveforms?.[clip.src];
+    if (!audio || !wave?.peaks?.length) return;
+    const controls = create("div", "wave-controls"), track = create("div", "wave-track");
+    const bars = create("div", "wave-bars"), seek = create("input", "wave-seek");
+    bars.setAttribute("aria-hidden", "true");
+    wave.peaks.forEach(peak => {
+      const bar = create("span");
+      bar.style.height = peak + "%";
+      bars.append(bar);
+    });
+    seek.type = "range"; seek.min = 0; seek.max = wave.seconds; seek.step = 0.01; seek.value = 0;
+    seek.setAttribute("aria-label", "Seek in " + label);
+    const clock = create("span", "wave-time");
+    const time = seconds => Math.floor(seconds / 60) + ":" + String(Math.floor(seconds % 60)).padStart(2, "0");
+    let played = 0;
+    const draw = () => {
+      const current = audio.currentTime;
+      const length = Number.isFinite(audio.duration) ? audio.duration : wave.seconds;
+      seek.value = current;
+      seek.setAttribute("aria-valuetext", time(current) + " of " + time(length));
+      const end = Math.min(wave.peaks.length, Math.round(wave.peaks.length * current / length));
+      while (played < end) bars.children[played++].classList.add("played");
+      while (played > end) bars.children[--played].classList.remove("played");
+      const display = current && !audio.ended ? time(current) : time(length);
+      if (clock.textContent !== display) clock.textContent = display;
+    };
+    seek.addEventListener("input", () => { audio.currentTime = Number(seek.value); draw(); });
+    seek.addEventListener("keydown", event => {
+      if (event.key !== "ArrowLeft" && event.key !== "ArrowRight") return;
+      event.preventDefault();
+      seek.valueAsNumber += event.key === "ArrowLeft" ? -0.25 : 0.25;
+      audio.currentTime = Number(seek.value);
+      draw();
+    });
+    let frame;
+    const animate = () => { draw(); if (!audio.paused) frame = requestAnimationFrame(animate); };
+    audio.addEventListener("playing", () => { cancelAnimationFrame(frame); animate(); });
+    for (const event of ["pause", "seeked", "ended", "loadedmetadata"]) audio.addEventListener(event, draw);
+    audio.addEventListener("error", () => { controls.hidden = true; });
+    track.append(bars, seek);
+    controls.append(playbackButton(audio, label), track, clock);
+    cell.append(controls);
+    nearPlayer?.unobserve(audio); audio.preload = "metadata"; audio.hidden = true; audio.controls = false;
+    draw();
+  }
+
+  function appendHistory(parent, sample, scope) {
+    const history = array(sample.history);
+    if (!history.length) return;
+    const section = create("section", "history-panel"), full = create("div", "history-complete");
+    const title = create("div", "history-title");
+    title.append(create("h4", "", "Dialogue history"), create("span", "", history.length + " turns"));
+    full.append(title);
+    const player = appendPlayer(full, sample.historyAudio, scope + "-history-complete", "Complete dialogue history");
+    const list = create("ol", "dialogue-history");
+    list.setAttribute("aria-label", "Dialogue transcript"); list.tabIndex = 0;
+    let active = null;
+    function highlight(line) {
+      if (line === active) return;
+      active?.removeAttribute("aria-current");
+      active = line || null;
+      if (!active) return;
+      active.setAttribute("aria-current", "true");
+      const row = active.getBoundingClientRect(), area = list.getBoundingClientRect();
+      if (row.top < area.top || row.bottom > area.bottom)
+        list.scrollTop += row.top - area.top - Math.max(0, (area.height - row.height) / 2);
+    }
+    history.forEach((turn, index) => {
+      const line = create("li", "history-turn"), copy = create("div", "history-turn-copy");
+      const meta = create("div", "history-turn-meta");
+      meta.append(create("strong", "", turn.speaker || "Speaker " + (index + 1)));
+      if (text(turn.emotion)) meta.append(create("span", "", turn.emotion));
+      copy.append(meta, create("p", "", turn.text));
+      const name = "turn " + (index + 1) + ", " + text(turn.speaker);
+      const audio = appendPlayer(line, turn.src, scope + "-history-" + index, name);
+      if (audio) {
+        nearPlayer?.unobserve(audio); audio.hidden = true; audio.controls = false;
+        line.append(playbackButton(audio, name));
+        audio.addEventListener("play", () => highlight(line));
+        audio.addEventListener("pause", () => { if (active === line) highlight(null); });
+      }
+      line.append(copy); list.append(line);
+    });
+    const ends = previews.timings?.[sample.id];
+    if (player && ends?.length === history.length) {
+      const sync = () => {
+        if (player.paused) return;
+        const index = ends.findIndex(end => player.currentTime < end);
+        highlight(list.children[index]);
+      };
+      for (const name of ["play", "timeupdate", "seeked"]) player.addEventListener(name, sync);
+      player.addEventListener("pause", () => { if (!list.querySelector(".is-playing")) highlight(null); });
+    }
+    section.append(full, list); parent.append(section);
+  }
+  const modelOrder = ["tar-css", "original", "dailytalk", "fc-talker", "dialoguegcn", "msrgcn", "ecss", "i3-css", "radka-css"];
   const modelRank = value => { const key = text(value).toLowerCase().replace(/\s+/g, "").replace(/³/g, "3"); const index = modelOrder.indexOf(key); return index < 0 ? modelOrder.length : index; };
   const rememberHash = hash => {
     if (location.hash !== hash) history.replaceState(history.state, "", hash);
@@ -228,7 +326,9 @@
     }
     const toolbar = create("div", "sample-toolbar"), count = create("p", "sample-count"), filters = create("div", "sample-filters"); toolbar.append(count, filters);
     const rail = create("div", "sample-rail"); rail.setAttribute("aria-label", "Choose an audio example");
-    const cardContainer = create("div"); root.append(toolbar, rail, cardContainer);
+    const cardContainer = create("div");
+    toolbar.id = mode + "-filters"; toolbar.hidden = contextual;
+    $("listening-filters").append(toolbar); root.append(rail, cardContainer);
     const fields = [{ key: "dataset", label: "Dataset", all: "All datasets" }, { key: "emotion", label: "Emotion", all: "All emotions" }];
     if (contextual) fields.push({ key: "historyBin", label: "History", all: "All lengths" });
     fields.forEach(field => {
@@ -287,19 +387,36 @@
         const button = create("button", "", action.glyph); button.type = "button"; button.setAttribute("aria-label", action.name); button.disabled = position + action.offset < 0 || position + action.offset >= visible.length;
         button.addEventListener("click", () => choose(visible[position + action.offset], true)); pager.append(button);
       }); top.append(heading, pager); card.append(top);
-      if (contextual) appendHistory(card, sample, scope);
-      const utterance = create("div", "target-utterance"), meta = create("div", "utterance-meta"); meta.append(create("span", "target-label", "Current utterance"));
-      if (text(sample.speaker)) meta.append(create("span", "", text(sample.speaker))); if (text(sample.emotion)) meta.append(create("span", "metadata-tag", sample.emotion));
-      const quote = create("blockquote"); quote.append(create("p", "", sample.text)); utterance.append(meta, quote); card.append(utterance);
-      const audioSection = create("div", "comparison-audio"), audioHeading = create("div", "audio-grid-heading"), clips = [...array(sample.audio)].sort((a, b) => modelRank(a.model) - modelRank(b.model));
-      audioHeading.append(create("p", "", "Compare the current utterance"), create("span", "", `${clips.length} audio clips`)); const grid = create("div", "audio-grid");
+      const layout = create("div", contextual ? "listening-layout with-history" : "listening-layout");
+      if (contextual) appendHistory(layout, sample, scope);
+      const target = create("section", "target-region"), utterance = create("div", "target-utterance");
+      const meta = create("div", "utterance-meta");
+      meta.append(create("span", "target-label", contextual ? "Response" : "Target sentence"));
+      if (text(sample.speaker)) meta.append(create("span", "", sample.speaker));
+      if (text(sample.emotion)) meta.append(create("span", "metadata-tag", sample.emotion));
+      const quote = create("blockquote"); quote.append(create("p", "", sample.text));
+      utterance.append(meta, quote); target.append(utterance);
+      const featured = create("div", "featured-pair"), grid = create("div", "audio-grid");
+      const clips = [...array(sample.audio)].sort((a, b) => modelRank(a.model) - modelRank(b.model));
       clips.forEach((clip, index) => {
-        const model = text(clip.model), cell = create("div", "audio-cell"), name = create("div", "audio-model-heading"), label = create("label", /^tar-css$/i.test(model) ? "proposed" : "", model), id = `${scope}-audio-${index}`; label.htmlFor = id; name.append(label);
-        if (/^tar-css$/i.test(model)) name.append(create("span", "audio-model-note proposed-note", "Proposed"));
-        else if (/^(original|natural|ground[ -]?truth)(\b|$)/i.test(model)) name.append(create("span", "audio-model-note", "Reference"));
-        cell.append(name); appendPlayer(cell, clip.src, id, `${sample.dataset}, ${labelFor(selected)}, ${model}`); grid.append(cell);
+        const model = text(clip.model), id = scope + "-audio-" + index;
+        const proposed = /^tar-css$/i.test(model), reference = model === "Original";
+        const cell = create("div", "audio-cell"), name = create("div", "audio-model-heading");
+        const label = create("strong", proposed ? "proposed" : "", model);
+        name.append(label); cell.append(name);
+        const description = [sample.dataset, labelFor(selected), model].join(", ");
+        if (proposed || reference) {
+          cell.classList.add(proposed ? "featured-ours" : "featured-reference");
+          name.append(create("span", "audio-model-note", proposed ? "Ours" : "Reference"));
+          featuredPlayer(cell, clip, id, description); featured.append(cell);
+        } else {
+          appendPlayer(cell, clip.src, id, description); grid.append(cell);
+        }
       });
-      audioSection.append(audioHeading, grid); card.append(audioSection); cardContainer.append(card); typesetMath([card]);
+      const baselines = create("div", "comparison-audio");
+      baselines.append(create("h4", "", "Comparison systems"), grid);
+      target.append(featured, baselines); layout.append(target);
+      card.append(layout); cardContainer.append(card); typesetMath([card]);
     }
     renderRail(); renderCard();
     return {
@@ -318,6 +435,9 @@
   const listeningButtons = [...document.querySelectorAll("[data-listening-mode]")];
   function selectListening(index, focus) {
     pauseAudio(); listeningButtons.forEach((button, i) => { button.setAttribute("aria-selected", String(i === index)); button.tabIndex = i === index ? 0 : -1; $(button.getAttribute("aria-controls")).hidden = i !== index; });
+    listeningButtons.forEach((button, i) => {
+      $(button.dataset.listeningMode + "-filters").hidden = index !== i;
+    });
     if (focus) listeningButtons[index].focus();
   }
   function changeMode(index, focus) {
@@ -333,7 +453,7 @@
       const mode = sample[1] === "dmos" ? 1 : 0;
       selectListening(mode, false);
       browsers[mode]?.show(Number(sample[2]) - 1);
-      document.querySelector(".listening-mode-tabs").scrollIntoView({behavior: "instant", block: "start"});
+      document.querySelector(".listening-controls").scrollIntoView({behavior: "instant", block: "start"});
     }
     const match = hash.match(/^#paper-table-(\d+)$/); if (match && tableButtons[Number(match[1]) - 1]) selectTable(Number(match[1]) - 1, false);
   }

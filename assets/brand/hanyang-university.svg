@@ -1,0 +1,1348 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" xmlns="http://www.w3.org/2000/svg" version="1.1" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 439.33 100">
+  <!-- Generator: Adobe Illustrator 30.2.1, SVG Export Plug-In . SVG Version: 2.1.1 Build 1)  -->
+  <defs>
+    <style>
+      .st0 {
+        clip-path: url(#clippath-76);
+      }
+
+      .st1 {
+        clip-path: url(#clippath-51);
+      }
+
+      .st2 {
+        clip-path: url(#clippath-34);
+      }
+
+      .st3 {
+        clip-path: url(#clippath-38);
+      }
+
+      .st4 {
+        clip-path: url(#clippath-21);
+      }
+
+      .st5 {
+        clip-path: url(#clippath-6);
+      }
+
+      .st6 {
+        clip-path: url(#clippath-7);
+      }
+
+      .st7 {
+        clip-path: url(#clippath-17);
+      }
+
+      .st8 {
+        clip-path: url(#clippath-80);
+      }
+
+      .st9 {
+        clip-path: url(#clippath-31);
+      }
+
+      .st10 {
+        fill: url(#radial-gradient20);
+      }
+
+      .st11 {
+        clip-path: url(#clippath-79);
+      }
+
+      .st12 {
+        clip-path: url(#clippath-75);
+      }
+
+      .st13 {
+        clip-path: url(#clippath-15);
+      }
+
+      .st14 {
+        fill: url(#radial-gradient30);
+      }
+
+      .st15 {
+        clip-path: url(#clippath-33);
+      }
+
+      .st16 {
+        clip-path: url(#clippath-61);
+      }
+
+      .st17 {
+        fill: url(#radial-gradient28);
+      }
+
+      .st18 {
+        clip-path: url(#clippath-100);
+      }
+
+      .st19 {
+        clip-path: url(#clippath-18);
+      }
+
+      .st20 {
+        clip-path: url(#clippath-47);
+      }
+
+      .st21 {
+        clip-path: url(#clippath-4);
+      }
+
+      .st22 {
+        clip-path: url(#clippath-71);
+      }
+
+      .st23 {
+        clip-path: url(#clippath-22);
+      }
+
+      .st24 {
+        fill: url(#radial-gradient45);
+      }
+
+      .st25 {
+        clip-path: url(#clippath-103);
+      }
+
+      .st26 {
+        clip-path: url(#clippath-23);
+      }
+
+      .st27 {
+        fill: #00467f;
+      }
+
+      .st28 {
+        clip-path: url(#clippath-82);
+      }
+
+      .st29 {
+        clip-path: url(#clippath-54);
+      }
+
+      .st30 {
+        clip-path: url(#clippath-66);
+      }
+
+      .st31 {
+        fill: url(#radial-gradient39);
+      }
+
+      .st32 {
+        fill: url(#radial-gradient48);
+      }
+
+      .st33 {
+        clip-path: url(#clippath-9);
+      }
+
+      .st34 {
+        clip-path: url(#clippath-102);
+      }
+
+      .st35 {
+        clip-path: url(#clippath-70);
+      }
+
+      .st36 {
+        clip-path: url(#clippath-10);
+      }
+
+      .st37 {
+        clip-path: url(#clippath-42);
+      }
+
+      .st38 {
+        clip-path: url(#clippath-59);
+      }
+
+      .st39 {
+        fill: url(#radial-gradient10);
+      }
+
+      .st40 {
+        fill: url(#radial-gradient41);
+      }
+
+      .st41 {
+        clip-path: url(#clippath-43);
+      }
+
+      .st42 {
+        clip-path: url(#clippath-64);
+      }
+
+      .st43 {
+        fill: url(#linear-gradient1);
+      }
+
+      .st44 {
+        clip-path: url(#clippath-101);
+      }
+
+      .st45 {
+        clip-path: url(#clippath-25);
+      }
+
+      .st46 {
+        fill: url(#radial-gradient24);
+      }
+
+      .st47 {
+        clip-path: url(#clippath-27);
+      }
+
+      .st48 {
+        fill: url(#radial-gradient11);
+      }
+
+      .st49 {
+        clip-path: url(#clippath-60);
+      }
+
+      .st50 {
+        clip-path: url(#clippath-93);
+      }
+
+      .st51 {
+        fill: url(#radial-gradient49);
+      }
+
+      .st52 {
+        clip-path: url(#clippath-11);
+      }
+
+      .st53 {
+        clip-path: url(#clippath-57);
+      }
+
+      .st54 {
+        fill: url(#radial-gradient46);
+      }
+
+      .st55 {
+        clip-path: url(#clippath-88);
+      }
+
+      .st56 {
+        fill: none;
+      }
+
+      .st57 {
+        fill: url(#radial-gradient34);
+      }
+
+      .st58 {
+        clip-path: url(#clippath-85);
+      }
+
+      .st59 {
+        clip-path: url(#clippath-105);
+      }
+
+      .st60 {
+        clip-path: url(#clippath-36);
+      }
+
+      .st61 {
+        clip-path: url(#clippath-92);
+      }
+
+      .st62 {
+        clip-path: url(#clippath-35);
+      }
+
+      .st63 {
+        clip-path: url(#clippath-98);
+      }
+
+      .st64 {
+        clip-path: url(#clippath-48);
+      }
+
+      .st65 {
+        fill: url(#radial-gradient);
+      }
+
+      .st66 {
+        clip-path: url(#clippath-104);
+      }
+
+      .st67 {
+        fill: url(#radial-gradient21);
+      }
+
+      .st68 {
+        clip-path: url(#clippath-28);
+      }
+
+      .st69 {
+        fill: url(#radial-gradient19);
+      }
+
+      .st70 {
+        fill: url(#radial-gradient22);
+      }
+
+      .st71 {
+        fill: url(#radial-gradient5);
+      }
+
+      .st72 {
+        fill: url(#radial-gradient1);
+      }
+
+      .st73 {
+        clip-path: url(#clippath-1);
+      }
+
+      .st74 {
+        clip-path: url(#clippath-56);
+      }
+
+      .st75 {
+        fill: url(#radial-gradient42);
+      }
+
+      .st76 {
+        clip-path: url(#clippath-90);
+      }
+
+      .st77 {
+        clip-path: url(#clippath-45);
+      }
+
+      .st78 {
+        clip-path: url(#clippath-99);
+      }
+
+      .st79 {
+        clip-path: url(#clippath-89);
+      }
+
+      .st80 {
+        clip-path: url(#clippath-46);
+      }
+
+      .st81 {
+        clip-path: url(#clippath-40);
+      }
+
+      .st82 {
+        fill: url(#radial-gradient33);
+      }
+
+      .st83 {
+        clip-path: url(#clippath-96);
+      }
+
+      .st84 {
+        clip-path: url(#clippath-5);
+      }
+
+      .st85 {
+        fill: url(#radial-gradient47);
+      }
+
+      .st86 {
+        clip-path: url(#clippath-20);
+      }
+
+      .st87 {
+        clip-path: url(#clippath-95);
+      }
+
+      .st88 {
+        fill: url(#radial-gradient38);
+      }
+
+      .st89 {
+        fill: url(#radial-gradient31);
+      }
+
+      .st90 {
+        clip-path: url(#clippath-8);
+      }
+
+      .st91 {
+        fill: url(#radial-gradient35);
+      }
+
+      .st92 {
+        fill: url(#radial-gradient26);
+      }
+
+      .st93 {
+        clip-path: url(#clippath-52);
+      }
+
+      .st94 {
+        clip-path: url(#clippath-41);
+      }
+
+      .st95 {
+        clip-path: url(#clippath-67);
+      }
+
+      .st96 {
+        clip-path: url(#clippath-74);
+      }
+
+      .st97 {
+        fill: url(#radial-gradient7);
+      }
+
+      .st98 {
+        fill: url(#radial-gradient37);
+      }
+
+      .st99 {
+        fill: url(#radial-gradient18);
+      }
+
+      .st100 {
+        clip-path: url(#clippath-3);
+      }
+
+      .st101 {
+        fill: url(#radial-gradient14);
+      }
+
+      .st102 {
+        clip-path: url(#clippath-26);
+      }
+
+      .st103 {
+        clip-path: url(#clippath-91);
+      }
+
+      .st104 {
+        fill: url(#radial-gradient13);
+      }
+
+      .st105 {
+        clip-path: url(#clippath-12);
+      }
+
+      .st106 {
+        clip-path: url(#clippath-50);
+      }
+
+      .st107 {
+        clip-path: url(#clippath-14);
+      }
+
+      .st108 {
+        fill: url(#radial-gradient32);
+      }
+
+      .st109 {
+        clip-path: url(#clippath-97);
+      }
+
+      .st110 {
+        clip-path: url(#clippath-30);
+      }
+
+      .st111 {
+        fill: url(#radial-gradient27);
+      }
+
+      .st112 {
+        clip-path: url(#clippath-77);
+      }
+
+      .st113 {
+        clip-path: url(#clippath-19);
+      }
+
+      .st114 {
+        clip-path: url(#clippath-78);
+      }
+
+      .st115 {
+        fill: url(#radial-gradient8);
+      }
+
+      .st116 {
+        fill: url(#radial-gradient12);
+      }
+
+      .st117 {
+        clip-path: url(#clippath-72);
+      }
+
+      .st118 {
+        fill: url(#radial-gradient43);
+      }
+
+      .st119 {
+        clip-path: url(#clippath-84);
+      }
+
+      .st120 {
+        clip-path: url(#clippath-32);
+      }
+
+      .st121 {
+        fill: url(#radial-gradient25);
+      }
+
+      .st122 {
+        fill: url(#radial-gradient23);
+      }
+
+      .st123 {
+        clip-path: url(#clippath-55);
+      }
+
+      .st124 {
+        fill: url(#radial-gradient17);
+      }
+
+      .st125 {
+        fill: url(#radial-gradient6);
+      }
+
+      .st126 {
+        clip-path: url(#clippath-73);
+      }
+
+      .st127 {
+        fill: url(#radial-gradient2);
+      }
+
+      .st128 {
+        clip-path: url(#clippath-53);
+      }
+
+      .st129 {
+        fill: url(#radial-gradient40);
+      }
+
+      .st130 {
+        clip-path: url(#clippath-39);
+      }
+
+      .st131 {
+        fill: url(#radial-gradient50);
+      }
+
+      .st132 {
+        fill: url(#radial-gradient15);
+      }
+
+      .st133 {
+        clip-path: url(#clippath-81);
+      }
+
+      .st134 {
+        fill: url(#radial-gradient44);
+      }
+
+      .st135 {
+        clip-path: url(#clippath-16);
+      }
+
+      .st136 {
+        clip-path: url(#clippath-2);
+      }
+
+      .st137 {
+        clip-path: url(#clippath-29);
+      }
+
+      .st138 {
+        fill: url(#radial-gradient4);
+      }
+
+      .st139 {
+        clip-path: url(#clippath-49);
+      }
+
+      .st140 {
+        clip-path: url(#clippath-37);
+      }
+
+      .st141 {
+        fill: url(#radial-gradient3);
+      }
+
+      .st142 {
+        clip-path: url(#clippath-58);
+      }
+
+      .st143 {
+        fill: url(#radial-gradient29);
+      }
+
+      .st144 {
+        clip-path: url(#clippath-13);
+      }
+
+      .st145 {
+        fill: url(#radial-gradient9);
+      }
+
+      .st146 {
+        clip-path: url(#clippath-86);
+      }
+
+      .st147 {
+        fill: url(#linear-gradient);
+      }
+
+      .st148 {
+        clip-path: url(#clippath-63);
+      }
+
+      .st149 {
+        clip-path: url(#clippath-24);
+      }
+
+      .st150 {
+        clip-path: url(#clippath-94);
+      }
+
+      .st151 {
+        clip-path: url(#clippath);
+      }
+
+      .st152 {
+        fill: url(#radial-gradient36);
+      }
+
+      .st153 {
+        clip-path: url(#clippath-87);
+      }
+
+      .st154 {
+        clip-path: url(#clippath-68);
+      }
+
+      .st155 {
+        clip-path: url(#clippath-83);
+      }
+
+      .st156 {
+        clip-path: url(#clippath-65);
+      }
+
+      .st157 {
+        fill: url(#radial-gradient16);
+      }
+
+      .st158 {
+        clip-path: url(#clippath-44);
+      }
+
+      .st159 {
+        clip-path: url(#clippath-62);
+      }
+
+      .st160 {
+        clip-path: url(#clippath-69);
+      }
+    </style>
+    <clipPath id="clippath">
+      <path class="st56" d="M18.51,50c0,20.89,16.94,37.82,37.82,37.82s37.82-16.93,37.82-37.82S77.22,12.18,56.33,12.18,18.51,29.11,18.51,50"/>
+    </clipPath>
+    <clipPath id="clippath-1">
+      <rect class="st56" x="18.51" y="12.18" width="75.65" height="75.65"/>
+    </clipPath>
+    <radialGradient id="radial-gradient" cx="-77.33" cy="467.76" fx="-77.33" fy="467.76" r="1.24" gradientTransform="translate(3912.3 -23389.88) scale(50.07)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".26" stop-color="#fff"/>
+      <stop offset=".43" stop-color="#e4e5e5"/>
+      <stop offset=".9" stop-color="#9d9fa2"/>
+      <stop offset="1" stop-color="#9d9fa2"/>
+    </radialGradient>
+    <clipPath id="clippath-2">
+      <path class="st56" d="M18.66,50c0-20.78,16.9-37.68,37.67-37.68s37.68,16.9,37.68,37.68-16.9,37.68-37.68,37.68-37.67-16.9-37.67-37.68M18.36,50c0,20.93,17.03,37.97,37.97,37.97s37.97-17.03,37.97-37.97S77.27,12.03,56.33,12.03,18.36,29.07,18.36,50"/>
+    </clipPath>
+    <clipPath id="clippath-3">
+      <rect class="st56" x="18.36" y="12.03" width="75.94" height="75.94"/>
+    </clipPath>
+    <radialGradient id="radial-gradient1" cx="-77.33" cy="467.81" fx="-77.33" fy="467.81" r="1.24" gradientTransform="translate(3962.59 -23701.42) scale(50.73)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#89addb"/>
+      <stop offset=".06" stop-color="#6995c9"/>
+      <stop offset=".19" stop-color="#316ba8"/>
+      <stop offset=".25" stop-color="#1c5b9c"/>
+      <stop offset=".57" stop-color="#004b86"/>
+      <stop offset=".74" stop-color="#002762"/>
+      <stop offset=".9" stop-color="#000a45"/>
+      <stop offset="1" stop-color="#00003a"/>
+    </radialGradient>
+    <clipPath id="clippath-4">
+      <path class="st56" d="M20,50c0,20.06,16.27,36.33,36.33,36.33s36.33-16.26,36.33-36.33S76.39,13.67,56.33,13.67,20,29.94,20,50"/>
+    </clipPath>
+    <clipPath id="clippath-5">
+      <polygon class="st56" points="56.33 -22.66 128.99 50 56.33 122.65 -16.32 50 56.33 -22.66"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="-79.56" y1="469.33" x2="-78.26" y2="469.33" gradientTransform="translate(22755.93 -16116) rotate(45) scale(58.55)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#bcbec0"/>
+      <stop offset=".19" stop-color="#a3a4a6"/>
+      <stop offset=".55" stop-color="#7a7b7d"/>
+      <stop offset=".83" stop-color="#616264"/>
+      <stop offset="1" stop-color="#58595b"/>
+    </linearGradient>
+    <clipPath id="clippath-6">
+      <path class="st56" d="M20.45,50c0,19.82,16.07,35.88,35.88,35.88s35.88-16.06,35.88-35.88S76.15,14.12,56.33,14.12,20.45,30.18,20.45,50"/>
+    </clipPath>
+    <clipPath id="clippath-7">
+      <rect class="st56" x="20.45" y="14.12" width="71.76" height="71.76"/>
+    </clipPath>
+    <radialGradient id="radial-gradient2" cx="-77.31" cy="468.04" fx="-77.31" fy="468.04" r="1.24" gradientTransform="translate(4228.83 -25327.97) scale(54.18)" xlink:href="#radial-gradient1"/>
+    <clipPath id="clippath-8">
+      <path class="st56" d="M31.29,50c0,13.83,11.21,25.04,25.04,25.04s25.04-11.21,25.04-25.04-11.21-25.04-25.04-25.04-25.04,11.21-25.04,25.04"/>
+    </clipPath>
+    <clipPath id="clippath-9">
+      <rect class="st56" x="20.92" y="14.59" width="70.83" height="70.82" transform="translate(-18.86 54.48) rotate(-45)"/>
+    </clipPath>
+    <linearGradient id="linear-gradient1" x1="-73.97" y1="474.52" x2="-72.72" y2="474.52" gradientTransform="translate(-15524.12 11458.28) rotate(-135) scale(40.22)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".16" stop-color="#ddd"/>
+      <stop offset=".44" stop-color="#a4a4a5"/>
+      <stop offset=".69" stop-color="#7a7b7d"/>
+      <stop offset=".88" stop-color="#616264"/>
+      <stop offset="1" stop-color="#58595b"/>
+    </linearGradient>
+    <clipPath id="clippath-10">
+      <path class="st56" d="M31.91,49.98c0,13.49,10.94,24.43,24.42,24.43s24.42-10.94,24.42-24.43-10.94-24.43-24.42-24.43-24.42,10.94-24.42,24.43"/>
+    </clipPath>
+    <clipPath id="clippath-11">
+      <rect class="st56" x="31.91" y="25.55" width="48.85" height="48.85"/>
+    </clipPath>
+    <radialGradient id="radial-gradient3" cx="-77.33" cy="467.76" fx="-77.33" fy="467.76" r="1.24" gradientTransform="translate(3908.21 -23365.5) scale(50.02)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-12">
+      <path class="st56" d="M67.15,38.91v1.21h-14.64v-1.21h-3.49v1.21h-9.19v3.1h2.77c-1.92.84-3.15,2.66-3.15,5.34,0,3.58,3.37,5.62,6.08,5.62h10.14v-1.09h2.87v1.09h14.49v-3.1h-2.39v-7.86h2.39v-3.1h-2.39v-1.21h-3.49Z"/>
+    </clipPath>
+    <clipPath id="clippath-13">
+      <rect class="st56" x="39.44" y="38.91" width="33.58" height="15.27"/>
+    </clipPath>
+    <radialGradient id="radial-gradient4" cx="-77.38" cy="466.51" fx="-77.38" fy="466.51" r="1.24" gradientTransform="translate(2918.32 -17306.65) scale(37.17)" xlink:href="#radial-gradient1"/>
+    <clipPath id="clippath-14">
+      <path class="st56" d="M66.34,39.29v-1.26c.28,0,5.09,0,5.37-.01v1.27h2.36c0,.27,0,4.52-.01,4.8h-2.43v6.32h2.42c0,.27,0,4.59,0,4.87-.29,0-15.94-.03-16.22-.03v-1.11h-1.25v1.14h-11.09c-2.17,0-4.25-.96-5.44-2.5-1.03-1.19-1.63-2.74-1.63-4.14,0-1.86.47-3.27,1.49-4.43l.22-.25s-1.01,0-1.23,0v-4.67h9.31v-1.26c.28,0,5,0,5.28,0v1.25h12.84ZM66.04,37.73v1.26h-12.24v-1.25h-5.88s0,1.25,0,1.25h-9.31v5.27h.9c-.93,1.17-1.38,2.56-1.38,4.38,0,1.47.64,3.09,1.7,4.33,1.24,1.6,3.41,2.61,5.67,2.61h11.38v-1.14h.65v1.11l16.83.03v-5.47h-2.43v-5.72h2.43v-5.4s-2.35,0-2.35,0v-1.27h-5.97Z"/>
+    </clipPath>
+    <clipPath id="clippath-15">
+      <rect class="st56" x="38.12" y="37.72" width="36.24" height="17.85"/>
+    </clipPath>
+    <radialGradient id="radial-gradient5" cx="-77.34" cy="467.79" fx="-77.34" fy="467.79" r="1.24" gradientTransform="translate(3928.63 -23496.65) scale(50.3)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#89addb"/>
+      <stop offset=".06" stop-color="#6995c9"/>
+      <stop offset=".19" stop-color="#316ba8"/>
+      <stop offset=".25" stop-color="#1c5b9c"/>
+      <stop offset=".57" stop-color="#004b86"/>
+      <stop offset=".74" stop-color="#002762"/>
+      <stop offset=".9" stop-color="#000a45"/>
+      <stop offset="1" stop-color="#00003a"/>
+    </radialGradient>
+    <clipPath id="clippath-16">
+      <path class="st56" d="M46.62,48.4v1.89c0,.95.62,1.53,1.62,1.53h4.86s0-.81,0-.81h-4.95v-2.61h-1.54ZM46.86,45.66c0-.82.56-1.43,1.26-1.43s1.26.62,1.26,1.43-.56,1.43-1.26,1.43-1.26-.61-1.26-1.43M45.51,43.29v.82h.98c-.59.36-.96.92-.96,1.55,0,1.09,1.11,1.98,2.59,1.98s2.59-.89,2.59-1.98c0-.63-.37-1.19-.96-1.55h.99v-.82h-5.22ZM59.98,44.59c0-.95.61-1.6,1.37-1.6s1.37.64,1.37,1.6-.62,1.6-1.37,1.6-1.37-.62-1.37-1.6M58.53,44.59c0,1.27,1.21,2.3,2.82,2.3s2.82-1.03,2.82-2.3-1.21-2.3-2.82-2.3-2.82,1.04-2.82,2.3M46.73,42.94h2.78v-.82h-2.78v.82ZM51.59,42.12v6.68h1.42v-3.48h1.16v-.81h-1.16v-2.38h-1.42ZM61.28,49.83c0-.93.78-1.48,1.64-1.48s1.64.56,1.64,1.48-.77,1.48-1.64,1.48-1.64-.56-1.64-1.48M64.56,42.12v5.79c-.47-.23-1.03-.35-1.64-.35-1.7,0-3.05,1.02-3.06,2.27,0,1.25,1.36,2.27,3.06,2.27s3.04-1.02,3.06-2.27h0v-3.69h1.2v-.82h-1.2v-1.17h1.2v-.82h-1.2v-1.2h-1.42Z"/>
+    </clipPath>
+    <clipPath id="clippath-17">
+      <rect class="st56" x="45.51" y="42.12" width="21.68" height="9.98"/>
+    </clipPath>
+    <radialGradient id="radial-gradient6" cx="-77.33" cy="467.77" fx="-77.33" fy="467.77" r="1.24" gradientTransform="translate(3914.09 -23402.46) scale(50.1)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset=".1" stop-color="#fff"/>
+      <stop offset=".24" stop-color="#f4f5f5"/>
+      <stop offset=".49" stop-color="#d9dbdd"/>
+      <stop offset=".8" stop-color="#acb1b5"/>
+      <stop offset="1" stop-color="#8d949a"/>
+    </radialGradient>
+    <clipPath id="clippath-18">
+      <path class="st56" d="M85.39,55.32c-.01.97.6,1.77.6,1.77,0,0,.62-.78.63-1.76,0-.97-.6-1.78-.6-1.78,0,0-.62.79-.63,1.76"/>
+    </clipPath>
+    <clipPath id="clippath-19">
+      <rect class="st56" x="85.17" y="53.5" width="1.67" height="3.66" transform="translate(-6.05 10.79) rotate(-6.94)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient7" cx="-80.82" cy="471.17" fx="-80.82" fy="471.17" r="1.25" gradientTransform="translate(23564.07 4063.09) rotate(90.01) scale(49.92)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-20">
+      <path class="st56" d="M86.78,57.63c-1.18,1.33-1.42,3.04-1.42,3.04,0,0,1.67-.45,2.84-1.78,1.18-1.33,1.35-2.88,1.35-2.88,0,0-1.6.28-2.78,1.62"/>
+    </clipPath>
+    <clipPath id="clippath-21">
+      <rect class="st56" x="85.09" y="55.77" width="4.73" height="5.13" transform="translate(-6.43 11.04) rotate(-6.97)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient8" cx="-80.84" cy="471.18" fx="-80.84" fy="471.18" r="1.24" gradientTransform="translate(23522.56 4052.45) rotate(90) scale(49.83)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-22">
+      <path class="st56" d="M83.52,58c.34,1.47,1.38,2.48,1.38,2.48,0,0,.42-1.23.08-2.7-.34-1.47-1.39-2.28-1.39-2.28,0,0-.4,1.02-.06,2.49"/>
+    </clipPath>
+    <clipPath id="clippath-23">
+      <rect class="st56" x="82.89" y="55.4" width="2.72" height="5.2" transform="translate(-6.43 10.68) rotate(-6.99)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient9" cx="-80.81" cy="471.17" fx="-80.81" fy="471.17" r="1.24" gradientTransform="translate(23654.58 4076.5) rotate(90) scale(50.11)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-24">
+      <path class="st56" d="M85.1,62.36c-1.39,1.11-1.92,2.75-1.92,2.75,0,0,1.72-.15,3.11-1.26,1.39-1.11,1.83-2.59,1.83-2.59,0,0-1.62,0-3.02,1.11"/>
+    </clipPath>
+    <clipPath id="clippath-25">
+      <rect class="st56" x="82.96" y="60.97" width="5.37" height="4.42" transform="translate(-7.07 10.92) rotate(-7)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient10" cx="-80.8" cy="471.18" fx="-80.8" fy="471.18" r="1.24" gradientTransform="translate(23670.57 4082.46) rotate(90.01) scale(50.14)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-26">
+      <path class="st56" d="M81.83,62.13c.08,1.51.93,2.68.93,2.68,0,0,.63-1.13.55-2.64-.08-1.51-.98-2.48-.98-2.48,0,0-.57.94-.49,2.44"/>
+    </clipPath>
+    <clipPath id="clippath-27">
+      <rect class="st56" x="81.45" y="59.61" width="2.24" height="5.29" transform="translate(-6.96 10.5) rotate(-6.98)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient11" cx="-80.82" cy="471.18" fx="-80.82" fy="471.18" r="1.24" gradientTransform="translate(23581.97 4065.11) rotate(90) scale(49.96)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-28">
+      <path class="st56" d="M76.41,74.14c-1.64.37-2.76,1.55-2.76,1.55,0,0,1.53.57,3.16.2,1.64-.38,2.61-1.46,2.61-1.46,0,0-.84-.4-1.99-.4-.32,0-.66.03-1.02.11"/>
+    </clipPath>
+    <clipPath id="clippath-29">
+      <rect class="st56" x="73.53" y="73.68" width="6" height="2.92" transform="translate(-8.61 9.92) rotate(-7.02)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient12" cx="-80.82" cy="471.2" fx="-80.82" fy="471.2" r="1.25" gradientTransform="translate(23660.62 4076.3) rotate(90) scale(50.12)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-30">
+      <path class="st56" d="M73.56,72.44c-.59,1.42-.33,2.88-.33,2.88,0,0,1.07-.77,1.67-2.19.59-1.42.19-2.72.19-2.72,0,0-.94.61-1.53,2.03"/>
+    </clipPath>
+    <clipPath id="clippath-31">
+      <rect class="st56" x="72.68" y="70.28" width="3.09" height="5.17" transform="translate(-8.33 9.6) rotate(-7.01)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient13" cx="-80.83" cy="471.18" fx="-80.83" fy="471.18" r="1.24" gradientTransform="translate(23606.08 4074.39) rotate(90.01) scale(50)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-32">
+      <path class="st56" d="M69.32,77.82s1.3.86,2.89.86c1.6,0,2.74-.79,2.74-.79,0,0-1.14-.91-2.74-.91h-.03c-1.59,0-2.87.84-2.87.84"/>
+    </clipPath>
+    <clipPath id="clippath-33">
+      <rect class="st56" x="69.24" y="76.65" width="5.8" height="2.38" transform="translate(-8.94 9.36) rotate(-6.99)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient14" cx="-80.82" cy="471.19" fx="-80.82" fy="471.19" r="1.24" gradientTransform="translate(23548.12 4058.79) rotate(90) scale(49.88)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-34">
+      <path class="st56" d="M69.99,74.58c-.89,1.25-.98,2.72-.98,2.72,0,0,1.22-.5,2.12-1.75.9-1.24.8-2.6.8-2.6,0,0-1.05.39-1.94,1.63"/>
+    </clipPath>
+    <clipPath id="clippath-35">
+      <rect class="st56" x="68.77" y="72.78" width="3.52" height="4.69" transform="translate(-8.63 9.15) rotate(-7)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient15" cx="-80.82" cy="471.18" fx="-80.82" fy="471.18" r="1.25" gradientTransform="translate(23592.31 4067.95) rotate(90) scale(49.97)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-36">
+      <path class="st56" d="M65.2,80.11c-.5-.24-.71-.85-.46-1.35.25-.5.85-.71,1.36-.46.5.25.71.85.46,1.35-.18.35-.54.56-.91.56-.15,0-.3-.04-.44-.11M65.58,77.08c-.2.4-.29.81-.27,1.15-.2-.28-.51-.56-.92-.76-.84-.41-2.03-.49-2.27,0-.24.49.55,1.39,1.38,1.8.4.2.81.29,1.16.27-.28.2-.56.51-.75.92-.41.84-.5,2.03,0,2.27.49.25,1.38-.55,1.79-1.38.2-.4.29-.81.27-1.16.2.28.52.56.92.75.83.41,2.02.5,2.27,0,.25-.5-.55-1.38-1.39-1.8-.4-.2-.8-.28-1.15-.26.28-.2.56-.52.75-.92.41-.84.5-2.03,0-2.27-.06-.03-.13-.05-.2-.05-.51,0-1.23.7-1.6,1.43"/>
+    </clipPath>
+    <clipPath id="clippath-37">
+      <rect class="st56" x="61.47" y="75.21" width="8.36" height="8.19" transform="translate(-9.18 8.59) rotate(-7)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient16" cx="-80.82" cy="471.18" fx="-80.82" fy="471.18" r="1.24" gradientTransform="translate(23609.28 4069.65) rotate(90) scale(50.01)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-38">
+      <path class="st56" d="M79.58,68.49c-.08-.56.31-1.08.87-1.17.57-.08,1.09.32,1.17.88.09.56-.31,1.09-.87,1.17-.05,0-.1.01-.15.01-.51,0-.94-.37-1.02-.89M80.04,64.38c-.56.08-.85,1.26-.72,2.21.06.45.23.85.44,1.13-.33-.13-.76-.17-1.21-.11-.95.13-2,.75-1.92,1.31.08.56,1.26.85,2.21.71.46-.06.85-.22,1.13-.44-.13.33-.17.76-.1,1.21.13.94.74,1.99,1.3,1.91.56-.08.85-1.26.71-2.21-.07-.45-.23-.85-.44-1.13.33.13.76.17,1.2.11.95-.14,2-.75,1.92-1.31-.08-.55-1.26-.85-2.21-.71-.46.06-.85.23-1.13.44.12-.33.17-.76.11-1.21-.14-.91-.71-1.92-1.25-1.92-.02,0-.04,0-.06,0"/>
+    </clipPath>
+    <clipPath id="clippath-39">
+      <rect class="st56" x="76.1" y="63.91" width="9.01" height="8.94" transform="translate(-7.68 10.25) rotate(-6.95)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient17" cx="-80.8" cy="471.18" fx="-80.8" fy="471.18" r="1.24" gradientTransform="translate(23730.7 4088.28) rotate(90) scale(50.27)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-40">
+      <path class="st56" d="M26.27,55.34c.01.97.63,1.76.63,1.76,0,0,.61-.8.6-1.77-.01-.98-.64-1.76-.64-1.76,0,0-.61.8-.6,1.78"/>
+    </clipPath>
+    <clipPath id="clippath-41">
+      <rect class="st56" x="25.05" y="54.49" width="3.66" height="1.67" transform="translate(-31.3 75.28) rotate(-83.01)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient18" cx="-80.78" cy="470.79" fx="-80.78" fy="470.79" r="1.24" gradientTransform="translate(-3995.88 -23529.57) rotate(180) scale(50.12 -50.12)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-42">
+      <path class="st56" d="M24.69,58.89c1.18,1.33,2.84,1.78,2.84,1.78,0,0-.24-1.71-1.42-3.04-1.18-1.33-2.77-1.62-2.77-1.62,0,0,.17,1.54,1.35,2.88"/>
+    </clipPath>
+    <clipPath id="clippath-43">
+      <rect class="st56" x="22.87" y="55.98" width="5.13" height="4.73" transform="translate(-35.56 76.5) rotate(-83.02)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient19" cx="-80.77" cy="470.82" fx="-80.77" fy="470.82" r="1.24" gradientTransform="translate(-3984.46 -23503.26) rotate(-179.99) scale(50.07 -50.07)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-44">
+      <path class="st56" d="M27.91,57.79c-.34,1.47.08,2.7.08,2.7,0,0,1.04-1.01,1.38-2.48.34-1.47-.06-2.49-.06-2.49,0,0-1.06.81-1.4,2.28"/>
+    </clipPath>
+    <clipPath id="clippath-45">
+      <rect class="st56" x="26.04" y="56.64" width="5.2" height="2.73" transform="translate(-32.41 79.39) rotate(-83.03)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient20" cx="-80.77" cy="470.8" fx="-80.77" fy="470.8" r="1.24" gradientTransform="translate(-3989.59 -23530.21) rotate(-180) scale(50.12 -50.12)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-46">
+      <path class="st56" d="M24.77,61.25s.44,1.48,1.83,2.59c1.39,1.11,3.11,1.26,3.11,1.26,0,0-.54-1.64-1.93-2.75-1.39-1.11-3.01-1.11-3.02-1.11h0"/>
+    </clipPath>
+    <clipPath id="clippath-47">
+      <rect class="st56" x="25.03" y="60.5" width="4.42" height="5.37" transform="translate(-38.79 82.51) rotate(-82.99)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient21" cx="-80.76" cy="470.82" fx="-80.76" fy="470.82" r="1.25" gradientTransform="translate(-3997.08 -23592.78) rotate(-180) scale(50.26 -50.26)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-48">
+      <path class="st56" d="M29.59,62.18c-.08,1.51.55,2.64.55,2.64,0,0,.85-1.18.92-2.68.08-1.5-.49-2.44-.49-2.44,0,0-.9.98-.98,2.48"/>
+    </clipPath>
+    <clipPath id="clippath-49">
+      <rect class="st56" x="27.68" y="61.14" width="5.29" height="2.24" transform="translate(-35.16 84.78) rotate(-83.01)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient22" cx="-80.76" cy="470.81" fx="-80.76" fy="470.81" r="1.24" gradientTransform="translate(-3988.65 -23607.88) rotate(-179.98) scale(50.28 -50.28)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-50">
+      <path class="st56" d="M33.47,74.43s.98,1.08,2.62,1.46c1.63.37,3.16-.2,3.16-.2,0,0-1.13-1.18-2.76-1.55-.36-.08-.7-.11-1.02-.11-1.15,0-1.99.4-1.99.4"/>
+    </clipPath>
+    <clipPath id="clippath-51">
+      <rect class="st56" x="34.9" y="72.14" width="2.92" height="6" transform="translate(-42.66 102.07) rotate(-83)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient23" cx="-80.77" cy="470.82" fx="-80.77" fy="470.82" r="1.24" gradientTransform="translate(-3962.97 -23501.23) rotate(-180) scale(50.07 -50.07)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-52">
+      <path class="st56" d="M37.99,73.13c.59,1.41,1.67,2.19,1.67,2.19,0,0,.26-1.45-.33-2.88-.59-1.41-1.53-2.03-1.53-2.03,0,0-.39,1.3.19,2.72"/>
+    </clipPath>
+    <clipPath id="clippath-53">
+      <rect class="st56" x="36.08" y="71.32" width="5.17" height="3.09" transform="translate(-38.35 102.42) rotate(-83.04)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient24" cx="-80.76" cy="470.81" fx="-80.76" fy="470.81" r="1.24" gradientTransform="translate(-3964.32 -23491.87) rotate(179.99) scale(50.05 -50.05)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-54">
+      <path class="st56" d="M40.67,76.98c-1.6,0-2.74.91-2.74.91,0,0,1.14.8,2.74.79,1.59,0,2.89-.86,2.89-.86,0,0-1.28-.84-2.87-.84h-.03"/>
+    </clipPath>
+    <clipPath id="clippath-55">
+      <rect class="st56" x="39.56" y="74.94" width="2.38" height="5.8" transform="translate(-41.46 108.83) rotate(-83.03)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient25" cx="-80.83" cy="470.8" fx="-80.83" fy="470.8" r="1.24" gradientTransform="translate(-3880.93 -23040.31) rotate(-180) scale(49.09 -49.09)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-56">
+      <path class="st56" d="M41.75,75.55c.9,1.25,2.12,1.75,2.12,1.75,0,0-.08-1.47-.97-2.72-.89-1.24-1.95-1.63-1.95-1.63,0,0-.09,1.35.8,2.6"/>
+    </clipPath>
+    <clipPath id="clippath-57">
+      <rect class="st56" x="40.02" y="73.37" width="4.69" height="3.52" transform="translate(-37.36 108.03) rotate(-83.01)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient26" cx="-80.75" cy="470.81" fx="-80.75" fy="470.81" r="1.24" gradientTransform="translate(-3979.1 -23637.29) rotate(-180) scale(50.35 -50.35)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-58">
+      <path class="st56" d="M46.33,79.65c-.24-.5-.04-1.1.46-1.35.5-.25,1.11-.04,1.35.46.25.5.04,1.1-.46,1.35-.15.07-.3.11-.45.11-.37,0-.73-.21-.91-.56M45.51,75.69c-.49.24-.41,1.43,0,2.27.2.4.47.72.75.92-.35-.02-.76.06-1.15.26-.84.42-1.63,1.3-1.39,1.8.24.49,1.43.41,2.27,0,.4-.2.72-.47.92-.75-.02.35.07.75.27,1.16.41.83,1.3,1.63,1.79,1.38.5-.24.41-1.43,0-2.27-.2-.4-.47-.72-.75-.92.35.02.75-.07,1.16-.27.84-.41,1.63-1.3,1.39-1.8-.24-.49-1.43-.41-2.27,0-.4.2-.72.48-.92.76.02-.35-.07-.76-.26-1.15-.36-.74-1.09-1.43-1.6-1.43-.07,0-.14.02-.2.05"/>
+    </clipPath>
+    <clipPath id="clippath-59">
+      <rect class="st56" x="43.15" y="75.12" width="8.19" height="8.36" transform="translate(-37.21 116.57) rotate(-83.03)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient27" cx="-80.77" cy="470.8" fx="-80.77" fy="470.8" r="1.24" gradientTransform="translate(-3951.73 -23526.99) rotate(-180) scale(50.11 -50.11)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-60">
+      <path class="st56" d="M32.14,69.37c-.57-.08-.96-.61-.87-1.17.08-.56.6-.96,1.17-.88.56.09.95.61.87,1.17-.07.52-.52.89-1.02.89-.05,0-.1,0-.15-.01M31.55,66.3c-.07.45-.02.88.1,1.21-.28-.22-.67-.38-1.13-.44-.94-.13-2.12.16-2.2.71-.08.56.97,1.17,1.92,1.31.45.06.87.02,1.2-.11-.21.28-.38.68-.44,1.13-.14.95.16,2.13.72,2.21.55.08,1.17-.97,1.31-1.91.06-.45.02-.88-.11-1.21.28.21.68.38,1.13.44.94.14,2.12-.15,2.21-.71.08-.56-.97-1.17-1.92-1.31-.45-.06-.88-.02-1.21.11.21-.28.38-.68.44-1.13.14-.95-.16-2.13-.72-2.21-.02,0-.04,0-.06,0-.54,0-1.12,1.01-1.25,1.92"/>
+    </clipPath>
+    <clipPath id="clippath-61">
+      <rect class="st56" x="27.81" y="63.88" width="8.94" height="9.01" transform="translate(-39.51 92.13) rotate(-83.03)"/>
+    </clipPath>
+    <radialGradient id="radial-gradient28" cx="-80.77" cy="470.81" fx="-80.77" fy="470.81" r="1.24" gradientTransform="translate(-3968.33 -23468.96) rotate(180) scale(50 -50)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-62">
+      <path class="st56" d="M55.06,80.86c0,.7.57,1.27,1.27,1.27s1.27-.57,1.27-1.27-.57-1.27-1.27-1.27-1.27.57-1.27,1.27"/>
+    </clipPath>
+    <clipPath id="clippath-63">
+      <rect class="st56" x="55.06" y="79.59" width="2.54" height="2.54"/>
+    </clipPath>
+    <radialGradient id="radial-gradient29" cx="-77.33" cy="467.74" fx="-77.33" fy="467.74" r="1.24" gradientTransform="translate(3882.15 -23208.55) scale(49.69)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-64">
+      <polygon class="st56" points="23.21 44.91 25.77 45.24 25.6 46.5 23.06 46.17 22.95 47.38 29.23 48.2 29.33 47 26.72 46.65 26.89 45.39 29.49 45.73 29.72 44.52 23.44 43.7 23.21 44.91"/>
+    </clipPath>
+    <clipPath id="clippath-65">
+      <rect class="st56" x="22.95" y="43.7" width="6.77" height="4.5"/>
+    </clipPath>
+    <radialGradient id="radial-gradient30" cx="-77.33" cy="467.77" fx="-77.33" fy="467.77" r="1.24" gradientTransform="translate(3914.96 -23408.18) scale(50.11)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-66">
+      <path class="st56" d="M27.07,40.29c-.33-.18-.91-.47-1.29-.67v-.03c.42.08,1.04.2,1.42.27l1.31.23-.28.85-1.16-.64ZM24.41,39.84l5.61,3.38.33-1.15-1.27-.73.36-1.07,1.45.2.43-1.11-6.45-.87-.46,1.34Z"/>
+    </clipPath>
+    <clipPath id="clippath-67">
+      <rect class="st56" x="24.41" y="38.5" width="6.91" height="4.72"/>
+    </clipPath>
+    <radialGradient id="radial-gradient31" cx="-77.33" cy="467.76" fx="-77.33" fy="467.76" r="1.24" gradientTransform="translate(3900.91 -23322.53) scale(49.93)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-68">
+      <polygon class="st56" points="27.7 32.62 31.53 34.66 31.52 34.68 26.92 33.95 26.4 34.93 31.92 38.08 32.4 37.12 28.66 35.07 28.71 35.09 33.17 35.79 33.77 34.85 28.27 31.7 27.7 32.62"/>
+    </clipPath>
+    <clipPath id="clippath-69">
+      <rect class="st56" x="26.4" y="31.7" width="7.37" height="6.38"/>
+    </clipPath>
+    <radialGradient id="radial-gradient32" cx="-77.33" cy="467.76" fx="-77.33" fy="467.76" r="1.25" gradientTransform="translate(3905.05 -23348.56) scale(49.98)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-70">
+      <path class="st56" d="M31.34,27.7l.9,1.25c.27.38.55.75.85,1.1h0c-.41-.21-.85-.43-1.22-.6l-1.46-.66-.8,1.01,3.84,1.45,1.84,1.57.79-.93-1.88-1.6-2-3.52-.85.92Z"/>
+    </clipPath>
+    <clipPath id="clippath-71">
+      <rect class="st56" x="29.6" y="26.77" width="6.48" height="6.05"/>
+    </clipPath>
+    <radialGradient id="radial-gradient33" cx="-77.33" cy="467.8" fx="-77.33" fy="467.8" r="1.23" gradientTransform="translate(3955.09 -23651.11) scale(50.62)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-72">
+      <path class="st56" d="M36.26,26.53c-.18-.32-.53-.88-.75-1.24l.02-.02c.31.29.78.71,1.08.96l1,.87-.68.57-.67-1.14ZM34.23,24.84l3.08,5.77.87-.82-.74-1.3.86-.73,1.16.95.96-.74-5.08-4.07-1.12.94Z"/>
+    </clipPath>
+    <clipPath id="clippath-73">
+      <rect class="st56" x="34.23" y="23.9" width="6.2" height="6.71"/>
+    </clipPath>
+    <radialGradient id="radial-gradient34" cx="-77.33" cy="467.75" fx="-77.33" fy="467.75" r="1.35" gradientTransform="translate(3894.39 -23281.41) scale(49.84)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-74">
+      <path class="st56" d="M40.8,20.31l.68,1.23c.56,1.01,1.16,1.92,1.51,2.48h-.01c-.42-.39-1.08-.94-1.47-1.27l-2.06-1.69-.95.58,3.07,5.54.92-.56-.7-1.26c-.61-1.11-1.12-1.93-1.45-2.47h.02c.4.42,1.03.97,1.47,1.34l2.02,1.64,1-.49-3.08-5.55-.95.49Z"/>
+    </clipPath>
+    <clipPath id="clippath-75">
+      <rect class="st56" x="38.5" y="19.83" width="6.34" height="7.35"/>
+    </clipPath>
+    <radialGradient id="radial-gradient35" cx="-77.34" cy="467.77" fx="-77.34" fy="467.77" r="1.24" gradientTransform="translate(3928.53 -23489.03) scale(50.28)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-76">
+      <path class="st56" d="M46.78,17.85c-1.27.41-2.22,1.71-1.55,3.88.31,1.04.87,1.83,1.54,2.17.53.27,1.1.3,1.79.08.44-.14.95-.42,1.17-.61l-1.02-3.19-1.6.52.3.95.53-.17.46,1.44s-.11.07-.22.1c-.54.17-1.26-.16-1.73-1.6-.5-1.56-.04-2.3.75-2.56.29-.1.53-.11.72-.08l-.12-1.07c-.05-.01-.11-.02-.18-.02-.21,0-.51.04-.85.15"/>
+    </clipPath>
+    <clipPath id="clippath-77">
+      <rect class="st56" x="44.57" y="17.7" width="5.17" height="6.5"/>
+    </clipPath>
+    <radialGradient id="radial-gradient36" cx="-77.33" cy="467.75" fx="-77.33" fy="467.75" r="1.24" gradientTransform="translate(3899.09 -23311.14) scale(49.9)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-78">
+      <path class="st56" d="M55.92,20.59c.03.95-.21,1.21-.56,1.22-.32,0-.6-.26-.64-1.18l-.14-4.09-1.22.09.13,3.84c.05,1.57.6,2.46,1.91,2.41,1.21-.04,1.78-.94,1.73-2.55l-.13-3.82h-1.22s.14,4.08.14,4.08Z"/>
+    </clipPath>
+    <clipPath id="clippath-79">
+      <rect class="st56" x="53.37" y="16.5" width="3.82" height="6.42"/>
+    </clipPath>
+    <radialGradient id="radial-gradient37" cx="-77.33" cy="467.77" fx="-77.33" fy="467.77" r="1.24" gradientTransform="translate(3910.62 -23382.78) scale(50.05)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-80">
+      <polygon class="st56" points="59 22.95 60.07 23.07 60.71 18.81 60.73 18.82 61.59 23.33 62.67 23.56 63.73 17.32 62.68 17.1 62.08 21.37 62.06 21.37 61.15 16.84 60.07 16.71 59 22.95"/>
+    </clipPath>
+    <clipPath id="clippath-81">
+      <rect class="st56" x="59" y="16.71" width="4.74" height="6.86"/>
+    </clipPath>
+    <radialGradient id="radial-gradient38" cx="-77.33" cy="467.76" fx="-77.33" fy="467.76" r="1.25" gradientTransform="translate(3910.14 -23377.33) scale(50.04)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-82">
+      <polygon class="st56" points="64.43 24.05 65.59 24.45 67.62 18.46 66.46 18.07 64.43 24.05"/>
+    </clipPath>
+    <clipPath id="clippath-83">
+      <rect class="st56" x="64.43" y="18.07" width="3.19" height="6.38"/>
+    </clipPath>
+    <radialGradient id="radial-gradient39" cx="-77.32" cy="467.77" fx="-77.32" fy="467.77" r="1.24" gradientTransform="translate(3916.44 -23418.64) scale(50.13)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-84">
+      <polygon class="st56" points="68.08 25.49 69.28 26.11 73.43 21.19 72.28 20.52 69.37 24.57 69.35 24.56 70.91 19.82 69.69 19.27 68.08 25.49"/>
+    </clipPath>
+    <clipPath id="clippath-85">
+      <rect class="st56" x="68.08" y="19.27" width="5.35" height="6.84"/>
+    </clipPath>
+    <radialGradient id="radial-gradient40" cx="-77.33" cy="467.76" fx="-77.33" fy="467.76" r="1.24" gradientTransform="translate(3909.92 -23374.89) scale(50.04)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-86">
+      <polygon class="st56" points="71.61 27.52 73.87 29.23 74.52 28.35 73.23 27.38 74.25 26.02 75.4 26.89 76 26.08 74.86 25.21 75.73 24.06 76.93 24.97 77.6 24.1 75.42 22.46 71.61 27.52"/>
+    </clipPath>
+    <clipPath id="clippath-87">
+      <rect class="st56" x="71.61" y="22.46" width="5.99" height="6.76"/>
+    </clipPath>
+    <radialGradient id="radial-gradient41" cx="-77.33" cy="467.78" fx="-77.33" fy="467.78" r="1.25" gradientTransform="translate(3922.77 -23457.19) scale(50.21)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-88">
+      <path class="st56" d="M78.76,29.18l-.15-.16,1.37-1.27c.06.03.15.11.22.19.36.42.23.83-.16,1.19-.21.2-.47.31-.71.31-.21,0-.4-.08-.57-.26M75.22,30.51l.87.86,1.83-1.7.12.13c.28.3.25.59-.25,1.21-.44.54-.81,1.07-.89,1.24l.84,1.02c.09-.24.58-.97,1-1.54.41-.54.56-.97.39-1.4h.02c.65.26,1.31.08,1.81-.37.39-.37.62-.73.61-1.25,0-.55-.31-1.07-.77-1.56-.32-.34-.66-.67-.94-.94l-4.64,4.31Z"/>
+    </clipPath>
+    <clipPath id="clippath-89">
+      <rect class="st56" x="75.22" y="26.2" width="6.37" height="7.07"/>
+    </clipPath>
+    <radialGradient id="radial-gradient42" cx="-77.33" cy="467.77" fx="-77.33" fy="467.77" r="1.25" gradientTransform="translate(3913.82 -23400.92) scale(50.09)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-90">
+      <path class="st56" d="M82.18,31.73c-.48.31-.86.94-.83,1.94,0,.63-.04.98-.42,1.23-.34.22-.75.15-1.06-.34-.19-.3-.34-.71-.36-1l-.98.42c0,.24.17.72.44,1.15.66,1.03,1.76,1.33,2.72.71.55-.36.92-.96.89-1.93-.02-.8.04-1.06.36-1.26.28-.18.68-.14.96.3.19.3.25.58.26.79l.99-.4c0-.22-.12-.6-.35-.95-.44-.68-1.02-.98-1.6-.98-.35,0-.7.11-1.02.32"/>
+    </clipPath>
+    <clipPath id="clippath-91">
+      <rect class="st56" x="78.53" y="31.41" width="6.61" height="5.06"/>
+    </clipPath>
+    <radialGradient id="radial-gradient43" cx="-77.32" cy="467.76" fx="-77.32" fy="467.76" r="1.24" gradientTransform="translate(3900.42 -23320.78) scale(49.92)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-92">
+      <rect class="st56" x="80.76" y="36.77" width="6.3" height="1.22" transform="translate(-7.94 38.76) rotate(-24.88)"/>
+    </clipPath>
+    <clipPath id="clippath-93">
+      <rect class="st56" x="80.79" y="35.5" width="6.23" height="3.76"/>
+    </clipPath>
+    <radialGradient id="radial-gradient44" cx="-77.33" cy="467.77" fx="-77.33" fy="467.77" r="1.24" gradientTransform="translate(3923.08 -23456.68) scale(50.21)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-94">
+      <polygon class="st56" points="86.82 39.11 87.17 40.16 82.2 41.69 82.56 42.85 87.53 41.32 87.82 42.4 88.9 42.07 87.89 38.78 86.82 39.11"/>
+    </clipPath>
+    <clipPath id="clippath-95">
+      <rect class="st56" x="82.2" y="38.78" width="6.7" height="4.07"/>
+    </clipPath>
+    <radialGradient id="radial-gradient45" cx="-77.33" cy="467.77" fx="-77.33" fy="467.77" r="1.24" gradientTransform="translate(3922.44 -23453.08) scale(50.2)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-96">
+      <polygon class="st56" points="85.59 45.61 83.2 45.91 83.36 47.12 85.78 46.81 89.75 47.74 89.65 46.49 86.7 46.18 86.7 46.16 89.47 45.06 89.26 43.77 85.59 45.61"/>
+    </clipPath>
+    <clipPath id="clippath-97">
+      <rect class="st56" x="83.2" y="43.77" width="6.55" height="3.97"/>
+    </clipPath>
+    <radialGradient id="radial-gradient46" cx="-77.33" cy="467.74" fx="-77.33" fy="467.74" r="1.24" gradientTransform="translate(3893.97 -23277.1) scale(49.83)" xlink:href="#radial-gradient"/>
+    <clipPath id="clippath-98">
+      <path class="st56" d="M52.45,63.23c-.13-.03-.25-.07-.35-.14-.1-.06-.18-.15-.24-.26-.06-.11-.09-.25-.09-.41s.03-.3.09-.41c.06-.11.14-.2.24-.26.1-.06.22-.11.35-.14.13-.03.27-.04.4-.04s.26.02.4.04c.13.02.25.08.35.14.1.07.18.15.25.26.06.11.08.25.08.41s-.03.3-.08.41c-.06.11-.14.2-.25.26-.1.07-.22.11-.35.14-.14.03-.27.04-.4.04s-.27-.02-.4-.04M52.18,60.84c-.25.07-.48.18-.69.33-.21.15-.37.34-.5.57-.13.22-.19.5-.19.82,0,.27.06.49.17.68.11.19.25.34.42.46.17.12.37.21.58.27.22.05.43.08.63.08.26,0,.51-.05.75-.14.24-.1.48-.21.72-.34-.06.99-.53,1.49-1.42,1.49-.09,0-.19,0-.3-.03-.11-.01-.23-.04-.34-.08-.11-.04-.21-.09-.31-.15-.1-.06-.17-.13-.23-.21-.02-.03-.04-.07-.04-.12,0-.04-.01-.08-.01-.11l-.1-.06-.51,1.04.07.07s.1-.06.16-.06c.05,0,.11.03.18.07.07.05.17.1.29.16.12.06.27.11.44.15.18.04.4.06.65.06.37,0,.7-.07,1-.18.3-.13.55-.3.77-.54.22-.23.38-.52.5-.85.11-.33.18-.7.18-1.11,0-.35-.05-.67-.16-.96-.1-.29-.24-.54-.43-.75-.19-.21-.41-.38-.67-.49-.26-.12-.55-.17-.86-.17-.25,0-.5.03-.75.1"/>
+    </clipPath>
+    <clipPath id="clippath-99">
+      <rect class="st56" x="50.8" y="60.74" width="4.25" height="5.06"/>
+    </clipPath>
+    <radialGradient id="radial-gradient47" cx="-77.32" cy="468.03" fx="-77.32" fy="468.03" r="1.24" gradientTransform="translate(4226.42 -25307.21) scale(54.14)" xlink:href="#radial-gradient1"/>
+    <clipPath id="clippath-100">
+      <path class="st56" d="M61.69,63.23c-.13-.03-.25-.07-.35-.14-.1-.06-.18-.15-.24-.26-.06-.11-.09-.25-.09-.41s.03-.3.09-.41c.06-.11.15-.2.24-.26.1-.06.22-.11.35-.14.13-.03.26-.04.4-.04s.27.02.4.04c.13.02.25.08.35.14.1.07.18.15.24.26.06.11.09.25.09.41s-.03.3-.09.41c-.06.11-.14.2-.24.26-.1.07-.22.11-.35.14-.13.03-.26.04-.4.04s-.27-.02-.4-.04M61.41,60.84c-.25.07-.48.18-.69.33-.2.15-.37.34-.5.57-.13.22-.2.5-.2.82,0,.27.06.49.17.68.11.19.25.34.43.46.17.12.37.21.59.27.22.05.43.08.63.08.26,0,.51-.05.75-.14.23-.1.48-.21.71-.34-.06.99-.53,1.49-1.41,1.49-.09,0-.2,0-.31-.03-.11-.01-.22-.04-.33-.08-.11-.04-.21-.09-.31-.15-.1-.06-.17-.13-.23-.21-.02-.03-.04-.07-.04-.12,0-.04-.02-.08-.02-.11l-.1-.06-.51,1.04.07.07s.1-.06.16-.06c.05,0,.11.03.18.07.07.05.17.1.29.16.12.06.27.11.45.15.18.04.4.06.65.06.37,0,.7-.07,1-.18.3-.13.55-.3.77-.54.21-.23.38-.52.5-.85.12-.33.18-.7.18-1.11,0-.35-.05-.67-.15-.96-.1-.29-.25-.54-.43-.75-.19-.21-.41-.38-.67-.49-.26-.12-.55-.17-.86-.17-.25,0-.5.03-.75.1"/>
+    </clipPath>
+    <clipPath id="clippath-101">
+      <rect class="st56" x="60.04" y="60.74" width="4.25" height="5.06"/>
+    </clipPath>
+    <radialGradient id="radial-gradient48" cx="-77.32" cy="468.04" fx="-77.32" fy="468.04" r="1.24" gradientTransform="translate(4228.06 -25318.88) scale(54.16)" xlink:href="#radial-gradient1"/>
+    <clipPath id="clippath-102">
+      <path class="st56" d="M56.71,60.85c-.23.07-.42.15-.57.24-.15.09-.26.17-.34.24-.08.08-.13.11-.16.11-.05,0-.1-.02-.14-.04l-.1.08.68.97.08-.06s-.02-.06-.02-.1c0-.04,0-.06,0-.09,0-.07.04-.15.13-.23.08-.07.19-.15.32-.2.13-.07.27-.12.43-.15.16-.04.32-.06.47-.06.13,0,.26,0,.38.03.13.01.24.04.35.09.11.04.19.11.25.18.07.08.1.18.1.31s-.04.24-.11.33c-.08.09-.16.16-.27.21-.1.05-.22.08-.33.1-.12.02-.23.03-.32.03-.14,0-.26-.02-.37-.07-.11-.04-.17-.12-.18-.25h-.1v1.28h.1c.04-.11.1-.18.2-.21.1-.03.22-.04.36-.04.1,0,.21,0,.34.02.13.02.26.05.38.1.12.05.22.12.3.21.08.09.12.21.12.37s-.04.28-.13.39c-.08.09-.19.17-.31.23-.12.06-.25.1-.39.12-.14.03-.26.03-.36.03-.13,0-.29-.02-.48-.06-.19-.04-.37-.1-.55-.18-.17-.08-.32-.17-.45-.29-.12-.11-.19-.24-.19-.38v-.07s0-.05,0-.07l-.1-.05-.5,1.36.08.03s.04-.03.06-.04c.02-.01.05-.02.07-.02.04,0,.12.03.24.09.11.06.25.13.42.2.17.07.37.14.59.19.22.06.46.08.72.08.22,0,.47-.03.72-.07.26-.04.5-.12.71-.24.21-.12.39-.29.54-.5.14-.21.22-.47.22-.8,0-.29-.08-.52-.23-.71-.16-.19-.35-.32-.6-.37v-.02c.21-.05.37-.17.48-.37.12-.19.18-.4.18-.63,0-.25-.06-.45-.17-.63-.11-.18-.27-.32-.45-.43-.18-.11-.38-.19-.61-.24-.22-.05-.44-.07-.67-.07-.33,0-.61.04-.84.11"/>
+    </clipPath>
+    <clipPath id="clippath-103">
+      <rect class="st56" x="55.25" y="60.74" width="4.36" height="5.06"/>
+    </clipPath>
+    <radialGradient id="radial-gradient49" cx="-77.31" cy="468.07" fx="-77.31" fy="468.07" r="1.25" gradientTransform="translate(4265.46 -25549.01) scale(54.65)" xlink:href="#radial-gradient1"/>
+    <clipPath id="clippath-104">
+      <path class="st56" d="M48.87,60.74v.11c.07.01.11.03.15.06.04.02.05.08.05.17,0,.09-.03.18-.1.24-.07.07-.15.1-.24.1-.05,0-.09,0-.15-.03-.05-.02-.08-.06-.08-.11h-.1v1.19h.1c.02-.05.05-.09.09-.12.04-.03.09-.05.14-.07.05-.02.11-.03.16-.03.05-.01.1-.01.14-.01v3.16c0,.11-.02.18-.07.21-.04.04-.09.05-.15.05v.11h1.41v-.11c-.06,0-.11-.01-.15-.05-.04-.04-.07-.11-.07-.21v-4.34c0-.06.02-.11.07-.15.04-.03.1-.05.17-.06v-.11h-1.38Z"/>
+    </clipPath>
+    <clipPath id="clippath-105">
+      <rect class="st56" x="48.41" y="60.74" width="1.84" height="5.04"/>
+    </clipPath>
+    <radialGradient id="radial-gradient50" cx="-77.32" cy="468.07" fx="-77.32" fy="468.07" r="1.26" gradientTransform="translate(4275.33 -25607.69) scale(54.77)" xlink:href="#radial-gradient1"/>
+  </defs>
+  <polygon class="st27" points="113.71 38.69 113.71 49.11 118.99 49.11 118.99 38.69 124.05 38.69 124.05 64.7 118.99 64.7 118.99 53.81 113.71 53.81 113.71 64.7 108.65 64.7 108.65 38.69 113.71 38.69"/>
+  <path class="st27" d="M134.28,58.76l-1.16,5.94h-4.9l5.63-26.01h6.06l5.06,26.01h-4.91l-1.12-5.94h-4.67ZM138.49,54.82l-.85-5.44c-.27-1.58-.62-4.16-.85-5.9h-.11c-.27,1.74-.66,4.44-.93,5.95l-.96,5.4h3.7Z"/>
+  <path class="st27" d="M148.94,64.7v-26.01h4.63l4.01,10.19c.77,2.01,2.05,5.33,2.78,7.61h.08c-.15-2.74-.5-7.26-.5-12.05v-5.75h4.44v26.01h-4.63l-3.98-9.88c-.85-2.2-2.05-5.48-2.63-7.83h-.08c.12,2.62.31,6.64.31,11.89v5.83h-4.44Z"/>
+  <path class="st27" d="M173.89,64.7v-9.96l-5.71-16.06h5.4l1.78,6.21c.46,1.65.96,3.59,1.35,5.52h.08c.31-1.89.73-3.78,1.19-5.63l1.55-6.1h5.25l-5.83,15.86v10.15h-5.05Z"/>
+  <path class="st27" d="M190.69,58.76l-1.16,5.94h-4.9l5.63-26.01h6.06l5.06,26.01h-4.9l-1.12-5.94h-4.66ZM194.9,54.82l-.85-5.44c-.27-1.58-.62-4.16-.85-5.9h-.12c-.26,1.74-.65,4.44-.92,5.95l-.96,5.4h3.71Z"/>
+  <path class="st27" d="M205.73,64.7v-26.01h4.63l4.01,10.19c.78,2.01,2.05,5.33,2.78,7.61h.08c-.16-2.74-.51-7.26-.51-12.05v-5.75h4.44v26.01h-4.64l-3.98-9.88c-.85-2.2-2.05-5.48-2.63-7.83h-.08c.12,2.62.31,6.64.31,11.89v5.83h-4.44Z"/>
+  <path class="st27" d="M241.46,64c-1.12.46-3.51.93-5.4.93-2.97,0-5.21-.85-6.95-2.59-2.24-2.16-3.43-6.02-3.36-10.5.11-9.46,5.52-13.39,11.04-13.39,1.97,0,3.43.39,4.25.77l-.89,4.36c-.73-.35-1.69-.58-2.97-.58-3.43,0-6.17,2.35-6.17,9.14,0,6.26,2.43,8.49,4.79,8.49.46,0,.81-.04,1-.12v-6.29h-2.32v-4.13h6.99v13.9Z"/>
+  <path class="st27" d="M259.4,38.69v16.9c0,3.83,1.16,4.98,2.47,4.98,1.46,0,2.51-1.04,2.51-4.98v-16.9h5.06v16.02c0,6.67-2.51,10.3-7.53,10.3-5.44,0-7.56-3.74-7.56-10.27v-16.06h5.06Z"/>
+  <path class="st27" d="M275.14,64.7v-26.01h4.63l4.01,10.19c.77,2.01,2.05,5.33,2.78,7.61h.08c-.15-2.74-.5-7.26-.5-12.05v-5.75h4.44v26.01h-4.63l-3.98-9.88c-.85-2.2-2.04-5.48-2.62-7.83h-.08c.12,2.62.31,6.64.31,11.89v5.83h-4.44Z"/>
+  <rect class="st27" x="296.81" y="38.69" width="5.06" height="26.01"/>
+  <path class="st27" d="M311.77,64.7l-5.83-26.01h5.6l1.85,11.23c.46,2.78,1,5.98,1.34,9.04h.08c.34-3.09.77-6.22,1.23-9.15l1.77-11.11h5.56l-5.95,26.01h-5.67Z"/>
+  <polygon class="st27" points="338.21 53.27 332.27 53.27 332.27 60.3 338.98 60.3 338.98 64.7 327.21 64.7 327.21 38.69 338.52 38.69 338.52 43.09 332.27 43.09 332.27 49.07 338.21 49.07 338.21 53.27"/>
+  <path class="st27" d="M344.29,39.07c1.59-.3,3.59-.5,5.52-.5,2.78,0,5.25.39,6.95,1.93,1.58,1.43,2.05,3.17,2.05,5.4,0,2.78-1.35,5.29-4.02,6.52v.08c1.77.69,2.66,2.35,3.17,5.13.5,2.89,1.19,6.1,1.66,7.06h-5.29c-.31-.73-.89-3.35-1.28-6.21-.46-3.24-1.27-4.17-2.97-4.17h-.73v10.38h-5.06v-25.63ZM349.36,50.42h.88c2.2,0,3.47-1.77,3.47-4.05s-.89-3.78-3.16-3.86c-.43,0-.93.04-1.2.16v7.75Z"/>
+  <path class="st27" d="M363.23,59.53c1.05.58,2.82,1,4.29,1,2.39,0,3.55-1.23,3.55-2.93,0-1.89-1.16-2.82-3.36-4.25-3.56-2.16-4.9-4.9-4.9-7.25,0-4.17,2.78-7.64,8.22-7.64,1.7,0,3.32.46,4.09.92l-.81,4.36c-.73-.46-1.85-.88-3.32-.88-2.16,0-3.2,1.31-3.2,2.7,0,1.54.77,2.35,3.59,4.05,3.43,2.08,4.71,4.71,4.71,7.45,0,4.75-3.51,7.88-8.6,7.88-2.09,0-4.13-.54-4.98-1.04l.73-4.36Z"/>
+  <rect class="st27" x="380.13" y="38.69" width="5.06" height="26.01"/>
+  <polygon class="st27" points="393.89 43.35 389.29 43.35 389.29 38.69 403.57 38.69 403.57 43.35 398.95 43.35 398.95 64.7 393.89 64.7 393.89 43.35"/>
+  <path class="st27" d="M411.67,64.7v-9.96l-5.71-16.06h5.4l1.78,6.21c.46,1.65.96,3.59,1.35,5.52h.07c.31-1.89.73-3.78,1.2-5.63l1.55-6.1h5.25l-5.83,15.86v10.15h-5.06Z"/>
+  <g class="st151">
+    <g class="st73">
+      <rect class="st65" x="18.51" y="12.18" width="75.65" height="75.65"/>
+    </g>
+  </g>
+  <g class="st136">
+    <g class="st100">
+      <rect class="st72" x="18.36" y="12.03" width="75.94" height="75.94"/>
+    </g>
+  </g>
+  <g class="st21">
+    <g class="st84">
+      <polygon class="st147" points="-88.98 50 56.33 200.98 201.64 50 56.33 -103.81 -88.98 50"/>
+    </g>
+  </g>
+  <g class="st5">
+    <g class="st6">
+      <rect class="st127" x="20.45" y="14.12" width="71.76" height="71.76"/>
+    </g>
+  </g>
+  <g class="st90">
+    <g class="st33">
+      <polygon class="st43" points="156.49 50 56.33 -50.97 -43.83 50 56.33 150.16 156.49 50"/>
+    </g>
+  </g>
+  <g class="st36">
+    <g class="st52">
+      <rect class="st141" x="31.91" y="25.55" width="48.85" height="48.85"/>
+    </g>
+  </g>
+  <g class="st105">
+    <g class="st144">
+      <rect class="st138" x="39.44" y="38.91" width="33.58" height="15.27"/>
+    </g>
+  </g>
+  <g class="st107">
+    <g class="st13">
+      <rect class="st71" x="38.12" y="37.72" width="36.24" height="17.85"/>
+    </g>
+  </g>
+  <g class="st135">
+    <g class="st7">
+      <rect class="st125" x="45.51" y="42.12" width="21.68" height="9.98"/>
+    </g>
+  </g>
+  <g class="st19">
+    <g class="st113">
+      <rect class="st97" x="84.73" y="53.29" width="2.56" height="4.06" transform="translate(-6.09 10.87) rotate(-6.99)"/>
+    </g>
+  </g>
+  <g class="st86">
+    <g class="st4">
+      <rect class="st115" x="84.47" y="55.21" width="5.96" height="6.27" transform="translate(-6.44 11.05) rotate(-6.98)"/>
+    </g>
+  </g>
+  <g class="st23">
+    <g class="st26">
+      <rect class="st145" x="82.27" y="55.07" width="3.98" height="5.85" transform="translate(-6.43 10.67) rotate(-6.98)"/>
+    </g>
+  </g>
+  <g class="st149">
+    <g class="st45">
+      <rect class="st39" x="82.43" y="60.32" width="6.44" height="5.72" transform="translate(-7.05 10.89) rotate(-6.99)"/>
+    </g>
+  </g>
+  <g class="st102">
+    <g class="st47">
+      <rect class="st48" x="80.81" y="59.34" width="3.52" height="5.83" transform="translate(-6.96 10.5) rotate(-6.98)"/>
+    </g>
+  </g>
+  <g class="st68">
+    <g class="st137">
+      <rect class="st116" x="73.18" y="72.96" width="6.71" height="4.37" transform="translate(-8.56 9.85) rotate(-6.98)"/>
+    </g>
+  </g>
+  <g class="st110">
+    <g class="st9">
+      <rect class="st104" x="72.06" y="69.91" width="4.34" height="5.92" transform="translate(-8.32 9.58) rotate(-6.99)"/>
+    </g>
+  </g>
+  <g class="st120">
+    <g class="st15">
+      <rect class="st101" x="68.95" y="75.95" width="6.38" height="3.78" transform="translate(-8.92 9.34) rotate(-6.98)"/>
+    </g>
+  </g>
+  <g class="st2">
+    <g class="st62">
+      <rect class="st132" x="68.2" y="72.36" width="4.65" height="5.54" transform="translate(-8.61 9.13) rotate(-6.98)"/>
+    </g>
+  </g>
+  <g class="st60">
+    <g class="st140">
+      <rect class="st157" x="60.48" y="74.2" width="10.33" height="10.2" transform="translate(-9.15 8.56) rotate(-6.98)"/>
+    </g>
+  </g>
+  <g class="st3">
+    <g class="st130">
+      <rect class="st124" x="75.02" y="62.83" width="11.17" height="11.11" transform="translate(-7.71 10.3) rotate(-6.98)"/>
+    </g>
+  </g>
+  <g class="st81">
+    <g class="st94">
+      <rect class="st99" x="24.85" y="54.05" width="4.06" height="2.56" transform="translate(-31.3 75.29) rotate(-83.02)"/>
+    </g>
+  </g>
+  <g class="st37">
+    <g class="st41">
+      <rect class="st69" x="22.3" y="55.36" width="6.27" height="5.97" transform="translate(-35.56 76.51) rotate(-83.03)"/>
+    </g>
+  </g>
+  <g class="st158">
+    <g class="st77">
+      <rect class="st10" x="25.71" y="56.01" width="5.86" height="3.98" transform="translate(-32.41 79.38) rotate(-83.03)"/>
+    </g>
+  </g>
+  <g class="st80">
+    <g class="st20">
+      <rect class="st67" x="24.38" y="59.96" width="5.72" height="6.44" transform="translate(-38.78 82.55) rotate(-83.02)"/>
+    </g>
+  </g>
+  <g class="st64">
+    <g class="st139">
+      <rect class="st70" x="27.41" y="60.5" width="5.83" height="3.51" transform="translate(-35.15 84.81) rotate(-83.04)"/>
+    </g>
+  </g>
+  <g class="st106">
+    <g class="st1">
+      <rect class="st122" x="34.17" y="71.79" width="4.37" height="6.71" transform="translate(-42.65 102.1) rotate(-83.02)"/>
+    </g>
+  </g>
+  <g class="st93">
+    <g class="st128">
+      <rect class="st46" x="35.7" y="70.7" width="5.92" height="4.34" transform="translate(-38.36 102.38) rotate(-83.01)"/>
+    </g>
+  </g>
+  <g class="st29">
+    <g class="st123">
+      <rect class="st121" x="38.86" y="74.65" width="3.78" height="6.37" transform="translate(-41.46 108.83) rotate(-83.02)"/>
+    </g>
+  </g>
+  <g class="st74">
+    <g class="st53">
+      <rect class="st92" x="39.59" y="72.8" width="5.54" height="4.65" transform="translate(-37.36 108.05) rotate(-83.02)"/>
+    </g>
+  </g>
+  <g class="st142">
+    <g class="st38">
+      <rect class="st111" x="42.14" y="74.14" width="10.2" height="10.33" transform="translate(-37.21 116.57) rotate(-83.03)"/>
+    </g>
+  </g>
+  <g class="st49">
+    <g class="st16">
+      <rect class="st17" x="26.73" y="62.8" width="11.11" height="11.17" transform="translate(-39.51 92.12) rotate(-83.02)"/>
+    </g>
+  </g>
+  <g class="st159">
+    <g class="st148">
+      <rect class="st143" x="55.06" y="79.59" width="2.54" height="2.54"/>
+    </g>
+  </g>
+  <g class="st42">
+    <g class="st156">
+      <rect class="st14" x="22.95" y="43.7" width="6.77" height="4.5"/>
+    </g>
+  </g>
+  <g class="st30">
+    <g class="st95">
+      <rect class="st89" x="24.41" y="38.5" width="6.91" height="4.72"/>
+    </g>
+  </g>
+  <g class="st154">
+    <g class="st160">
+      <rect class="st108" x="26.4" y="31.7" width="7.37" height="6.38"/>
+    </g>
+  </g>
+  <g class="st35">
+    <g class="st22">
+      <rect class="st82" x="29.6" y="26.77" width="6.48" height="6.05"/>
+    </g>
+  </g>
+  <g class="st117">
+    <g class="st126">
+      <rect class="st57" x="34.23" y="23.9" width="6.2" height="6.71"/>
+    </g>
+  </g>
+  <g class="st96">
+    <g class="st12">
+      <rect class="st91" x="38.5" y="19.83" width="6.34" height="7.35"/>
+    </g>
+  </g>
+  <g class="st0">
+    <g class="st112">
+      <rect class="st152" x="44.57" y="17.7" width="5.17" height="6.5"/>
+    </g>
+  </g>
+  <g class="st114">
+    <g class="st11">
+      <rect class="st98" x="53.37" y="16.5" width="3.82" height="6.42"/>
+    </g>
+  </g>
+  <g class="st8">
+    <g class="st133">
+      <rect class="st88" x="59" y="16.71" width="4.74" height="6.86"/>
+    </g>
+  </g>
+  <g class="st28">
+    <g class="st155">
+      <rect class="st31" x="64.43" y="18.07" width="3.19" height="6.38"/>
+    </g>
+  </g>
+  <g class="st119">
+    <g class="st58">
+      <rect class="st129" x="68.08" y="19.27" width="5.35" height="6.84"/>
+    </g>
+  </g>
+  <g class="st146">
+    <g class="st153">
+      <rect class="st40" x="71.61" y="22.46" width="5.99" height="6.76"/>
+    </g>
+  </g>
+  <g class="st55">
+    <g class="st79">
+      <rect class="st75" x="75.22" y="26.2" width="6.37" height="7.07"/>
+    </g>
+  </g>
+  <g class="st76">
+    <g class="st103">
+      <rect class="st118" x="78.53" y="31.41" width="6.61" height="5.06"/>
+    </g>
+  </g>
+  <g class="st61">
+    <g class="st50">
+      <rect class="st134" x="80.79" y="35.5" width="6.23" height="3.76"/>
+    </g>
+  </g>
+  <g class="st150">
+    <g class="st87">
+      <rect class="st24" x="82.2" y="38.78" width="6.7" height="4.07"/>
+    </g>
+  </g>
+  <g class="st83">
+    <g class="st109">
+      <rect class="st54" x="83.2" y="43.77" width="6.55" height="3.97"/>
+    </g>
+  </g>
+  <g class="st63">
+    <g class="st78">
+      <rect class="st85" x="50.8" y="60.74" width="4.25" height="5.06"/>
+    </g>
+  </g>
+  <g class="st18">
+    <g class="st44">
+      <rect class="st32" x="60.04" y="60.74" width="4.25" height="5.06"/>
+    </g>
+  </g>
+  <g class="st34">
+    <g class="st25">
+      <rect class="st51" x="55.25" y="60.74" width="4.36" height="5.06"/>
+    </g>
+  </g>
+  <g class="st66">
+    <g class="st59">
+      <rect class="st131" x="48.41" y="60.74" width="1.84" height="5.04"/>
+    </g>
+  </g>
+</svg>
