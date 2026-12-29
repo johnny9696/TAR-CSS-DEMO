@@ -377,84 +377,90 @@ window.DEMO_SAMPLES = {
           "historyAudio": "assets/audio/selected_20261229/dmos/D_2_0_d664/dialogue.wav"
         },
         {
-          "id": "dmos-D_5_0_d1331",
+          "id": "dmos-D_6_1_d851",
           "label": "D-MOS 3",
-          "text": "Not at all. You can ask the policeman over there.",
-          "speaker": "Speaker 0 (male)",
+          "text": "The car has very sleek lines. I love it.",
+          "speaker": "Speaker 1 (female)",
           "emotion": "Happiness",
-          "historyLength": 5,
+          "historyLength": 6,
           "audio": [
             {
               "model": "DailyTalk",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/dailytalk.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/dailytalk.wav"
             },
             {
               "model": "FC-Talker",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/fctalker.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/fctalker.wav"
             },
             {
               "model": "DialogueGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/dialoguegcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/dialoguegcn.wav"
             },
             {
               "model": "MSRGCN",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/msrgcn.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/msrgcn.wav"
             },
             {
               "model": "ECSS",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/ecss.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/ecss.wav"
             },
             {
               "model": "I³-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/i3css.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/i3css.wav"
             },
             {
               "model": "RADKA-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/radka.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/radka.wav"
             },
             {
               "model": "TAR-CSS",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/tar95.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/tar95.wav"
             },
             {
               "model": "Original",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/original.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/original.wav"
             }
           ],
           "history": [
             {
               "speaker": "Speaker 1 (female)",
-              "text": "excuse me, could you tell me where peking university is on this map?",
+              "text": "how is your new car?",
               "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/history-01.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/history-01.wav"
             },
             {
               "speaker": "Speaker 0 (male)",
-              "text": "let me see. here it is.",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/history-02.wav"
-            },
-            {
-              "speaker": "Speaker 1 (female)",
-              "text": "could you tell me how to get there?",
-              "emotion": "Neutral",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/history-03.wav"
-            },
-            {
-              "speaker": "Speaker 0 (male)",
-              "text": "i'm afraid i can't because i'm a stranger here.",
-              "emotion": "Sadness",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/history-04.wav"
-            },
-            {
-              "speaker": "Speaker 1 (female)",
-              "text": "oh, thanks all the same.",
+              "text": "perfect. couldn't be better.",
               "emotion": "Happiness",
-              "src": "assets/audio/selected_20261229/dmos/D_5_0_d1331/history-05.wav"
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/history-02.wav"
+            },
+            {
+              "speaker": "Speaker 1 (female)",
+              "text": "why do you say so? can i see your new car?",
+              "emotion": "Neutral",
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/history-03.wav"
+            },
+            {
+              "speaker": "Speaker 0 (male)",
+              "text": "of course you can. (lead carl to his garage.)",
+              "emotion": "Happiness",
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/history-04.wav"
+            },
+            {
+              "speaker": "Speaker 1 (female)",
+              "text": "wow, this car is dynamite! it is a shiny, beautiful car.",
+              "emotion": "Happiness",
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/history-05.wav"
+            },
+            {
+              "speaker": "Speaker 0 (male)",
+              "text": "my car is simply a daisy. it drives smoothly.",
+              "emotion": "Happiness",
+              "src": "assets/audio/selected_20261229/dmos/D_6_1_d851/history-06.wav"
             }
           ],
           "historyBin": "4–6",
-          "historyAudio": "assets/audio/selected_20261229/dmos/D_5_0_d1331/dialogue.wav"
+          "historyAudio": "assets/audio/selected_20261229/dmos/D_6_1_d851/dialogue.wav"
         },
         {
           "id": "dmos-D_5_1_d2273",
