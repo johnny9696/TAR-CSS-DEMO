@@ -1,4 +1,4 @@
-/* Figures extracted from the 29 December 2026 manuscript. */
+/* Figures from the 29 December 2026 manuscript. Figure 6 uses larger score labels. */
 window.DEMO_PAPER = {
   "schemaVersion": 1,
   "source": {
@@ -121,14 +121,14 @@ window.DEMO_PAPER = {
       "id": "fig-6",
       "label": "Figure 6",
       "title": "D-MOS by history length for the selection variants",
-      "src": "assets/figures/taslp_20261229/fig-6.png",
-      "pdf": "assets/figures/taslp_20261229/fig-6.pdf",
+      "src": "assets/figures/taslp_20261229/fig-6.png?v=20261231",
+      "pdf": "assets/figures/taslp_20261229/fig-6.pdf?v=20261231",
       "caption": "D-MOS by number of preceding utterances for TAR-CSS and four history selection variants on the DailyTalk dataset. Each point shows the mean contextual appropriateness rating for target utterances in the corresponding history-length group.",
       "section": "analysis",
       "sourcePage": 10,
-      "sourceType": "Figure extracted from the manuscript",
-      "width": 2600,
-      "height": 1679
+      "sourceType": "Original plot with enlarged TAR-CSS score labels",
+      "width": 2054,
+      "height": 1326
     },
     {
       "id": "fig-7",
